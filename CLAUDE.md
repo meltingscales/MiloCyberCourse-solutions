@@ -17,3 +17,5 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `tools/gen_circuits.py` generates course2's Logisim circuits: references here (wired with Tunnels from a netlist)
   and pin-only skeletons in the course repo (`python tools/gen_circuits.py ../MiloCyberCourse`). Gate port offsets
   are documented in the script; check them with `java -jar logisim.jar --tty table file.circ`.
+* `tools/gen_course4_data.py` generates course4's datasets (logs, CSVs) deterministically into both repos
+  (`python tools/gen_course4_data.py ../MiloCyberCourse`). Planted answers (attackers, the fraudster) live in that script.
