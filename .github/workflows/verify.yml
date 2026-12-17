@@ -1,0 +1,68 @@
+name: verify-solutions
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [course-updated]
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out solutions
+        uses: actions/checkout@v4
+
+      - name: Check out the course (grader + skeletons)
+        uses: actions/checkout@v4
+        with:
+          repository: meltingscales/MiloCyberCourse
+          path: .course
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq build-essential xvfb
+          sudo sysctl -w vm.mmap_rnd_bits=28
+          pip install -r .course/requirements.txt
+
+      - name: 1) Reference solutions pass EVERY test (strict)
+        env:
+          MILO_ROOT: ${{ github.workspace }}
+          MILO_SOLUTIONS: ${{ github.workspace }}
+          MILO_STRICT: "1"
+        run: xvfb-run -a pytest -c .course/pytest.ini --rootdir .course .course/grader -rN
+
+      - name: 2) Untouched skeletons grade as TODO, never FAIL
+        env:
+          MILO_SOLUTIONS: ${{ github.workspace }}
+          GITHUB_STEP_SUMMARY: ""
+        working-directory: .course
+        run: |
+          out=$(xvfb-run -a pytest -rN) || { echo "$out"; exit 1; }
+          echo "$out" | tail -n 5
+          if echo "$out" | grep -E '\| (FAIL|MISSING) +\|'; then echo "skeleton items must be TODO, not FAIL"; exit 1; fi
+
+      - name: 3) Missing-file detection gives useful hints
+        env:
+          MILO_SOLUTIONS: ${{ github.workspace }}
+          GITHUB_STEP_SUMMARY: ""
+        run: |
+          cp -r .course "$RUNNER_TEMP/broken" && cd "$RUNNER_TEMP/broken"
+          git rm -q courses/course1-programmingBasics/1d_addition/add.py
+          git -c user.name=ci -c user.email=ci@example.invalid commit -qm "oops, deleted add.py"
+          mv courses/course1-programmingBasics/1e_slots/slots.py courses/course1-programmingBasics/1e_slots/Slots.py
+          mv courses/course4-pythonExcel/4b_grades/grades.py courses/course4-pythonExcel/4b_grades/grade.py
+          out=$(xvfb-run -a pytest -rN -k "1d or 1e or 4b" || true)
+          echo "$out"
+          grep -q "MISSING FILE courses/course1-programmingBasics/1d_addition/add.py" <<<"$out"
+          grep -q "git checkout .*\^ -- courses/course1-programmingBasics/1d_addition/add.py" <<<"$out"
+          grep -q "wrong upper/lower case, rename it to slots.py" <<<"$out"
+          grep -q "found grade.py in the same folder; rename it to grades.py" <<<"$out"
+          echo "missing-file hints OK"

@@ -1,0 +1,4 @@
+# 0a: reference solution.
+# github_username must be YOUR GitHub username (the owner of your fork).
+github_username: meltingscales
+favorite_ohmygit_level: the one with the time-travel cards

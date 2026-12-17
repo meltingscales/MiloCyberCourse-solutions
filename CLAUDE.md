@@ -1,0 +1,16 @@
+# MiloCyberCourse-solutions: notes for AI agents
+
+`AGENTS.md` is a symlink to this file. Edit `CLAUDE.md` only.
+
+Reference solutions for https://github.com/meltingscales/MiloCyberCourse (local: `~/Git/MiloCyberCourse`).
+Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` convention, and how to add an item.
+
+* `courses/` mirrors the course repo path for path, fully solved. **No `FILLMEIN` may appear here.**
+  Course READMEs live only in the course repo.
+* The course repo's CI checks this repo out to `.solutions/` and compares learner results with these.
+  Learner-visible output formats are defined by these files, so changing output here changes what learners must print.
+* `.github/workflows/verify.yml` checks out the course repo and asserts that (1) every test passes here with
+  `MILO_STRICT=1`, (2) untouched skeletons grade as TODO and never FAIL, and (3) the missing-file hints work.
+  After changing either repo, re-run this workflow (it also listens for a `course-updated` repository_dispatch).
+* Run locally from the course repo: `MILO_ROOT=../MiloCyberCourse-solutions MILO_STRICT=1 pytest`
+* `courses/course0-git/0b_ssh/my_key.pub` is a public key from github.com/meltingscales.keys, so the GitHub check passes.
