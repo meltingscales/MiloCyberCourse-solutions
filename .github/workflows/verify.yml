@@ -21,16 +21,13 @@ jobs:
           path: .course
           fetch-depth: 0
 
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
-      - name: Install tools
+      - name: Install tools with the FULL learner bootstrap (also tests the script)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq build-essential xvfb
+          bash .course/scripts/bootstrap-linux.sh
+          echo "$PWD/.course/.venv/bin" >> "$GITHUB_PATH"
+          sudo apt-get install -y -qq xvfb
           sudo sysctl -w vm.mmap_rnd_bits=28
-          pip install -r .course/requirements.txt
+          test -x ~/.milo/LC3Tools.AppImage && dpkg -s logisim-evolution >/dev/null && echo "GUI apps installed"
 
       - name: 1) Reference solutions pass EVERY test (strict)
         env:

@@ -14,3 +14,6 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
   After changing either repo, re-run this workflow (it also listens for a `course-updated` repository_dispatch).
 * Run locally from the course repo: `MILO_ROOT=../MiloCyberCourse-solutions MILO_STRICT=1 pytest`
 * `courses/course0-git/0b_ssh/my_key.pub` is a public key from github.com/meltingscales.keys, so the GitHub check passes.
+* `tools/gen_circuits.py` generates course2's Logisim circuits: references here (wired with Tunnels from a netlist)
+  and pin-only skeletons in the course repo (`python tools/gen_circuits.py ../MiloCyberCourse`). Gate port offsets
+  are documented in the script; check them with `java -jar logisim.jar --tty table file.circ`.
