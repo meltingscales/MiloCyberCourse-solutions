@@ -1,4 +1,4 @@
-/* 3a-1: hello world + printf format specifiers.
+/* 3a: hello world + printf format specifiers.
  *
  * Build and run (Linux / macOS / WSL):
  *     gcc -Wall -std=c11 hello.c -o hello && ./hello

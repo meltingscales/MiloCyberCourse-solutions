@@ -1,4 +1,4 @@
-"""1e0.5: your first GUI, with tkinter (comes with Python).
+"""1g: your first GUI, with tkinter (comes with Python).
 
 A window with a question, a "Yes" button and a "No" button.
   * clicking Yes changes the label's text to exactly:  Awesome!

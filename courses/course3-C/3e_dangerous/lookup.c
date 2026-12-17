@@ -1,4 +1,4 @@
-/* 3c: DO NOT EDIT. A phone book lookup that passes your input to a shell. What could go wrong?
+/* 3e: DO NOT EDIT. A phone book lookup that passes your input to a shell. What could go wrong?
  *
  *     gcc -std=c11 -Wall lookup.c -o lookup
  *     ./lookup                    # try: Alice

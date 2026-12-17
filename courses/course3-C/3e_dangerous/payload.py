@@ -1,4 +1,4 @@
-"""3c part 1: reference solution."""
+"""3e part 1: reference solution."""
 import sys
 
 

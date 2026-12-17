@@ -1,4 +1,4 @@
-"""1e: a slot machine game in the terminal.
+"""1f: a slot machine game in the terminal.
 
 The game loop (main) is written for you. Implement the three functions it uses.
 Play it:  python slots.py

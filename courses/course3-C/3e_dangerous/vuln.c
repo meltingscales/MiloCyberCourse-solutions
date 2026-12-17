@@ -1,4 +1,4 @@
-/* 3c: DO NOT EDIT. A program with a classic memory-safety bug.
+/* 3e: DO NOT EDIT. A program with a classic memory-safety bug.
  * (The grader builds its own copy from the solutions repo, so editing this won't help you.)
  *
  *     gcc -std=c11 -O0 -fno-stack-protector -U_FORTIFY_SOURCE vuln.c -o vuln

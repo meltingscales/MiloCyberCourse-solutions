@@ -1,4 +1,4 @@
-"""1c2: reference answers."""
+"""1d: reference answers."""
 TOTAL_WHEN_I_IS_3 = 5
 TOTAL_WHEN_I_IS_5 = 26
 LEN_SEEN_WHEN_I_IS_5 = 4

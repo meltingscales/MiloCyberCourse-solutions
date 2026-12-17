@@ -1,4 +1,4 @@
-"""1f: a GUI calculator with tkinter.
+"""1h: a GUI calculator with tkinter.
 
 The window and buttons are built for you. Each button calls self.press(key).
 You implement:

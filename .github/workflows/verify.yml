@@ -55,14 +55,14 @@ jobs:
           GITHUB_STEP_SUMMARY: ""
         run: |
           cp -r .course "$RUNNER_TEMP/broken" && cd "$RUNNER_TEMP/broken"
-          git rm -q courses/course1-programmingBasics/1d_addition/add.py
+          git rm -q courses/course1-programmingBasics/1e_addition/add.py
           git -c user.name=ci -c user.email=ci@example.invalid commit -qm "oops, deleted add.py"
-          mv courses/course1-programmingBasics/1e_slots/slots.py courses/course1-programmingBasics/1e_slots/Slots.py
+          mv courses/course1-programmingBasics/1f_slots/slots.py courses/course1-programmingBasics/1f_slots/Slots.py
           mv courses/course4-pythonExcel/4b_grades/grades.py courses/course4-pythonExcel/4b_grades/grade.py
-          out=$(xvfb-run -a pytest -rN -k "1d or 1e or 4b" || true)
+          out=$(xvfb-run -a pytest -rN -k "1e or 1f or 4b" || true)
           echo "$out"
-          grep -q "MISSING FILE courses/course1-programmingBasics/1d_addition/add.py" <<<"$out"
-          grep -q "git checkout .*\^ -- courses/course1-programmingBasics/1d_addition/add.py" <<<"$out"
+          grep -q "MISSING FILE courses/course1-programmingBasics/1e_addition/add.py" <<<"$out"
+          grep -q "git checkout .*\^ -- courses/course1-programmingBasics/1e_addition/add.py" <<<"$out"
           grep -q "wrong upper/lower case, rename it to slots.py" <<<"$out"
           grep -q "found grade.py in the same folder; rename it to grades.py" <<<"$out"
           echo "missing-file hints OK"

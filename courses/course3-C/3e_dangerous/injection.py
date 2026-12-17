@@ -1,4 +1,4 @@
-"""3c part 3: reference solution.
+"""3e part 3: reference solution.
 
 The shell runs:  grep -i '' secret.txt #' phonebook.txt
 An empty pattern matches every line of secret.txt, and # comments out the rest.

@@ -1,4 +1,4 @@
-/* 3c part 4: FIX the command injection. A copy of lookup.c for you to repair.
+/* 3e part 4: FIX the command injection. A copy of lookup.c for you to repair.
  *
  * Rule: before building the command, check every character of `name`.
  * If any character is NOT a letter (a-z, A-Z) or a space, print exactly

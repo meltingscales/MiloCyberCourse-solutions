@@ -1,4 +1,4 @@
-"""1d: reference solution."""
+"""1e: reference solution."""
 try:
     a = int(input("First number: "))
     b = int(input("Second number: "))

@@ -1,4 +1,4 @@
-"""1c2: DO NOT EDIT. Step through this with the debugger and answer debugger_answers.py."""
+"""1d: DO NOT EDIT. Step through this with the debugger and answer debugger_answers.py."""
 
 
 def helper(i: int) -> int:

@@ -1,4 +1,4 @@
-"""1c2: reference solution. The bug was range(1, ...) skipping index 0, plus a crash on []."""
+"""1d: reference solution. The bug was range(1, ...) skipping index 0, plus a crash on []."""
 
 
 def average(numbers: list) -> float:

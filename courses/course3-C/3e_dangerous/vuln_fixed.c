@@ -1,4 +1,4 @@
-/* 3c part 2: FIX the bug. A copy of vuln.c for you to repair.
+/* 3e part 2: FIX the bug. A copy of vuln.c for you to repair.
  * Rule: copy AT MOST sizeof(s.name) - 1 bytes, so there is always room for the \0.
  * Longer names get cut off. Everything else stays exactly the same.
  *

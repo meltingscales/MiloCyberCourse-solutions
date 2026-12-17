@@ -1,4 +1,4 @@
-/* 3b: why people use C: speed.
+/* 3d: why people use C: speed.
  *
  * Generate N pseudo-random numbers, sort them, and print ONE line exactly like sort.py does:
  *     n=<N> min=<smallest> median=<a[N/2] after sorting> max=<largest> checksum=<see below>

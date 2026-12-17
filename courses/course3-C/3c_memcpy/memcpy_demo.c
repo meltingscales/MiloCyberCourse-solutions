@@ -1,4 +1,4 @@
-/* 3a+2: memcpy, strcpy and the null byte. This one is a FREEBIE: read it, run it, understand it.
+/* 3c: memcpy, strcpy and the null byte. This one is a FREEBIE: read it, run it, understand it.
  *
  * C strings are just bytes in memory that END at the first 0 byte ('\0', the "null terminator").
  * There is no length stored anywhere. strcpy/strlen/printf("%s") keep going until they hit a '\0'.

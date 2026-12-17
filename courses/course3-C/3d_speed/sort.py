@@ -1,4 +1,4 @@
-"""3b: FREEBIE, the Python version of sort.c. Your C program must print the SAME line.
+"""3d: FREEBIE, the Python version of sort.c. Your C program must print the SAME line.
 
     python sort.py 1000000          # uses Python's built-in sorted() (which is itself written in C!)
     python sort.py 1000000 --pure   # uses a merge sort written in pure Python. Feel the pain.

@@ -1,4 +1,4 @@
-/* 3d: structs, which came before objects.
+/* 3f: structs, which came before objects.
  *
  * A struct groups related variables into one type. It's what classes grew out of:
  * a class is roughly a struct + functions that operate on it.

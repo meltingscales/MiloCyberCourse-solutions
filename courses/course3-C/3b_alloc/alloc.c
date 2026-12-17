@@ -1,4 +1,4 @@
-/* 3a: malloc vs calloc: asking the operating system for memory.
+/* 3b: malloc vs calloc: asking the operating system for memory.
  *
  *   malloc(n)       gives you n bytes containing WHATEVER WAS THERE BEFORE (uninitialized)
  *   calloc(count,n) gives you count*n bytes, all set to zero
