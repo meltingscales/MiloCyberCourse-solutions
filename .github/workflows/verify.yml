@@ -27,7 +27,7 @@ jobs:
           echo "$PWD/.course/.venv/bin" >> "$GITHUB_PATH"
           sudo apt-get install -y -qq xvfb
           sudo sysctl -w vm.mmap_rnd_bits=28
-          test -x ~/.milo/LC3Tools.AppImage && dpkg -s logisim-evolution >/dev/null && echo "GUI apps installed"
+          test -x ~/.milo/LC3Tools.AppImage && test -x ~/.local/bin/logisim-evolution && echo "GUI apps installed"
 
       - name: 1) Reference solutions pass EVERY test (strict)
         env:
