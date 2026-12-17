@@ -1,0 +1,778 @@
+date,employee,vendor,amount
+2026-01-01,Casey Moreau,Restaurant,521.46
+2026-01-01,Sam Okafor,Restaurant,648.94
+2026-01-02,Quinn Larsen,Office Supply Co,749.34
+2026-01-03,Drew Kowalski,Office Supply Co,1723.17
+2026-01-03,Morgan Silva,Hotel,5.31
+2026-01-03,Quinn Larsen,Hotel,43.56
+2026-01-06,Riley Novak,Software,814.42
+2026-01-06,Sam Okafor,Train,141.64
+2026-01-06,Taylor Brandt,Office Supply Co,457.52
+2026-01-07,Avery Chen,Taxi,102.19
+2026-01-07,Casey Moreau,Restaurant,226.01
+2026-01-07,Sam Okafor,Office Supply Co,1362.17
+2026-01-08,Avery Chen,Hotel,721.55
+2026-01-08,Riley Novak,Taxi,6.91
+2026-01-11,Drew Kowalski,Hotel,22.78
+2026-01-11,Sam Okafor,Software,529.76
+2026-01-12,Avery Chen,Conference,1736.81
+2026-01-12,Casey Moreau,Conference,7.03
+2026-01-12,Casey Moreau,Train,5.12
+2026-01-13,Riley Novak,Hotel,851.63
+2026-01-14,Casey Moreau,Hotel,1032.97
+2026-01-14,Casey Moreau,Restaurant,75.94
+2026-01-14,Drew Kowalski,Office Supply Co,27.04
+2026-01-14,Taylor Brandt,Office Supply Co,798.44
+2026-01-15,Avery Chen,Office Supply Co,2354.67
+2026-01-15,Avery Chen,Train,12.83
+2026-01-15,Sam Okafor,Office Supply Co,1966.34
+2026-01-15,Taylor Brandt,Software,50.23
+2026-01-16,Riley Novak,Restaurant,254.38
+2026-01-17,Casey Moreau,Hotel,5.92
+2026-01-17,Riley Novak,Software,34.83
+2026-01-19,Drew Kowalski,Conference,13.85
+2026-01-19,Drew Kowalski,Restaurant,13.30
+2026-01-20,Avery Chen,Software,8.55
+2026-01-20,Quinn Larsen,Restaurant,23.89
+2026-01-20,Riley Novak,Restaurant,208.18
+2026-01-21,Casey Moreau,Hotel,262.05
+2026-01-21,Morgan Silva,Software,59.84
+2026-01-21,Taylor Brandt,Office Supply Co,706.04
+2026-01-22,Casey Moreau,Airline,11.85
+2026-01-22,Riley Novak,Taxi,60.16
+2026-01-23,Casey Moreau,Airline,7.35
+2026-01-23,Jordan Patel,Software,845.50
+2026-01-24,Jordan Patel,Taxi,87.20
+2026-01-24,Sam Okafor,Restaurant,232.18
+2026-01-25,Drew Kowalski,Train,24.91
+2026-01-25,Sam Okafor,Airline,28.69
+2026-01-26,Morgan Silva,Taxi,48.74
+2026-01-26,Sam Okafor,Software,1660.95
+2026-01-26,Sam Okafor,Taxi,1452.59
+2026-01-27,Casey Moreau,Software,26.19
+2026-01-27,Morgan Silva,Airline,432.98
+2026-01-27,Riley Novak,Conference,34.94
+2026-01-28,Casey Moreau,Software,537.72
+2026-01-28,Riley Novak,Taxi,18.83
+2026-01-29,Casey Moreau,Conference,276.29
+2026-01-29,Drew Kowalski,Conference,125.85
+2026-01-29,Drew Kowalski,Conference,9.39
+2026-01-29,Sam Okafor,Train,5.74
+2026-01-30,Casey Moreau,Hotel,1451.12
+2026-01-30,Drew Kowalski,Office Supply Co,885.67
+2026-01-30,Quinn Larsen,Conference,8.52
+2026-01-30,Taylor Brandt,Train,49.51
+2026-01-31,Avery Chen,Hotel,856.05
+2026-01-31,Avery Chen,Office Supply Co,19.46
+2026-02-01,Jordan Patel,Conference,1435.64
+2026-02-01,Morgan Silva,Hotel,5.49
+2026-02-01,Quinn Larsen,Software,5.44
+2026-02-01,Riley Novak,Hotel,24.77
+2026-02-01,Taylor Brandt,Restaurant,430.01
+2026-02-02,Casey Moreau,Airline,32.41
+2026-02-02,Drew Kowalski,Office Supply Co,21.32
+2026-02-02,Jordan Patel,Restaurant,78.84
+2026-02-03,Drew Kowalski,Software,370.73
+2026-02-04,Casey Moreau,Hotel,489.01
+2026-02-04,Jordan Patel,Hotel,25.94
+2026-02-04,Riley Novak,Train,9.86
+2026-02-04,Taylor Brandt,Taxi,45.94
+2026-02-05,Avery Chen,Software,22.38
+2026-02-05,Jordan Patel,Hotel,525.19
+2026-02-05,Taylor Brandt,Taxi,364.87
+2026-02-06,Riley Novak,Hotel,26.01
+2026-02-07,Avery Chen,Hotel,826.88
+2026-02-08,Morgan Silva,Conference,15.40
+2026-02-08,Riley Novak,Taxi,50.70
+2026-02-08,Sam Okafor,Taxi,186.20
+2026-02-08,Sam Okafor,Train,18.25
+2026-02-09,Drew Kowalski,Conference,1666.24
+2026-02-09,Riley Novak,Train,17.75
+2026-02-09,Sam Okafor,Conference,208.55
+2026-02-09,Sam Okafor,Train,819.83
+2026-02-11,Avery Chen,Software,14.10
+2026-02-11,Casey Moreau,Taxi,78.37
+2026-02-11,Casey Moreau,Train,504.36
+2026-02-12,Drew Kowalski,Airline,5.95
+2026-02-12,Morgan Silva,Restaurant,275.53
+2026-02-13,Casey Moreau,Airline,1191.58
+2026-02-13,Jordan Patel,Airline,26.12
+2026-02-13,Jordan Patel,Taxi,6.08
+2026-02-13,Morgan Silva,Train,31.01
+2026-02-13,Sam Okafor,Airline,154.54
+2026-02-13,Taylor Brandt,Taxi,393.28
+2026-02-14,Drew Kowalski,Train,1262.35
+2026-02-14,Riley Novak,Taxi,1384.83
+2026-02-15,Morgan Silva,Hotel,19.47
+2026-02-15,Riley Novak,Conference,176.50
+2026-02-16,Drew Kowalski,Restaurant,24.80
+2026-02-16,Drew Kowalski,Train,5.52
+2026-02-16,Jordan Patel,Hotel,25.90
+2026-02-17,Avery Chen,Train,1780.90
+2026-02-17,Sam Okafor,Restaurant,27.02
+2026-02-18,Drew Kowalski,Train,6.18
+2026-02-18,Morgan Silva,Train,119.86
+2026-02-20,Jordan Patel,Airline,117.71
+2026-02-20,Sam Okafor,Train,370.60
+2026-02-21,Riley Novak,Taxi,705.96
+2026-02-22,Avery Chen,Restaurant,186.35
+2026-02-22,Riley Novak,Restaurant,5.15
+2026-02-24,Casey Moreau,Conference,7.61
+2026-02-24,Jordan Patel,Airline,1215.39
+2026-02-24,Jordan Patel,Software,300.24
+2026-02-24,Riley Novak,Conference,263.71
+2026-02-25,Riley Novak,Train,1862.96
+2026-02-27,Riley Novak,Taxi,2473.61
+2026-02-27,Sam Okafor,Office Supply Co,9.30
+2026-02-27,Sam Okafor,Restaurant,397.20
+2026-03-01,Avery Chen,Train,982.04
+2026-03-01,Morgan Silva,Taxi,47.95
+2026-03-02,Avery Chen,Taxi,120.84
+2026-03-02,Morgan Silva,Software,615.46
+2026-03-03,Drew Kowalski,Restaurant,24.89
+2026-03-03,Sam Okafor,Taxi,14.18
+2026-03-04,Taylor Brandt,Taxi,381.13
+2026-03-05,Casey Moreau,Office Supply Co,40.35
+2026-03-05,Riley Novak,Restaurant,164.08
+2026-03-05,Taylor Brandt,Hotel,392.96
+2026-03-06,Avery Chen,Airline,366.72
+2026-03-06,Sam Okafor,Restaurant,358.29
+2026-03-07,Morgan Silva,Hotel,192.05
+2026-03-07,Sam Okafor,Software,246.31
+2026-03-07,Sam Okafor,Train,6.12
+2026-03-08,Avery Chen,Software,493.83
+2026-03-08,Jordan Patel,Office Supply Co,5.48
+2026-03-08,Morgan Silva,Office Supply Co,94.47
+2026-03-08,Quinn Larsen,Hotel,1619.69
+2026-03-09,Casey Moreau,Airline,104.39
+2026-03-09,Sam Okafor,Office Supply Co,213.35
+2026-03-10,Casey Moreau,Restaurant,5.47
+2026-03-10,Drew Kowalski,Office Supply Co,1133.54
+2026-03-12,Drew Kowalski,Restaurant,948.64
+2026-03-13,Drew Kowalski,Hotel,633.07
+2026-03-13,Quinn Larsen,Conference,135.75
+2026-03-14,Casey Moreau,Airline,390.84
+2026-03-14,Casey Moreau,Software,65.40
+2026-03-14,Riley Novak,Office Supply Co,6.60
+2026-03-15,Avery Chen,Conference,9.46
+2026-03-15,Drew Kowalski,Airline,1474.37
+2026-03-15,Drew Kowalski,Airline,2199.40
+2026-03-15,Drew Kowalski,Airline,39.48
+2026-03-15,Jordan Patel,Airline,60.07
+2026-03-15,Morgan Silva,Software,6.19
+2026-03-16,Quinn Larsen,Software,45.03
+2026-03-17,Avery Chen,Airline,365.75
+2026-03-18,Casey Moreau,Hotel,82.66
+2026-03-18,Casey Moreau,Software,30.59
+2026-03-18,Jordan Patel,Taxi,29.33
+2026-03-19,Avery Chen,Airline,58.35
+2026-03-19,Avery Chen,Restaurant,21.20
+2026-03-19,Morgan Silva,Office Supply Co,210.41
+2026-03-19,Morgan Silva,Software,246.95
+2026-03-19,Riley Novak,Conference,218.57
+2026-03-20,Quinn Larsen,Software,1612.73
+2026-03-21,Drew Kowalski,Airline,35.70
+2026-03-22,Morgan Silva,Airline,192.28
+2026-03-22,Riley Novak,Hotel,69.85
+2026-03-23,Avery Chen,Taxi,14.42
+2026-03-24,Jordan Patel,Taxi,25.53
+2026-03-24,Morgan Silva,Train,933.41
+2026-03-24,Quinn Larsen,Restaurant,21.77
+2026-03-24,Quinn Larsen,Restaurant,430.31
+2026-03-24,Riley Novak,Hotel,2221.73
+2026-03-26,Quinn Larsen,Hotel,1988.11
+2026-03-28,Avery Chen,Train,223.61
+2026-03-28,Casey Moreau,Restaurant,25.29
+2026-03-28,Quinn Larsen,Office Supply Co,89.23
+2026-03-28,Riley Novak,Hotel,9.87
+2026-03-29,Sam Okafor,Conference,94.38
+2026-03-30,Drew Kowalski,Office Supply Co,6.37
+2026-03-30,Jordan Patel,Hotel,12.08
+2026-03-30,Taylor Brandt,Software,62.74
+2026-03-31,Casey Moreau,Hotel,20.42
+2026-03-31,Drew Kowalski,Hotel,17.03
+2026-04-02,Casey Moreau,Software,773.44
+2026-04-03,Drew Kowalski,Office Supply Co,751.34
+2026-04-03,Drew Kowalski,Taxi,423.70
+2026-04-03,Jordan Patel,Taxi,26.93
+2026-04-03,Quinn Larsen,Train,270.49
+2026-04-04,Casey Moreau,Office Supply Co,61.57
+2026-04-04,Drew Kowalski,Taxi,81.38
+2026-04-04,Jordan Patel,Hotel,70.53
+2026-04-04,Jordan Patel,Taxi,220.34
+2026-04-04,Riley Novak,Office Supply Co,5.29
+2026-04-05,Riley Novak,Conference,57.81
+2026-04-07,Drew Kowalski,Hotel,18.80
+2026-04-07,Taylor Brandt,Conference,775.63
+2026-04-07,Taylor Brandt,Office Supply Co,46.54
+2026-04-08,Avery Chen,Restaurant,7.62
+2026-04-08,Morgan Silva,Train,830.42
+2026-04-08,Riley Novak,Restaurant,209.57
+2026-04-09,Casey Moreau,Airline,6.47
+2026-04-09,Casey Moreau,Conference,1192.46
+2026-04-09,Riley Novak,Train,37.41
+2026-04-09,Taylor Brandt,Software,313.18
+2026-04-10,Casey Moreau,Train,11.36
+2026-04-11,Jordan Patel,Hotel,46.01
+2026-04-11,Quinn Larsen,Taxi,54.63
+2026-04-11,Riley Novak,Train,50.85
+2026-04-11,Taylor Brandt,Train,90.09
+2026-04-12,Quinn Larsen,Restaurant,108.40
+2026-04-12,Riley Novak,Airline,32.69
+2026-04-12,Riley Novak,Taxi,76.98
+2026-04-12,Sam Okafor,Office Supply Co,5.23
+2026-04-13,Avery Chen,Conference,125.21
+2026-04-13,Drew Kowalski,Software,2429.17
+2026-04-13,Sam Okafor,Restaurant,34.80
+2026-04-14,Casey Moreau,Conference,1781.08
+2026-04-14,Jordan Patel,Office Supply Co,1648.42
+2026-04-14,Taylor Brandt,Train,62.01
+2026-04-15,Avery Chen,Airline,100.73
+2026-04-15,Casey Moreau,Airline,10.05
+2026-04-15,Riley Novak,Software,1751.32
+2026-04-16,Sam Okafor,Train,21.04
+2026-04-17,Avery Chen,Taxi,228.03
+2026-04-17,Casey Moreau,Restaurant,198.65
+2026-04-17,Riley Novak,Train,9.13
+2026-04-18,Quinn Larsen,Office Supply Co,1861.12
+2026-04-18,Quinn Larsen,Taxi,2364.56
+2026-04-19,Avery Chen,Restaurant,5.96
+2026-04-19,Morgan Silva,Train,6.41
+2026-04-20,Quinn Larsen,Restaurant,1711.52
+2026-04-22,Drew Kowalski,Taxi,28.02
+2026-04-22,Jordan Patel,Airline,46.00
+2026-04-22,Riley Novak,Conference,6.33
+2026-04-23,Jordan Patel,Hotel,520.05
+2026-04-24,Avery Chen,Taxi,6.70
+2026-04-24,Casey Moreau,Conference,7.53
+2026-04-25,Avery Chen,Airline,252.75
+2026-04-25,Drew Kowalski,Taxi,235.24
+2026-04-25,Jordan Patel,Software,13.68
+2026-04-25,Sam Okafor,Hotel,13.09
+2026-04-25,Taylor Brandt,Airline,95.84
+2026-04-27,Avery Chen,Conference,93.16
+2026-04-27,Sam Okafor,Conference,107.39
+2026-04-27,Sam Okafor,Conference,317.58
+2026-04-28,Jordan Patel,Hotel,2106.59
+2026-04-28,Jordan Patel,Taxi,42.20
+2026-04-28,Quinn Larsen,Restaurant,318.65
+2026-04-29,Avery Chen,Taxi,12.81
+2026-04-29,Sam Okafor,Office Supply Co,90.33
+2026-04-30,Drew Kowalski,Conference,97.58
+2026-04-30,Morgan Silva,Train,857.13
+2026-04-30,Quinn Larsen,Train,15.90
+2026-05-03,Avery Chen,Restaurant,811.89
+2026-05-03,Drew Kowalski,Hotel,1576.58
+2026-05-03,Taylor Brandt,Restaurant,61.17
+2026-05-04,Jordan Patel,Restaurant,71.86
+2026-05-05,Avery Chen,Office Supply Co,8.34
+2026-05-05,Quinn Larsen,Software,1417.79
+2026-05-05,Sam Okafor,Conference,8.81
+2026-05-05,Taylor Brandt,Office Supply Co,80.49
+2026-05-06,Drew Kowalski,Conference,802.87
+2026-05-06,Jordan Patel,Office Supply Co,6.21
+2026-05-06,Riley Novak,Office Supply Co,21.67
+2026-05-07,Drew Kowalski,Train,6.61
+2026-05-07,Morgan Silva,Airline,110.94
+2026-05-07,Quinn Larsen,Conference,449.30
+2026-05-07,Riley Novak,Airline,63.23
+2026-05-08,Casey Moreau,Airline,13.99
+2026-05-08,Drew Kowalski,Conference,15.93
+2026-05-08,Jordan Patel,Airline,115.55
+2026-05-08,Jordan Patel,Airline,16.46
+2026-05-08,Sam Okafor,Software,2097.99
+2026-05-08,Taylor Brandt,Taxi,474.09
+2026-05-09,Jordan Patel,Airline,6.31
+2026-05-09,Morgan Silva,Office Supply Co,156.99
+2026-05-09,Quinn Larsen,Taxi,219.86
+2026-05-10,Casey Moreau,Software,2404.24
+2026-05-10,Jordan Patel,Office Supply Co,767.17
+2026-05-10,Jordan Patel,Train,1212.41
+2026-05-10,Quinn Larsen,Software,27.59
+2026-05-10,Sam Okafor,Software,50.70
+2026-05-11,Drew Kowalski,Conference,950.86
+2026-05-11,Sam Okafor,Office Supply Co,287.83
+2026-05-12,Quinn Larsen,Airline,1626.53
+2026-05-13,Quinn Larsen,Hotel,2152.29
+2026-05-14,Avery Chen,Taxi,125.80
+2026-05-14,Casey Moreau,Airline,21.24
+2026-05-14,Jordan Patel,Restaurant,8.44
+2026-05-14,Taylor Brandt,Restaurant,830.02
+2026-05-14,Taylor Brandt,Restaurant,995.00
+2026-05-15,Avery Chen,Taxi,28.92
+2026-05-15,Riley Novak,Conference,519.26
+2026-05-16,Avery Chen,Taxi,98.24
+2026-05-16,Casey Moreau,Airline,10.25
+2026-05-17,Quinn Larsen,Office Supply Co,399.34
+2026-05-18,Jordan Patel,Airline,239.11
+2026-05-18,Jordan Patel,Hotel,1712.16
+2026-05-18,Jordan Patel,Office Supply Co,80.12
+2026-05-18,Sam Okafor,Restaurant,55.53
+2026-05-19,Jordan Patel,Airline,43.34
+2026-05-20,Morgan Silva,Conference,658.39
+2026-05-21,Drew Kowalski,Taxi,14.91
+2026-05-21,Morgan Silva,Train,2155.26
+2026-05-21,Quinn Larsen,Hotel,16.97
+2026-05-22,Jordan Patel,Train,83.43
+2026-05-22,Riley Novak,Hotel,31.84
+2026-05-22,Taylor Brandt,Conference,918.96
+2026-05-23,Jordan Patel,Restaurant,114.15
+2026-05-23,Sam Okafor,Restaurant,1945.98
+2026-05-24,Drew Kowalski,Train,70.81
+2026-05-24,Quinn Larsen,Software,18.09
+2026-05-24,Riley Novak,Software,8.28
+2026-05-25,Sam Okafor,Office Supply Co,31.91
+2026-05-25,Taylor Brandt,Taxi,785.32
+2026-05-26,Avery Chen,Conference,431.41
+2026-05-26,Morgan Silva,Software,74.99
+2026-05-26,Riley Novak,Software,318.49
+2026-05-26,Riley Novak,Taxi,13.71
+2026-05-28,Casey Moreau,Taxi,1918.34
+2026-05-28,Morgan Silva,Taxi,890.68
+2026-05-28,Quinn Larsen,Airline,234.07
+2026-05-28,Quinn Larsen,Airline,572.65
+2026-05-29,Avery Chen,Hotel,67.87
+2026-05-29,Sam Okafor,Office Supply Co,411.10
+2026-05-30,Avery Chen,Conference,113.02
+2026-05-30,Drew Kowalski,Train,1139.12
+2026-05-30,Morgan Silva,Conference,28.56
+2026-05-30,Morgan Silva,Train,45.60
+2026-05-31,Riley Novak,Airline,21.32
+2026-05-31,Riley Novak,Office Supply Co,31.13
+2026-05-31,Taylor Brandt,Hotel,709.37
+2026-06-01,Casey Moreau,Office Supply Co,819.46
+2026-06-02,Taylor Brandt,Taxi,70.28
+2026-06-03,Morgan Silva,Airline,9.84
+2026-06-04,Morgan Silva,Airline,15.81
+2026-06-04,Quinn Larsen,Software,478.51
+2026-06-04,Sam Okafor,Software,460.67
+2026-06-05,Casey Moreau,Conference,9.71
+2026-06-05,Jordan Patel,Taxi,655.58
+2026-06-05,Quinn Larsen,Restaurant,503.47
+2026-06-08,Casey Moreau,Conference,266.65
+2026-06-08,Morgan Silva,Office Supply Co,165.07
+2026-06-09,Taylor Brandt,Conference,303.00
+2026-06-09,Taylor Brandt,Conference,956.91
+2026-06-09,Taylor Brandt,Restaurant,350.09
+2026-06-10,Avery Chen,Train,90.60
+2026-06-10,Casey Moreau,Hotel,630.40
+2026-06-13,Casey Moreau,Restaurant,50.71
+2026-06-13,Morgan Silva,Airline,5.69
+2026-06-13,Riley Novak,Hotel,87.92
+2026-06-14,Morgan Silva,Software,25.72
+2026-06-14,Quinn Larsen,Software,98.81
+2026-06-15,Casey Moreau,Office Supply Co,1320.23
+2026-06-15,Casey Moreau,Train,10.42
+2026-06-16,Jordan Patel,Train,442.41
+2026-06-17,Casey Moreau,Taxi,1311.04
+2026-06-17,Jordan Patel,Airline,8.74
+2026-06-18,Riley Novak,Train,16.40
+2026-06-19,Jordan Patel,Office Supply Co,125.05
+2026-06-19,Morgan Silva,Office Supply Co,16.57
+2026-06-19,Sam Okafor,Conference,5.07
+2026-06-21,Drew Kowalski,Office Supply Co,743.34
+2026-06-21,Drew Kowalski,Train,28.89
+2026-06-21,Jordan Patel,Train,53.75
+2026-06-21,Riley Novak,Airline,1930.91
+2026-06-22,Casey Moreau,Airline,69.85
+2026-06-22,Taylor Brandt,Office Supply Co,680.79
+2026-06-23,Taylor Brandt,Conference,885.50
+2026-06-24,Avery Chen,Train,377.83
+2026-06-25,Avery Chen,Train,12.89
+2026-06-26,Drew Kowalski,Airline,28.67
+2026-06-26,Sam Okafor,Hotel,51.94
+2026-06-27,Morgan Silva,Train,139.09
+2026-06-27,Quinn Larsen,Airline,92.50
+2026-06-27,Quinn Larsen,Restaurant,659.46
+2026-06-27,Taylor Brandt,Office Supply Co,837.12
+2026-06-28,Quinn Larsen,Taxi,186.32
+2026-06-28,Taylor Brandt,Software,338.33
+2026-06-30,Drew Kowalski,Airline,7.25
+2026-06-30,Taylor Brandt,Software,888.42
+2026-07-01,Taylor Brandt,Hotel,850.85
+2026-07-02,Avery Chen,Conference,608.46
+2026-07-02,Drew Kowalski,Train,126.92
+2026-07-03,Casey Moreau,Restaurant,10.77
+2026-07-03,Quinn Larsen,Office Supply Co,22.98
+2026-07-04,Sam Okafor,Office Supply Co,1579.87
+2026-07-05,Avery Chen,Taxi,32.31
+2026-07-05,Drew Kowalski,Conference,182.07
+2026-07-06,Avery Chen,Hotel,227.56
+2026-07-06,Avery Chen,Hotel,8.27
+2026-07-06,Drew Kowalski,Office Supply Co,73.55
+2026-07-06,Jordan Patel,Conference,1980.72
+2026-07-07,Avery Chen,Restaurant,187.73
+2026-07-07,Jordan Patel,Train,5.66
+2026-07-08,Morgan Silva,Taxi,1132.89
+2026-07-08,Morgan Silva,Train,1826.64
+2026-07-08,Quinn Larsen,Train,1438.47
+2026-07-08,Sam Okafor,Restaurant,24.98
+2026-07-09,Drew Kowalski,Restaurant,2030.37
+2026-07-10,Avery Chen,Hotel,9.18
+2026-07-10,Casey Moreau,Conference,25.99
+2026-07-10,Quinn Larsen,Office Supply Co,18.05
+2026-07-10,Riley Novak,Office Supply Co,15.84
+2026-07-10,Riley Novak,Office Supply Co,24.32
+2026-07-11,Drew Kowalski,Conference,1094.47
+2026-07-11,Riley Novak,Train,2287.99
+2026-07-12,Casey Moreau,Train,954.92
+2026-07-12,Jordan Patel,Airline,905.14
+2026-07-12,Morgan Silva,Software,55.70
+2026-07-12,Riley Novak,Hotel,6.22
+2026-07-12,Sam Okafor,Airline,26.89
+2026-07-14,Drew Kowalski,Restaurant,14.29
+2026-07-14,Quinn Larsen,Restaurant,2251.68
+2026-07-14,Riley Novak,Office Supply Co,46.01
+2026-07-14,Taylor Brandt,Software,388.80
+2026-07-15,Drew Kowalski,Airline,180.32
+2026-07-15,Morgan Silva,Restaurant,17.42
+2026-07-16,Casey Moreau,Restaurant,9.75
+2026-07-16,Sam Okafor,Restaurant,65.69
+2026-07-16,Sam Okafor,Train,60.17
+2026-07-17,Drew Kowalski,Hotel,942.05
+2026-07-17,Morgan Silva,Train,632.20
+2026-07-17,Riley Novak,Software,679.92
+2026-07-18,Avery Chen,Restaurant,648.96
+2026-07-18,Sam Okafor,Airline,25.37
+2026-07-18,Taylor Brandt,Office Supply Co,338.24
+2026-07-19,Drew Kowalski,Taxi,30.30
+2026-07-19,Drew Kowalski,Train,10.84
+2026-07-19,Morgan Silva,Taxi,34.66
+2026-07-19,Quinn Larsen,Hotel,883.19
+2026-07-19,Sam Okafor,Hotel,2493.10
+2026-07-19,Taylor Brandt,Airline,42.44
+2026-07-20,Avery Chen,Train,1497.63
+2026-07-20,Casey Moreau,Hotel,240.48
+2026-07-20,Jordan Patel,Hotel,78.29
+2026-07-20,Quinn Larsen,Hotel,122.25
+2026-07-20,Quinn Larsen,Taxi,88.66
+2026-07-20,Sam Okafor,Train,1627.96
+2026-07-21,Jordan Patel,Office Supply Co,5.76
+2026-07-21,Sam Okafor,Airline,5.85
+2026-07-22,Riley Novak,Restaurant,23.96
+2026-07-23,Avery Chen,Hotel,59.87
+2026-07-23,Jordan Patel,Taxi,1228.34
+2026-07-23,Riley Novak,Software,378.09
+2026-07-23,Sam Okafor,Restaurant,10.57
+2026-07-23,Taylor Brandt,Taxi,468.42
+2026-07-24,Taylor Brandt,Hotel,475.05
+2026-07-25,Casey Moreau,Airline,778.47
+2026-07-25,Quinn Larsen,Hotel,1610.51
+2026-07-25,Taylor Brandt,Conference,806.43
+2026-07-26,Drew Kowalski,Taxi,638.30
+2026-07-26,Morgan Silva,Office Supply Co,39.91
+2026-07-26,Quinn Larsen,Taxi,687.89
+2026-07-26,Taylor Brandt,Hotel,421.63
+2026-07-27,Casey Moreau,Taxi,15.90
+2026-07-27,Jordan Patel,Airline,2352.25
+2026-07-27,Jordan Patel,Train,12.69
+2026-07-27,Riley Novak,Conference,181.99
+2026-07-27,Sam Okafor,Office Supply Co,295.93
+2026-07-30,Taylor Brandt,Taxi,798.66
+2026-07-31,Quinn Larsen,Hotel,6.09
+2026-07-31,Taylor Brandt,Conference,82.22
+2026-08-01,Avery Chen,Software,2309.20
+2026-08-01,Riley Novak,Airline,6.92
+2026-08-01,Riley Novak,Conference,66.74
+2026-08-02,Casey Moreau,Airline,121.40
+2026-08-02,Riley Novak,Restaurant,88.00
+2026-08-02,Taylor Brandt,Software,469.98
+2026-08-03,Avery Chen,Conference,139.12
+2026-08-03,Drew Kowalski,Taxi,64.84
+2026-08-03,Quinn Larsen,Software,22.62
+2026-08-04,Avery Chen,Hotel,6.40
+2026-08-04,Morgan Silva,Airline,618.36
+2026-08-04,Quinn Larsen,Conference,249.53
+2026-08-04,Sam Okafor,Software,47.67
+2026-08-04,Taylor Brandt,Airline,973.84
+2026-08-04,Taylor Brandt,Conference,419.40
+2026-08-05,Jordan Patel,Office Supply Co,986.02
+2026-08-05,Quinn Larsen,Airline,1255.49
+2026-08-06,Casey Moreau,Conference,56.35
+2026-08-07,Quinn Larsen,Train,341.04
+2026-08-08,Quinn Larsen,Taxi,1359.20
+2026-08-08,Sam Okafor,Software,1223.26
+2026-08-09,Avery Chen,Office Supply Co,1078.35
+2026-08-09,Casey Moreau,Train,48.57
+2026-08-09,Jordan Patel,Hotel,13.83
+2026-08-10,Quinn Larsen,Hotel,35.09
+2026-08-10,Riley Novak,Train,8.65
+2026-08-10,Sam Okafor,Airline,1886.46
+2026-08-11,Avery Chen,Restaurant,2310.38
+2026-08-11,Drew Kowalski,Software,6.45
+2026-08-12,Quinn Larsen,Office Supply Co,373.50
+2026-08-12,Quinn Larsen,Restaurant,5.05
+2026-08-13,Drew Kowalski,Office Supply Co,1124.48
+2026-08-14,Avery Chen,Conference,13.75
+2026-08-14,Jordan Patel,Software,396.74
+2026-08-15,Drew Kowalski,Conference,756.77
+2026-08-16,Taylor Brandt,Office Supply Co,320.57
+2026-08-17,Avery Chen,Conference,764.06
+2026-08-17,Casey Moreau,Taxi,114.73
+2026-08-17,Drew Kowalski,Taxi,121.88
+2026-08-17,Jordan Patel,Taxi,112.26
+2026-08-17,Morgan Silva,Software,7.61
+2026-08-17,Riley Novak,Taxi,14.71
+2026-08-18,Avery Chen,Hotel,30.02
+2026-08-18,Jordan Patel,Hotel,11.76
+2026-08-18,Riley Novak,Airline,1475.07
+2026-08-18,Riley Novak,Airline,212.92
+2026-08-18,Sam Okafor,Hotel,23.49
+2026-08-19,Quinn Larsen,Conference,307.38
+2026-08-19,Sam Okafor,Restaurant,71.46
+2026-08-19,Sam Okafor,Taxi,229.23
+2026-08-20,Drew Kowalski,Conference,2114.66
+2026-08-20,Morgan Silva,Airline,29.17
+2026-08-20,Taylor Brandt,Software,57.28
+2026-08-21,Jordan Patel,Software,5.38
+2026-08-22,Avery Chen,Software,1345.05
+2026-08-22,Casey Moreau,Train,12.24
+2026-08-22,Taylor Brandt,Hotel,76.15
+2026-08-23,Jordan Patel,Software,308.09
+2026-08-24,Drew Kowalski,Conference,144.38
+2026-08-24,Morgan Silva,Office Supply Co,321.93
+2026-08-24,Quinn Larsen,Airline,11.03
+2026-08-24,Riley Novak,Taxi,612.70
+2026-08-25,Quinn Larsen,Restaurant,272.45
+2026-08-26,Avery Chen,Hotel,60.78
+2026-08-26,Quinn Larsen,Office Supply Co,5.75
+2026-08-26,Quinn Larsen,Software,6.19
+2026-08-26,Sam Okafor,Hotel,90.77
+2026-08-27,Casey Moreau,Train,21.64
+2026-08-27,Drew Kowalski,Office Supply Co,409.75
+2026-08-27,Morgan Silva,Software,51.57
+2026-08-28,Drew Kowalski,Restaurant,433.02
+2026-08-28,Morgan Silva,Train,1395.57
+2026-08-28,Quinn Larsen,Taxi,2452.31
+2026-08-29,Morgan Silva,Taxi,336.96
+2026-08-29,Quinn Larsen,Restaurant,45.48
+2026-08-29,Taylor Brandt,Software,463.76
+2026-08-30,Avery Chen,Conference,25.11
+2026-08-30,Casey Moreau,Airline,927.30
+2026-08-30,Drew Kowalski,Office Supply Co,37.55
+2026-08-31,Riley Novak,Restaurant,15.63
+2026-08-31,Sam Okafor,Train,5.59
+2026-09-01,Morgan Silva,Hotel,600.75
+2026-09-01,Riley Novak,Train,428.59
+2026-09-01,Sam Okafor,Restaurant,132.11
+2026-09-02,Avery Chen,Software,1259.88
+2026-09-02,Casey Moreau,Airline,428.13
+2026-09-02,Casey Moreau,Hotel,9.33
+2026-09-03,Avery Chen,Conference,1428.36
+2026-09-03,Avery Chen,Hotel,101.47
+2026-09-03,Sam Okafor,Office Supply Co,1439.66
+2026-09-04,Avery Chen,Airline,258.57
+2026-09-04,Riley Novak,Conference,155.60
+2026-09-04,Sam Okafor,Office Supply Co,7.31
+2026-09-05,Drew Kowalski,Airline,10.19
+2026-09-05,Quinn Larsen,Software,84.92
+2026-09-05,Riley Novak,Software,35.42
+2026-09-05,Sam Okafor,Software,160.24
+2026-09-06,Riley Novak,Airline,66.99
+2026-09-07,Drew Kowalski,Hotel,1809.06
+2026-09-07,Morgan Silva,Conference,220.88
+2026-09-08,Jordan Patel,Train,25.84
+2026-09-09,Drew Kowalski,Train,9.88
+2026-09-09,Quinn Larsen,Hotel,672.00
+2026-09-09,Quinn Larsen,Taxi,377.63
+2026-09-09,Sam Okafor,Software,346.97
+2026-09-10,Morgan Silva,Train,160.12
+2026-09-10,Riley Novak,Train,11.44
+2026-09-10,Sam Okafor,Hotel,961.47
+2026-09-11,Quinn Larsen,Office Supply Co,199.48
+2026-09-12,Avery Chen,Software,344.41
+2026-09-12,Morgan Silva,Airline,170.71
+2026-09-12,Sam Okafor,Train,1329.86
+2026-09-12,Taylor Brandt,Taxi,947.58
+2026-09-13,Quinn Larsen,Hotel,14.05
+2026-09-13,Sam Okafor,Conference,28.14
+2026-09-14,Jordan Patel,Taxi,11.30
+2026-09-14,Morgan Silva,Software,1433.90
+2026-09-16,Casey Moreau,Airline,119.52
+2026-09-16,Jordan Patel,Airline,11.92
+2026-09-16,Jordan Patel,Restaurant,154.11
+2026-09-16,Riley Novak,Conference,14.57
+2026-09-16,Sam Okafor,Train,7.62
+2026-09-16,Taylor Brandt,Hotel,624.01
+2026-09-17,Jordan Patel,Office Supply Co,1746.04
+2026-09-17,Jordan Patel,Restaurant,33.96
+2026-09-17,Morgan Silva,Restaurant,42.76
+2026-09-17,Quinn Larsen,Office Supply Co,16.49
+2026-09-17,Riley Novak,Hotel,132.14
+2026-09-18,Taylor Brandt,Restaurant,65.25
+2026-09-19,Drew Kowalski,Airline,11.98
+2026-09-19,Sam Okafor,Conference,35.66
+2026-09-20,Jordan Patel,Hotel,1968.30
+2026-09-20,Quinn Larsen,Conference,5.54
+2026-09-20,Riley Novak,Taxi,17.09
+2026-09-21,Jordan Patel,Software,61.70
+2026-09-21,Jordan Patel,Train,95.91
+2026-09-22,Avery Chen,Conference,5.79
+2026-09-22,Drew Kowalski,Conference,7.81
+2026-09-23,Quinn Larsen,Taxi,333.55
+2026-09-23,Quinn Larsen,Train,43.67
+2026-09-23,Taylor Brandt,Office Supply Co,91.37
+2026-09-24,Taylor Brandt,Office Supply Co,302.73
+2026-09-24,Taylor Brandt,Software,345.03
+2026-09-25,Casey Moreau,Office Supply Co,2109.15
+2026-09-25,Drew Kowalski,Restaurant,36.87
+2026-09-25,Quinn Larsen,Train,42.24
+2026-09-26,Avery Chen,Conference,108.85
+2026-09-26,Jordan Patel,Train,119.81
+2026-09-26,Sam Okafor,Conference,25.52
+2026-09-26,Sam Okafor,Restaurant,1768.31
+2026-09-27,Avery Chen,Taxi,529.22
+2026-09-27,Drew Kowalski,Conference,29.73
+2026-09-27,Jordan Patel,Hotel,412.81
+2026-09-27,Morgan Silva,Restaurant,157.09
+2026-09-27,Taylor Brandt,Train,728.48
+2026-09-28,Avery Chen,Hotel,31.98
+2026-09-29,Jordan Patel,Office Supply Co,563.18
+2026-09-29,Quinn Larsen,Train,8.17
+2026-09-29,Taylor Brandt,Hotel,45.53
+2026-10-01,Casey Moreau,Hotel,1277.78
+2026-10-01,Casey Moreau,Office Supply Co,20.21
+2026-10-03,Quinn Larsen,Hotel,169.22
+2026-10-03,Riley Novak,Hotel,970.21
+2026-10-03,Taylor Brandt,Software,929.44
+2026-10-05,Quinn Larsen,Train,17.92
+2026-10-05,Taylor Brandt,Taxi,470.36
+2026-10-06,Jordan Patel,Taxi,67.82
+2026-10-07,Morgan Silva,Software,177.79
+2026-10-07,Taylor Brandt,Software,357.43
+2026-10-08,Avery Chen,Airline,151.49
+2026-10-08,Quinn Larsen,Office Supply Co,672.67
+2026-10-08,Riley Novak,Software,101.27
+2026-10-09,Avery Chen,Taxi,28.19
+2026-10-09,Casey Moreau,Office Supply Co,982.49
+2026-10-09,Sam Okafor,Conference,19.68
+2026-10-09,Sam Okafor,Hotel,17.30
+2026-10-11,Sam Okafor,Hotel,152.38
+2026-10-12,Casey Moreau,Hotel,128.21
+2026-10-12,Jordan Patel,Train,7.36
+2026-10-12,Morgan Silva,Software,10.47
+2026-10-12,Sam Okafor,Restaurant,8.83
+2026-10-13,Avery Chen,Conference,176.67
+2026-10-13,Drew Kowalski,Train,49.89
+2026-10-13,Taylor Brandt,Office Supply Co,365.09
+2026-10-14,Drew Kowalski,Office Supply Co,97.53
+2026-10-14,Jordan Patel,Restaurant,1289.55
+2026-10-15,Taylor Brandt,Software,60.10
+2026-10-16,Avery Chen,Restaurant,7.26
+2026-10-16,Morgan Silva,Office Supply Co,110.54
+2026-10-17,Casey Moreau,Taxi,1442.55
+2026-10-18,Avery Chen,Hotel,12.84
+2026-10-19,Morgan Silva,Taxi,22.60
+2026-10-19,Sam Okafor,Office Supply Co,1526.81
+2026-10-20,Avery Chen,Taxi,34.11
+2026-10-20,Casey Moreau,Restaurant,1227.01
+2026-10-21,Quinn Larsen,Software,193.22
+2026-10-21,Taylor Brandt,Software,392.41
+2026-10-22,Drew Kowalski,Airline,202.40
+2026-10-22,Morgan Silva,Software,378.81
+2026-10-22,Quinn Larsen,Taxi,819.39
+2026-10-22,Taylor Brandt,Conference,53.91
+2026-10-22,Taylor Brandt,Hotel,658.00
+2026-10-23,Avery Chen,Airline,190.97
+2026-10-23,Casey Moreau,Conference,12.44
+2026-10-23,Quinn Larsen,Office Supply Co,1771.94
+2026-10-24,Avery Chen,Hotel,710.57
+2026-10-24,Quinn Larsen,Conference,21.07
+2026-10-24,Riley Novak,Hotel,16.15
+2026-10-25,Quinn Larsen,Restaurant,26.06
+2026-10-26,Drew Kowalski,Airline,34.02
+2026-10-26,Taylor Brandt,Restaurant,452.80
+2026-10-27,Jordan Patel,Restaurant,715.34
+2026-10-27,Morgan Silva,Restaurant,71.96
+2026-10-27,Taylor Brandt,Conference,379.29
+2026-10-28,Drew Kowalski,Office Supply Co,170.37
+2026-10-28,Drew Kowalski,Software,534.64
+2026-10-28,Sam Okafor,Hotel,105.32
+2026-10-29,Casey Moreau,Conference,11.51
+2026-10-29,Drew Kowalski,Hotel,198.13
+2026-10-30,Casey Moreau,Restaurant,571.18
+2026-10-31,Drew Kowalski,Taxi,814.41
+2026-11-01,Casey Moreau,Train,277.42
+2026-11-01,Morgan Silva,Taxi,198.76
+2026-11-01,Riley Novak,Software,12.45
+2026-11-03,Drew Kowalski,Hotel,267.65
+2026-11-03,Jordan Patel,Office Supply Co,22.59
+2026-11-04,Avery Chen,Airline,6.95
+2026-11-04,Casey Moreau,Train,22.17
+2026-11-05,Avery Chen,Hotel,48.22
+2026-11-05,Casey Moreau,Train,1699.51
+2026-11-05,Morgan Silva,Restaurant,606.60
+2026-11-06,Quinn Larsen,Airline,493.46
+2026-11-07,Drew Kowalski,Software,7.17
+2026-11-07,Morgan Silva,Airline,456.47
+2026-11-07,Riley Novak,Office Supply Co,41.26
+2026-11-08,Morgan Silva,Airline,586.35
+2026-11-08,Taylor Brandt,Airline,97.52
+2026-11-09,Casey Moreau,Taxi,551.68
+2026-11-09,Morgan Silva,Conference,6.67
+2026-11-09,Quinn Larsen,Hotel,1276.63
+2026-11-09,Riley Novak,Restaurant,16.06
+2026-11-10,Casey Moreau,Office Supply Co,14.84
+2026-11-10,Drew Kowalski,Restaurant,322.65
+2026-11-11,Quinn Larsen,Airline,45.69
+2026-11-12,Casey Moreau,Airline,510.16
+2026-11-12,Morgan Silva,Hotel,12.50
+2026-11-13,Quinn Larsen,Taxi,13.10
+2026-11-14,Riley Novak,Restaurant,61.96
+2026-11-15,Casey Moreau,Conference,1614.96
+2026-11-15,Sam Okafor,Airline,170.98
+2026-11-16,Casey Moreau,Taxi,864.72
+2026-11-16,Quinn Larsen,Conference,263.46
+2026-11-17,Morgan Silva,Hotel,11.03
+2026-11-17,Morgan Silva,Hotel,574.41
+2026-11-17,Riley Novak,Airline,588.85
+2026-11-18,Jordan Patel,Restaurant,5.63
+2026-11-18,Quinn Larsen,Hotel,38.19
+2026-11-18,Taylor Brandt,Hotel,95.45
+2026-11-19,Jordan Patel,Taxi,21.31
+2026-11-19,Morgan Silva,Train,732.81
+2026-11-19,Quinn Larsen,Software,13.26
+2026-11-19,Taylor Brandt,Airline,441.70
+2026-11-20,Drew Kowalski,Hotel,89.39
+2026-11-20,Drew Kowalski,Restaurant,1307.98
+2026-11-21,Avery Chen,Conference,24.05
+2026-11-21,Casey Moreau,Office Supply Co,8.63
+2026-11-21,Quinn Larsen,Airline,187.34
+2026-11-21,Quinn Larsen,Restaurant,16.66
+2026-11-22,Avery Chen,Restaurant,20.05
+2026-11-22,Avery Chen,Software,39.61
+2026-11-22,Casey Moreau,Train,1040.83
+2026-11-22,Morgan Silva,Airline,279.00
+2026-11-23,Casey Moreau,Office Supply Co,12.32
+2026-11-23,Jordan Patel,Hotel,47.20
+2026-11-24,Riley Novak,Restaurant,663.33
+2026-11-24,Riley Novak,Taxi,138.61
+2026-11-25,Casey Moreau,Restaurant,1611.17
+2026-11-25,Drew Kowalski,Software,8.76
+2026-11-25,Riley Novak,Software,754.16
+2026-11-26,Avery Chen,Hotel,8.49
+2026-11-26,Jordan Patel,Taxi,303.87
+2026-11-26,Riley Novak,Software,17.08
+2026-11-26,Sam Okafor,Train,1115.82
+2026-11-27,Casey Moreau,Conference,17.93
+2026-11-28,Avery Chen,Train,182.16
+2026-11-28,Sam Okafor,Office Supply Co,68.24
+2026-11-28,Sam Okafor,Train,967.33
+2026-11-29,Casey Moreau,Restaurant,68.26
+2026-11-30,Taylor Brandt,Restaurant,47.40
+2026-12-01,Casey Moreau,Taxi,1850.73
+2026-12-01,Riley Novak,Airline,89.65
+2026-12-02,Avery Chen,Train,12.44
+2026-12-02,Morgan Silva,Hotel,106.89
+2026-12-02,Quinn Larsen,Airline,38.53
+2026-12-03,Avery Chen,Taxi,1702.79
+2026-12-03,Jordan Patel,Software,108.77
+2026-12-03,Jordan Patel,Software,1289.92
+2026-12-03,Taylor Brandt,Hotel,775.52
+2026-12-04,Jordan Patel,Train,131.88
+2026-12-04,Morgan Silva,Train,48.82
+2026-12-05,Sam Okafor,Taxi,29.59
+2026-12-06,Morgan Silva,Airline,15.47
+2026-12-07,Avery Chen,Office Supply Co,7.51
+2026-12-07,Jordan Patel,Office Supply Co,936.32
+2026-12-07,Taylor Brandt,Hotel,305.06

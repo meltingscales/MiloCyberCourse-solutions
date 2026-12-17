@@ -228,12 +228,176 @@ def critters(seed=8):
     return buf.getvalue()
 
 
+def sales_xlsx(seed=9):
+    """4i: one sheet per quarter. Bytes, so the file is fixed apart from zip timestamps."""
+    from openpyxl import Workbook
+    rng = random.Random(seed)
+    reps = {"Avery Chen": "North", "Jordan Patel": "South", "Sam Okafor": "East", "Riley Novak": "West",
+            "Casey Moreau": "North", "Quinn Larsen": "East", "Morgan Silva": "South"}
+    products = {"Widget": 19.99, "Gadget": 49.5, "Gizmo": 125.0, "Doohickey": 7.25}
+    wb = Workbook()
+    wb.remove(wb.active)
+    for q in ("Q1", "Q2", "Q3", "Q4"):
+        ws = wb.create_sheet(q)
+        ws.append(["rep", "region", "product", "units", "unit_price"])
+        for _ in range(rng.randint(28, 40)):
+            rep = rng.choice(sorted(reps))
+            if q == "Q3" and rep == "Riley Novak":
+                continue  # Riley was on leave in Q3: missing values become 0 in the report
+            product = rng.choice(sorted(products))
+            ws.append([rep, reps[rep], product, rng.randint(1, 40), products[product]])
+    wb.properties.created = wb.properties.modified = datetime(2026, 12, 1)
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def signups_messy(seed=10):
+    """4j: the same kind of person written five different ways."""
+    rng = random.Random(seed)
+    first = ["alex", "sam", "jordan", "taylor", "casey", "riley", "morgan", "jamie", "drew", "quinn", "avery",
+             "parker", "reese", "skyler", "rowan", "emery", "finley", "harper", "kai", "logan", "nova", "mary ann"]
+    last = ["chen", "patel", "okafor", "novak", "moreau", "larsen", "silva", "kowalski", "o'neil", "van dyke"]
+    countries = {"US": ["USA", "U.S.", "us", "United States", "united states of america", "U.S.A."],
+                 "CA": ["Canada", "CA", "canada "], "GB": ["UK", "U.K.", "United Kingdom", "great britain", "GB"],
+                 "DE": ["Germany", "DE", "deutschland"], "": ["", "N/A", "?"]}
+    rows = []
+    for i in range(160):
+        f, l = rng.choice(first), rng.choice(last)
+        name = f"{f} {l}"
+        name = rng.choice([name, name.upper(), name.title(), f"  {name}  ", f"{f}   {l}"])
+        email = f"{f.replace(' ', '')}.{l.replace(chr(39), '').replace(' ', '')}{rng.randint(1, 99)}@example.com"
+        email = rng.choice([email, email.upper(), f" {email}", email.capitalize()])
+        d = datetime(2026, 1, 1) + timedelta(days=rng.randint(0, 330))
+        date = rng.choice([d.strftime("%Y-%m-%d"), d.strftime("%m/%d/%Y"), d.strftime("%d %b %Y"),
+                           d.strftime("%B %d, %Y"), d.strftime("%Y/%m/%d")])
+        if rng.random() < 0.04:
+            date = rng.choice(["", "yesterday", "13/45/2026"])
+        age = rng.randint(13, 80)
+        age = rng.choice([str(age), str(age), f"{age}.0", f" {age} "])
+        if rng.random() < 0.08:
+            age = rng.choice(["", "N/A", "unknown", "-5", "200"])
+        country = rng.choice(countries[rng.choices(list(countries), weights=[50, 15, 15, 10, 5])[0]])
+        if rng.random() < 0.03:
+            email = rng.choice(["", "   ", "not-an-email"])
+        rows.append([name, email, date, age, country])
+        if rng.random() < 0.12 and email.strip():
+            dup = list(rows[-1])
+            dup[1] = dup[1].strip().lower() if rng.random() < 0.5 else dup[1].upper()
+            rows.append(dup)  # signed up twice
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["name", "email", "signup_date", "age", "country"])
+    w.writerows(rows)
+    return buf.getvalue()
+
+
+def streaming_json(seed=11):
+    """4k: the shape of Spotify's "Extended streaming history" export, with made-up artists."""
+    import json
+    rng = random.Random(seed)
+    artists = {"The Null Pointers": ["Segfault Serenade", "Dangling Heart", "Malloc Me Maybe"],
+               "Kernel Panic": ["Blue Screen Blues", "Reboot", "Stack Trace"],
+               "DJ Bitshift": ["Left Shift", "XOR Love", "Overflow"],
+               "Lo-Fi Lattice": ["Study Beats 1", "Study Beats 2", "Rainy Terminal"],
+               "Mx. Firewall": ["Port 443", "Deny All", "Packet Heart"],
+               "Recursion": ["Recursion", "Base Case"]}
+    weights = [30, 20, 15, 25, 8, 2]
+    plays = []
+    t = datetime(2026, 9, 1, 7, 0, 0)
+    for _ in range(900):
+        t += timedelta(minutes=rng.choice([3, 3, 4, 4, 5, 30, 120, 600]))
+        if t.hour < 7:
+            t = t.replace(hour=7)
+        artist = rng.choices(list(artists), weights=weights)[0]
+        track = rng.choice(artists[artist])
+        full = rng.randint(150_000, 260_000)
+        ms = full if rng.random() < 0.75 else rng.randint(1_000, 29_000)
+        plays.append({"ts": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "platform": "android", "ms_played": ms,
+                      "conn_country": "US", "master_metadata_track_name": track,
+                      "master_metadata_album_artist_name": artist, "spotify_track_uri": f"spotify:track:{rng.getrandbits(64):016x}",
+                      "reason_end": "trackdone" if ms == full else "fwdbtn", "shuffle": rng.random() < 0.4, "skipped": ms != full})
+    for _ in range(6):  # podcasts have no track/artist: skip them
+        plays.insert(rng.randrange(len(plays)), {"ts": plays[0]["ts"], "platform": "android", "ms_played": 1_800_000,
+                     "master_metadata_track_name": None, "master_metadata_album_artist_name": None,
+                     "episode_name": "Darknet Diaries-style episode", "skipped": False})
+    return json.dumps(plays, indent=1) + "\n"
+
+
+def emails(seed=12):
+    """4l: email metadata with labels. Malicious domains use the reserved .example / .test TLDs."""
+    rng = random.Random(seed)
+    brands = {"paypal": "paypal.com", "microsoft": "microsoft.com", "netflix": "netflix.com", "amazon": "amazon.com"}
+    friends = ["Grandma", "Coach Rivera", "Ms. Alvarez", "Jordan", "Sam", "The Book Club"]
+    rows = []
+    for i in range(240):
+        phish = rng.random() < 0.4
+        brand = rng.choice(sorted(brands))
+        B = brand.capitalize()
+        if phish:
+            kind = rng.choice(["brand", "brand", "ip", "plain", "reply"])
+            from_name = B if kind != "plain" else rng.choice(friends)
+            fake = rng.choice([f"{brand}-security.example", f"secure-{brand}-login.test", f"{brand}.account-verify.example",
+                               "mail-notice.test"])
+            from_addr = f"no-reply@{fake}" if kind != "plain" else f"{from_name.split()[-1].lower()}{rng.randint(1, 99)}@freemail.example"
+            reply_to = f"support@{rng.choice(['helpdesk-team.test', fake])}" if kind in ("reply", "brand") and rng.random() < 0.6 else ""
+            subject = rng.choice([f"URGENT: your {B} account is suspended", f"Action required: verify your {B} account",
+                                  "Unusual sign-in activity", "Your invoice is attached", "Re: quick favor",
+                                  f"Final notice from {B}", "You have won a gift card!"])
+            body = rng.choice(["Your account will be closed within 24 hours. Verify your password immediately.",
+                               "We detected unusual activity. Login now to confirm your identity.",
+                               "Please review the attached invoice and confirm payment today.",
+                               "Are you free? I need you to buy gift cards for me, it's urgent.",
+                               "Click below to claim your reward before it expires."])
+            if kind == "ip":
+                links = f"http://{rng.randint(11, 220)}.{rng.randint(0, 255)}.{rng.randint(0, 255)}.{rng.randint(1, 254)}/{brand}/login"
+            elif kind == "plain":
+                links = rng.choice(["", f"https://docs-share.example/{rng.getrandbits(32):x}"])
+            else:
+                links = f"{rng.choice(['http', 'https'])}://{fake}/verify?id={rng.getrandbits(24):x}"
+            if rng.random() < 0.15:  # some phish are quiet and well made: no rule catches them
+                subject, body, reply_to = "Document shared with you", "A document has been shared with you.", ""
+        else:
+            kind = rng.choice(["brand", "friend", "friend", "newsletter"])
+            if kind == "brand":
+                from_name, from_addr = B, f"no-reply@{brands[brand]}"
+                subject = rng.choice([f"Your {B} receipt", "Your monthly statement is ready", "New sign-in to your account",
+                                      "Your order has shipped"])
+                body = rng.choice(["Thanks for your purchase.", "If this was you, no action is needed.",
+                                   "Your statement is available in the app."])
+                links = f"https://www.{brands[brand]}/account"
+            elif kind == "newsletter":
+                from_name, from_addr = "Robotics Club", "news@robotics-club.example.org"
+                subject = rng.choice(["Meeting moved to Thursday", "URGENT: bring your laptop tomorrow", "Competition results!"])
+                body = "See you there. Reply if you can't make it."
+                links = "https://robotics-club.example.org/calendar"
+            else:
+                from_name = rng.choice(friends)
+                from_addr = f"{from_name.split()[-1].lower().strip('.')}{rng.randint(1, 99)}@freemail.example"
+                subject = rng.choice(["Dinner Sunday?", "Photos from the trip", "homework question", "Re: practice",
+                                      "Password for the wifi"])
+                body = rng.choice(["Let me know!", "Here they are.", "Can you call me later? Not urgent.",
+                                   "The wifi password is on the fridge."])
+                links = rng.choice(["", "", "https://photos.example.com/album/42"])
+            reply_to = ""
+        rows.append([i + 1, from_name, from_addr, reply_to, subject, body, links, "phish" if phish else "ham"])
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["id", "from_name", "from_address", "reply_to", "subject", "body", "links", "label"])
+    w.writerows(rows)
+    return buf.getvalue()
+
+
 FILES = {
     "4c_access_log/access.log": access_log,
     "4d_auth_log/auth.log": auth_log,
     "4e_passwords/breach.csv": passwords,
     "4f_benford/expenses.csv": expenses,
     "4g_pandas/critters.csv": critters,
+    "4i_excel/sales.xlsx": sales_xlsx,
+    "4j_cleanup/signups_messy.csv": signups_messy,
+    "4k_my_data/sample_streaming_history.json": streaming_json,
+    "4l_phishing/emails.csv": emails,
 }
 
 
@@ -244,8 +408,11 @@ def main():
         for root in targets:
             out = root / C4 / rel
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(data, encoding="utf-8", newline="\n")
-        print(f"wrote {rel} ({data.count(chr(10))} lines)")
+            if isinstance(data, bytes):
+                out.write_bytes(data)
+            else:
+                out.write_text(data, encoding="utf-8", newline="\n")
+        print(f"wrote {rel} ({len(data):,} bytes)")
 
 
 if __name__ == "__main__":

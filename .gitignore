@@ -8,3 +8,8 @@ build/
 *.exe
 a.out
 .venv/
+
+# outputs written by running the course4 references
+courses/course4-pythonExcel/4h_charts/*.png
+courses/course4-pythonExcel/4i_excel/report.xlsx
+courses/course4-pythonExcel/4j_cleanup/signups_clean.csv

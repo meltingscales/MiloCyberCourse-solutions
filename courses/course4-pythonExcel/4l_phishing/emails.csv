@@ -1,0 +1,241 @@
+id,from_name,from_address,reply_to,subject,body,links,label
+1,Jordan,jordan2@freemail.example,,homework question,The wifi password is on the fridge.,,ham
+2,Sam,sam1@freemail.example,,Password for the wifi,Here they are.,,ham
+3,Netflix,no-reply@netflix-security.example,support@helpdesk-team.test,URGENT: your Netflix account is suspended,Click below to claim your reward before it expires.,https://netflix-security.example/verify?id=ae729a,phish
+4,Amazon,no-reply@amazon.com,,Your monthly statement is ready,Thanks for your purchase.,https://www.amazon.com/account,ham
+5,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+6,Sam,sam72@freemail.example,,Photos from the trip,Let me know!,https://photos.example.com/album/42,ham
+7,Sam,sam86@freemail.example,,Re: quick favor,"Are you free? I need you to buy gift cards for me, it's urgent.",https://docs-share.example/7a0d7bda,phish
+8,The Book Club,club34@freemail.example,,homework question,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+9,Netflix,no-reply@netflix.account-verify.example,support@netflix.account-verify.example,Unusual sign-in activity,Click below to claim your reward before it expires.,http://netflix.account-verify.example/verify?id=73465,phish
+10,Amazon,no-reply@amazon.com,,Your monthly statement is ready,Your statement is available in the app.,https://www.amazon.com/account,ham
+11,Sam,sam14@freemail.example,,Password for the wifi,Here they are.,,ham
+12,Netflix,no-reply@mail-notice.test,support@mail-notice.test,Re: quick favor,Your account will be closed within 24 hours. Verify your password immediately.,https://mail-notice.test/verify?id=5e4945,phish
+13,Coach Rivera,rivera60@freemail.example,,Re: quick favor,Please review the attached invoice and confirm payment today.,,phish
+14,Amazon,no-reply@amazon.account-verify.example,,Action required: verify your Amazon account,We detected unusual activity. Login now to confirm your identity.,http://214.4.20.64/amazon/login,phish
+15,Microsoft,no-reply@microsoft.com,,New sign-in to your account,Your statement is available in the app.,https://www.microsoft.com/account,ham
+16,Sam,sam65@freemail.example,,Re: practice,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+17,Paypal,no-reply@mail-notice.test,support@helpdesk-team.test,Unusual sign-in activity,Please review the attached invoice and confirm payment today.,https://mail-notice.test/verify?id=b466f1,phish
+18,Netflix,no-reply@netflix.com,,Your Netflix receipt,Your statement is available in the app.,https://www.netflix.com/account,ham
+19,Coach Rivera,rivera26@freemail.example,,Your invoice is attached,"Are you free? I need you to buy gift cards for me, it's urgent.",,phish
+20,Netflix,no-reply@netflix.com,,Your order has shipped,"If this was you, no action is needed.",https://www.netflix.com/account,ham
+21,Sam,sam72@freemail.example,,homework question,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+22,Microsoft,no-reply@microsoft.com,,Your monthly statement is ready,Thanks for your purchase.,https://www.microsoft.com/account,ham
+23,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+24,Paypal,no-reply@paypal.account-verify.example,support@paypal.account-verify.example,You have won a gift card!,Click below to claim your reward before it expires.,https://paypal.account-verify.example/verify?id=9f427f,phish
+25,Paypal,no-reply@secure-paypal-login.test,support@secure-paypal-login.test,Unusual sign-in activity,Your account will be closed within 24 hours. Verify your password immediately.,https://secure-paypal-login.test/verify?id=244d92,phish
+26,The Book Club,club85@freemail.example,,Re: practice,Can you call me later? Not urgent.,,ham
+27,Paypal,no-reply@mail-notice.test,support@helpdesk-team.test,Final notice from Paypal,Click below to claim your reward before it expires.,https://mail-notice.test/verify?id=74fb05,phish
+28,Microsoft,no-reply@microsoft.account-verify.example,support@helpdesk-team.test,Final notice from Microsoft,"Are you free? I need you to buy gift cards for me, it's urgent.",https://microsoft.account-verify.example/verify?id=386acd,phish
+29,Netflix,no-reply@mail-notice.test,support@helpdesk-team.test,Your invoice is attached,"Are you free? I need you to buy gift cards for me, it's urgent.",http://mail-notice.test/verify?id=d4e853,phish
+30,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+31,Amazon,no-reply@amazon.account-verify.example,support@helpdesk-team.test,Unusual sign-in activity,"Are you free? I need you to buy gift cards for me, it's urgent.",https://amazon.account-verify.example/verify?id=a1edc5,phish
+32,Microsoft,no-reply@secure-microsoft-login.test,support@helpdesk-team.test,Your invoice is attached,Please review the attached invoice and confirm payment today.,https://secure-microsoft-login.test/verify?id=6894b9,phish
+33,Coach Rivera,rivera17@freemail.example,,homework question,Let me know!,https://photos.example.com/album/42,ham
+34,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+35,Jordan,jordan99@freemail.example,,Re: practice,The wifi password is on the fridge.,,ham
+36,Coach Rivera,rivera33@freemail.example,,Dinner Sunday?,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+37,Coach Rivera,rivera40@freemail.example,,Photos from the trip,Let me know!,https://photos.example.com/album/42,ham
+38,Amazon,no-reply@secure-amazon-login.test,support@secure-amazon-login.test,Action required: verify your Amazon account,We detected unusual activity. Login now to confirm your identity.,https://secure-amazon-login.test/verify?id=8bd173,phish
+39,The Book Club,club64@freemail.example,,Password for the wifi,Here they are.,,ham
+40,Amazon,no-reply@mail-notice.test,support@mail-notice.test,Your invoice is attached,Please review the attached invoice and confirm payment today.,https://mail-notice.test/verify?id=da53e6,phish
+41,Netflix,no-reply@netflix.com,,Your monthly statement is ready,"If this was you, no action is needed.",https://www.netflix.com/account,ham
+42,Netflix,no-reply@netflix.com,,Your order has shipped,Your statement is available in the app.,https://www.netflix.com/account,ham
+43,Netflix,no-reply@netflix.com,,Your monthly statement is ready,"If this was you, no action is needed.",https://www.netflix.com/account,ham
+44,Grandma,grandma2@freemail.example,,Action required: verify your Amazon account,Your account will be closed within 24 hours. Verify your password immediately.,,phish
+45,Jordan,jordan97@freemail.example,,homework question,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+46,Jordan,jordan12@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,,ham
+47,Ms. Alvarez,alvarez16@freemail.example,,Re: practice,Here they are.,https://photos.example.com/album/42,ham
+48,Microsoft,no-reply@microsoft-security.example,support@microsoft-security.example,You have won a gift card!,"Are you free? I need you to buy gift cards for me, it's urgent.",https://microsoft-security.example/verify?id=56f646,phish
+49,Coach Rivera,rivera80@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,,ham
+50,Paypal,no-reply@secure-paypal-login.test,,You have won a gift card!,Click below to claim your reward before it expires.,http://181.225.142.65/paypal/login,phish
+51,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+52,Microsoft,no-reply@microsoft.account-verify.example,support@microsoft.account-verify.example,Unusual sign-in activity,Please review the attached invoice and confirm payment today.,https://microsoft.account-verify.example/verify?id=f18a2e,phish
+53,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+54,Coach Rivera,rivera38@freemail.example,,homework question,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+55,The Book Club,club69@freemail.example,,Dinner Sunday?,Let me know!,,ham
+56,Paypal,no-reply@paypal.account-verify.example,support@paypal.account-verify.example,Action required: verify your Paypal account,Please review the attached invoice and confirm payment today.,http://paypal.account-verify.example/verify?id=d756e0,phish
+57,Netflix,no-reply@secure-netflix-login.test,support@secure-netflix-login.test,Final notice from Netflix,Please review the attached invoice and confirm payment today.,https://secure-netflix-login.test/verify?id=21e8a0,phish
+58,Ms. Alvarez,alvarez92@freemail.example,,You have won a gift card!,We detected unusual activity. Login now to confirm your identity.,https://docs-share.example/3d3b8dd0,phish
+59,Jordan,jordan40@freemail.example,,Photos from the trip,Let me know!,,ham
+60,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+61,The Book Club,club67@freemail.example,,Re: practice,Can you call me later? Not urgent.,,ham
+62,Paypal,no-reply@secure-paypal-login.test,support@helpdesk-team.test,Re: quick favor,Please review the attached invoice and confirm payment today.,http://secure-paypal-login.test/verify?id=289359,phish
+63,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+64,Coach Rivera,rivera49@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+65,Coach Rivera,rivera98@freemail.example,,Password for the wifi,Let me know!,,ham
+66,Paypal,no-reply@mail-notice.test,,Action required: verify your Paypal account,Click below to claim your reward before it expires.,http://mail-notice.test/verify?id=6f9ae7,phish
+67,Jordan,jordan11@freemail.example,,Dinner Sunday?,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+68,Paypal,no-reply@paypal.com,,New sign-in to your account,"If this was you, no action is needed.",https://www.paypal.com/account,ham
+69,Grandma,grandma68@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,,ham
+70,Paypal,no-reply@mail-notice.test,,Re: quick favor,Your account will be closed within 24 hours. Verify your password immediately.,http://209.23.146.167/paypal/login,phish
+71,Netflix,no-reply@netflix.com,,Your Netflix receipt,Thanks for your purchase.,https://www.netflix.com/account,ham
+72,Microsoft,no-reply@secure-microsoft-login.test,support@helpdesk-team.test,Action required: verify your Microsoft account,Click below to claim your reward before it expires.,https://secure-microsoft-login.test/verify?id=fa57d4,phish
+73,Ms. Alvarez,alvarez59@freemail.example,,Password for the wifi,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+74,Microsoft,no-reply@microsoft-security.example,,Unusual sign-in activity,"Are you free? I need you to buy gift cards for me, it's urgent.",http://204.222.105.44/microsoft/login,phish
+75,Ms. Alvarez,alvarez13@freemail.example,,Password for the wifi,The wifi password is on the fridge.,,ham
+76,Netflix,no-reply@netflix.com,,New sign-in to your account,Your statement is available in the app.,https://www.netflix.com/account,ham
+77,Sam,sam72@freemail.example,,homework question,Here they are.,,ham
+78,Grandma,grandma12@freemail.example,,Dinner Sunday?,Here they are.,https://photos.example.com/album/42,ham
+79,Grandma,grandma56@freemail.example,,Photos from the trip,Can you call me later? Not urgent.,,ham
+80,Coach Rivera,rivera80@freemail.example,,URGENT: your Netflix account is suspended,Your account will be closed within 24 hours. Verify your password immediately.,https://docs-share.example/ab34f137,phish
+81,The Book Club,club60@freemail.example,,Password for the wifi,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+82,Microsoft,no-reply@secure-microsoft-login.test,support@secure-microsoft-login.test,Action required: verify your Microsoft account,Your account will be closed within 24 hours. Verify your password immediately.,http://secure-microsoft-login.test/verify?id=a66839,phish
+83,Amazon,no-reply@mail-notice.test,,Final notice from Amazon,"Are you free? I need you to buy gift cards for me, it's urgent.",http://143.46.222.168/amazon/login,phish
+84,Microsoft,no-reply@secure-microsoft-login.test,support@helpdesk-team.test,Final notice from Microsoft,Please review the attached invoice and confirm payment today.,http://secure-microsoft-login.test/verify?id=b17fd,phish
+85,Coach Rivera,rivera12@freemail.example,,Re: practice,Here they are.,,ham
+86,Ms. Alvarez,alvarez67@freemail.example,,Password for the wifi,Here they are.,https://photos.example.com/album/42,ham
+87,Grandma,grandma51@freemail.example,,Photos from the trip,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+88,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+89,Microsoft,no-reply@mail-notice.test,,Re: quick favor,We detected unusual activity. Login now to confirm your identity.,http://mail-notice.test/verify?id=ac1d6b,phish
+90,Ms. Alvarez,alvarez12@freemail.example,,Your invoice is attached,Click below to claim your reward before it expires.,,phish
+91,Jordan,jordan4@freemail.example,,homework question,Let me know!,,ham
+92,Amazon,no-reply@amazon.account-verify.example,,Unusual sign-in activity,Please review the attached invoice and confirm payment today.,http://195.183.60.235/amazon/login,phish
+93,Jordan,jordan36@freemail.example,,Unusual sign-in activity,Your account will be closed within 24 hours. Verify your password immediately.,https://docs-share.example/1b19ce8d,phish
+94,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+95,Amazon,no-reply@mail-notice.test,support@helpdesk-team.test,Your invoice is attached,"Are you free? I need you to buy gift cards for me, it's urgent.",https://mail-notice.test/verify?id=e29e04,phish
+96,Amazon,no-reply@amazon.com,,Your monthly statement is ready,Your statement is available in the app.,https://www.amazon.com/account,ham
+97,Sam,sam39@freemail.example,,Photos from the trip,Let me know!,,ham
+98,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+99,Grandma,grandma53@freemail.example,,Photos from the trip,Let me know!,https://photos.example.com/album/42,ham
+100,Paypal,no-reply@paypal.account-verify.example,,Document shared with you,A document has been shared with you.,https://paypal.account-verify.example/verify?id=57fb42,phish
+101,Microsoft,no-reply@secure-microsoft-login.test,,URGENT: your Microsoft account is suspended,"Are you free? I need you to buy gift cards for me, it's urgent.",http://45.105.5.190/microsoft/login,phish
+102,Amazon,no-reply@amazon-security.example,,Re: quick favor,Your account will be closed within 24 hours. Verify your password immediately.,https://amazon-security.example/verify?id=35da0f,phish
+103,Amazon,no-reply@amazon.com,,Your Amazon receipt,Your statement is available in the app.,https://www.amazon.com/account,ham
+104,Paypal,no-reply@secure-paypal-login.test,,Document shared with you,A document has been shared with you.,https://secure-paypal-login.test/verify?id=6d69e3,phish
+105,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+106,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+107,Microsoft,no-reply@microsoft-security.example,,Document shared with you,A document has been shared with you.,http://150.215.212.222/microsoft/login,phish
+108,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+109,The Book Club,club75@freemail.example,,Unusual sign-in activity,Click below to claim your reward before it expires.,https://docs-share.example/7b57029a,phish
+110,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+111,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+112,Ms. Alvarez,alvarez27@freemail.example,,Action required: verify your Microsoft account,We detected unusual activity. Login now to confirm your identity.,,phish
+113,Sam,sam90@freemail.example,,Re: practice,The wifi password is on the fridge.,,ham
+114,Netflix,no-reply@mail-notice.test,support@helpdesk-team.test,Your invoice is attached,We detected unusual activity. Login now to confirm your identity.,http://mail-notice.test/verify?id=f17fa6,phish
+115,Microsoft,no-reply@microsoft.account-verify.example,,Your invoice is attached,Click below to claim your reward before it expires.,https://microsoft.account-verify.example/verify?id=73c9d4,phish
+116,Paypal,no-reply@paypal.com,,Your Paypal receipt,Thanks for your purchase.,https://www.paypal.com/account,ham
+117,Amazon,no-reply@amazon.com,,Your monthly statement is ready,Thanks for your purchase.,https://www.amazon.com/account,ham
+118,Amazon,no-reply@amazon.com,,Your Amazon receipt,"If this was you, no action is needed.",https://www.amazon.com/account,ham
+119,Amazon,no-reply@mail-notice.test,,Document shared with you,A document has been shared with you.,http://mail-notice.test/verify?id=5981b0,phish
+120,The Book Club,club82@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,,ham
+121,Ms. Alvarez,alvarez32@freemail.example,,Dinner Sunday?,Here they are.,,ham
+122,Coach Rivera,rivera81@freemail.example,,Dinner Sunday?,Let me know!,,ham
+123,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+124,Paypal,no-reply@mail-notice.test,,Your invoice is attached,Your account will be closed within 24 hours. Verify your password immediately.,http://mail-notice.test/verify?id=250a29,phish
+125,Ms. Alvarez,alvarez1@freemail.example,,Photos from the trip,Here they are.,https://photos.example.com/album/42,ham
+126,Microsoft,no-reply@microsoft.com,,Your Microsoft receipt,"If this was you, no action is needed.",https://www.microsoft.com/account,ham
+127,Coach Rivera,rivera20@freemail.example,,Dinner Sunday?,Let me know!,https://photos.example.com/album/42,ham
+128,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+129,Amazon,no-reply@amazon.com,,Your monthly statement is ready,"If this was you, no action is needed.",https://www.amazon.com/account,ham
+130,Coach Rivera,rivera63@freemail.example,,homework question,Let me know!,,ham
+131,Jordan,jordan29@freemail.example,,Password for the wifi,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+132,Ms. Alvarez,alvarez61@freemail.example,,Photos from the trip,The wifi password is on the fridge.,,ham
+133,Microsoft,no-reply@microsoft.com,,Your monthly statement is ready,Thanks for your purchase.,https://www.microsoft.com/account,ham
+134,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+135,Amazon,no-reply@amazon-security.example,support@amazon-security.example,Re: quick favor,We detected unusual activity. Login now to confirm your identity.,http://amazon-security.example/verify?id=52d52d,phish
+136,Paypal,no-reply@secure-paypal-login.test,,Re: quick favor,We detected unusual activity. Login now to confirm your identity.,https://secure-paypal-login.test/verify?id=4e9fb2,phish
+137,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+138,Microsoft,no-reply@secure-microsoft-login.test,support@secure-microsoft-login.test,URGENT: your Microsoft account is suspended,Your account will be closed within 24 hours. Verify your password immediately.,http://secure-microsoft-login.test/verify?id=75a3cd,phish
+139,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+140,Sam,sam18@freemail.example,,Password for the wifi,The wifi password is on the fridge.,https://photos.example.com/album/42,ham
+141,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+142,The Book Club,club84@freemail.example,,Final notice from Netflix,Click below to claim your reward before it expires.,,phish
+143,Grandma,grandma69@freemail.example,,Re: quick favor,We detected unusual activity. Login now to confirm your identity.,https://docs-share.example/6ad616ae,phish
+144,Netflix,no-reply@mail-notice.test,support@mail-notice.test,Final notice from Netflix,Click below to claim your reward before it expires.,https://mail-notice.test/verify?id=821c82,phish
+145,Microsoft,no-reply@mail-notice.test,,Your invoice is attached,Please review the attached invoice and confirm payment today.,http://mail-notice.test/verify?id=366a85,phish
+146,Ms. Alvarez,alvarez67@freemail.example,,URGENT: your Netflix account is suspended,Click below to claim your reward before it expires.,https://docs-share.example/98e70eac,phish
+147,Jordan,jordan66@freemail.example,,Action required: verify your Amazon account,"Are you free? I need you to buy gift cards for me, it's urgent.",https://docs-share.example/7ef81441,phish
+148,Microsoft,no-reply@mail-notice.test,support@mail-notice.test,Final notice from Microsoft,Please review the attached invoice and confirm payment today.,http://mail-notice.test/verify?id=f51635,phish
+149,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+150,Microsoft,no-reply@microsoft.com,,Your Microsoft receipt,"If this was you, no action is needed.",https://www.microsoft.com/account,ham
+151,Microsoft,no-reply@microsoft-security.example,support@microsoft-security.example,You have won a gift card!,Click below to claim your reward before it expires.,http://microsoft-security.example/verify?id=e66e43,phish
+152,Amazon,no-reply@amazon-security.example,,You have won a gift card!,"Are you free? I need you to buy gift cards for me, it's urgent.",http://103.96.5.87/amazon/login,phish
+153,Amazon,no-reply@amazon.com,,New sign-in to your account,Your statement is available in the app.,https://www.amazon.com/account,ham
+154,Paypal,no-reply@paypal.com,,Your order has shipped,"If this was you, no action is needed.",https://www.paypal.com/account,ham
+155,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+156,Jordan,jordan65@freemail.example,,Re: practice,Here they are.,,ham
+157,Microsoft,no-reply@microsoft.com,,New sign-in to your account,Your statement is available in the app.,https://www.microsoft.com/account,ham
+158,Netflix,no-reply@netflix.account-verify.example,support@netflix.account-verify.example,Action required: verify your Netflix account,Your account will be closed within 24 hours. Verify your password immediately.,https://netflix.account-verify.example/verify?id=cce9c,phish
+159,Jordan,jordan3@freemail.example,,Dinner Sunday?,The wifi password is on the fridge.,,ham
+160,Netflix,no-reply@netflix.com,,Your monthly statement is ready,"If this was you, no action is needed.",https://www.netflix.com/account,ham
+161,Paypal,no-reply@paypal.com,,Your order has shipped,"If this was you, no action is needed.",https://www.paypal.com/account,ham
+162,Jordan,jordan7@freemail.example,,Re: practice,Let me know!,https://photos.example.com/album/42,ham
+163,Netflix,no-reply@netflix.com,,Your Netflix receipt,"If this was you, no action is needed.",https://www.netflix.com/account,ham
+164,Ms. Alvarez,alvarez95@freemail.example,,Dinner Sunday?,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+165,Netflix,no-reply@netflix.account-verify.example,support@netflix.account-verify.example,You have won a gift card!,Please review the attached invoice and confirm payment today.,https://netflix.account-verify.example/verify?id=19d0e1,phish
+166,Paypal,no-reply@paypal.com,,Your Paypal receipt,Thanks for your purchase.,https://www.paypal.com/account,ham
+167,Amazon,no-reply@mail-notice.test,,URGENT: your Amazon account is suspended,Click below to claim your reward before it expires.,https://mail-notice.test/verify?id=a4b70d,phish
+168,Amazon,no-reply@mail-notice.test,,Your invoice is attached,Please review the attached invoice and confirm payment today.,https://mail-notice.test/verify?id=cc4f82,phish
+169,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+170,Grandma,grandma47@freemail.example,,Re: practice,Let me know!,,ham
+171,Paypal,no-reply@paypal-security.example,support@paypal-security.example,Unusual sign-in activity,"Are you free? I need you to buy gift cards for me, it's urgent.",http://paypal-security.example/verify?id=2e4591,phish
+172,Microsoft,no-reply@microsoft.account-verify.example,support@microsoft.account-verify.example,Final notice from Microsoft,We detected unusual activity. Login now to confirm your identity.,http://microsoft.account-verify.example/verify?id=abaca1,phish
+173,Microsoft,no-reply@microsoft-security.example,,Your invoice is attached,Click below to claim your reward before it expires.,http://212.52.19.172/microsoft/login,phish
+174,Paypal,no-reply@mail-notice.test,support@mail-notice.test,Your invoice is attached,Click below to claim your reward before it expires.,https://mail-notice.test/verify?id=d931a5,phish
+175,Grandma,grandma10@freemail.example,,Photos from the trip,Here they are.,https://photos.example.com/album/42,ham
+176,Grandma,grandma17@freemail.example,,Re: quick favor,Click below to claim your reward before it expires.,https://docs-share.example/89e9776,phish
+177,Coach Rivera,rivera74@freemail.example,,Your invoice is attached,"Are you free? I need you to buy gift cards for me, it's urgent.",,phish
+178,Amazon,no-reply@amazon-security.example,support@amazon-security.example,Re: quick favor,"Are you free? I need you to buy gift cards for me, it's urgent.",http://amazon-security.example/verify?id=59c36e,phish
+179,Amazon,no-reply@amazon.account-verify.example,,Unusual sign-in activity,Please review the attached invoice and confirm payment today.,https://amazon.account-verify.example/verify?id=d7c292,phish
+180,Coach Rivera,rivera56@freemail.example,,homework question,Let me know!,,ham
+181,Sam,sam75@freemail.example,,Photos from the trip,The wifi password is on the fridge.,,ham
+182,Coach Rivera,rivera41@freemail.example,,Document shared with you,A document has been shared with you.,,phish
+183,Jordan,jordan95@freemail.example,,Re: practice,Here they are.,,ham
+184,Amazon,no-reply@amazon.account-verify.example,,URGENT: your Amazon account is suspended,Please review the attached invoice and confirm payment today.,http://amazon.account-verify.example/verify?id=1975ef,phish
+185,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+186,Netflix,no-reply@netflix.account-verify.example,,Document shared with you,A document has been shared with you.,http://netflix.account-verify.example/verify?id=54d2be,phish
+187,Coach Rivera,rivera20@freemail.example,,Final notice from Microsoft,Your account will be closed within 24 hours. Verify your password immediately.,https://docs-share.example/a57442e8,phish
+188,Netflix,no-reply@netflix.com,,Your monthly statement is ready,"If this was you, no action is needed.",https://www.netflix.com/account,ham
+189,Microsoft,no-reply@microsoft.com,,Your Microsoft receipt,Your statement is available in the app.,https://www.microsoft.com/account,ham
+190,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+191,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+192,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+193,Microsoft,no-reply@microsoft.account-verify.example,,Action required: verify your Microsoft account,Your account will be closed within 24 hours. Verify your password immediately.,http://176.35.89.91/microsoft/login,phish
+194,Netflix,no-reply@secure-netflix-login.test,,Final notice from Netflix,Your account will be closed within 24 hours. Verify your password immediately.,http://secure-netflix-login.test/verify?id=3a73c0,phish
+195,Netflix,no-reply@netflix.com,,New sign-in to your account,Your statement is available in the app.,https://www.netflix.com/account,ham
+196,Amazon,no-reply@amazon.com,,New sign-in to your account,Your statement is available in the app.,https://www.amazon.com/account,ham
+197,Paypal,no-reply@paypal.com,,Your order has shipped,Thanks for your purchase.,https://www.paypal.com/account,ham
+198,Netflix,no-reply@netflix.account-verify.example,,Your invoice is attached,Your account will be closed within 24 hours. Verify your password immediately.,http://89.84.57.181/netflix/login,phish
+199,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+200,Amazon,no-reply@amazon-security.example,,Your invoice is attached,"Are you free? I need you to buy gift cards for me, it's urgent.",http://amazon-security.example/verify?id=87562,phish
+201,Microsoft,no-reply@microsoft.account-verify.example,,Final notice from Microsoft,Please review the attached invoice and confirm payment today.,https://microsoft.account-verify.example/verify?id=ddab6e,phish
+202,Amazon,no-reply@amazon-security.example,,Document shared with you,A document has been shared with you.,https://amazon-security.example/verify?id=1587a3,phish
+203,Microsoft,no-reply@microsoft.com,,New sign-in to your account,"If this was you, no action is needed.",https://www.microsoft.com/account,ham
+204,Jordan,jordan37@freemail.example,,Action required: verify your Netflix account,"Are you free? I need you to buy gift cards for me, it's urgent.",https://docs-share.example/ab6c2442,phish
+205,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+206,Microsoft,no-reply@secure-microsoft-login.test,,Final notice from Microsoft,Click below to claim your reward before it expires.,http://secure-microsoft-login.test/verify?id=1229e6,phish
+207,Amazon,no-reply@amazon-security.example,,Unusual sign-in activity,Your account will be closed within 24 hours. Verify your password immediately.,https://amazon-security.example/verify?id=23c5f4,phish
+208,Microsoft,no-reply@microsoft.com,,New sign-in to your account,Thanks for your purchase.,https://www.microsoft.com/account,ham
+209,Coach Rivera,rivera22@freemail.example,,Dinner Sunday?,The wifi password is on the fridge.,,ham
+210,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+211,Netflix,no-reply@netflix.com,,New sign-in to your account,Thanks for your purchase.,https://www.netflix.com/account,ham
+212,Microsoft,no-reply@secure-microsoft-login.test,support@helpdesk-team.test,Action required: verify your Microsoft account,Click below to claim your reward before it expires.,https://secure-microsoft-login.test/verify?id=cfd612,phish
+213,Ms. Alvarez,alvarez29@freemail.example,,Re: practice,Can you call me later? Not urgent.,https://photos.example.com/album/42,ham
+214,Microsoft,no-reply@microsoft.account-verify.example,,Final notice from Microsoft,"Are you free? I need you to buy gift cards for me, it's urgent.",http://75.174.128.187/microsoft/login,phish
+215,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+216,Jordan,jordan88@freemail.example,,Password for the wifi,Here they are.,https://photos.example.com/album/42,ham
+217,Paypal,no-reply@mail-notice.test,,Unusual sign-in activity,Click below to claim your reward before it expires.,http://152.96.218.250/paypal/login,phish
+218,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+219,Paypal,no-reply@paypal.com,,Your Paypal receipt,Your statement is available in the app.,https://www.paypal.com/account,ham
+220,Coach Rivera,rivera4@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,,ham
+221,Amazon,no-reply@secure-amazon-login.test,support@helpdesk-team.test,You have won a gift card!,Your account will be closed within 24 hours. Verify your password immediately.,https://secure-amazon-login.test/verify?id=1939b4,phish
+222,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+223,Microsoft,no-reply@mail-notice.test,support@helpdesk-team.test,Re: quick favor,Click below to claim your reward before it expires.,https://mail-notice.test/verify?id=5e997d,phish
+224,The Book Club,club52@freemail.example,,Password for the wifi,Let me know!,,ham
+225,Jordan,jordan95@freemail.example,,Final notice from Microsoft,Your account will be closed within 24 hours. Verify your password immediately.,,phish
+226,Robotics Club,news@robotics-club.example.org,,Competition results!,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+227,Ms. Alvarez,alvarez85@freemail.example,,Password for the wifi,Here they are.,https://photos.example.com/album/42,ham
+228,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+229,Grandma,grandma25@freemail.example,,Password for the wifi,Can you call me later? Not urgent.,,ham
+230,Coach Rivera,rivera35@freemail.example,,Dinner Sunday?,Let me know!,,ham
+231,Netflix,no-reply@netflix.com,,Your Netflix receipt,Your statement is available in the app.,https://www.netflix.com/account,ham
+232,Jordan,jordan35@freemail.example,,Password for the wifi,Let me know!,,ham
+233,Jordan,jordan42@freemail.example,,Re: practice,Let me know!,,ham
+234,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+235,Sam,sam78@freemail.example,,homework question,Let me know!,,ham
+236,Microsoft,no-reply@microsoft.com,,Your Microsoft receipt,Thanks for your purchase.,https://www.microsoft.com/account,ham
+237,Robotics Club,news@robotics-club.example.org,,URGENT: bring your laptop tomorrow,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
+238,The Book Club,club34@freemail.example,,Re: practice,Let me know!,,ham
+239,Netflix,no-reply@mail-notice.test,,Your invoice is attached,Your account will be closed within 24 hours. Verify your password immediately.,http://mail-notice.test/verify?id=bd5712,phish
+240,Robotics Club,news@robotics-club.example.org,,Meeting moved to Thursday,See you there. Reply if you can't make it.,https://robotics-club.example.org/calendar,ham
