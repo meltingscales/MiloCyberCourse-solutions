@@ -1,4 +1,4 @@
-"""Generate the course2 Logisim circuits: learner skeletons (pins only) and reference solutions.
+"""Generate the trackA-architecture Logisim circuits: learner skeletons (pins only) and reference solutions.
 
     python tools/gen_circuits.py ../MiloCyberCourse          # writes skeletons there + solutions here
 
@@ -13,7 +13,7 @@ from pathlib import Path
 from xml.sax.saxutils import quoteattr
 
 HERE = Path(__file__).resolve().parents[1]
-C2 = "courses/course2-LC3-and-logisim"
+C2 = "courses/trackA-architecture"
 
 GATE_DX = {"AND": 50, "OR": 50, "NAND": 60, "NOR": 60, "XOR": 60, "XNOR": 70, "NOT": 30}
 

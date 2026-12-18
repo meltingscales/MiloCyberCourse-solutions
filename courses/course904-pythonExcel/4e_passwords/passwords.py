@@ -111,7 +111,7 @@ def mutations(word: str) -> set:
 def dictionary_attack(rows: list, wordlist: list) -> list:
     """Usernames whose password is in mutations() of ANY word in the wordlist, in file order.
 
-    Build one big set of guesses first; checking `password in guesses` on a set is O(1) (course6!).
+    Build one big set of guesses first; checking `password in guesses` on a set is O(1) (trackC-dataStructures!).
     """
     guesses = set()
     for word in wordlist:

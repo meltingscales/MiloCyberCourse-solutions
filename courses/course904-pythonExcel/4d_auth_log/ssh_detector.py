@@ -1,6 +1,6 @@
 """4d: SSH brute-force detector. Read a Linux server's auth.log and write an incident report.
 
-Every login attempt over SSH (course0!) is logged by sshd, usually to /var/log/auth.log:
+Every login attempt over SSH (course900-git, 0b!) is logged by sshd, usually to /var/log/auth.log:
 
     Dec 16 03:02:33 web01 sshd[2696]: Failed password for deploy from 198.51.100.42 port 31625 ssh2
     Dec 16 03:02:36 web01 sshd[2699]: Accepted password for deploy from 198.51.100.42 port 60492 ssh2

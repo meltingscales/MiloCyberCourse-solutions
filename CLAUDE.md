@@ -13,9 +13,9 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
   `MILO_STRICT=1`, (2) untouched skeletons grade as TODO and never FAIL, and (3) the missing-file hints work.
   After changing either repo, re-run this workflow (it also listens for a `course-updated` repository_dispatch).
 * Run locally from the course repo: `MILO_ROOT=../MiloCyberCourse-solutions MILO_STRICT=1 pytest`
-* `courses/course0-git/0b_ssh/my_key.pub` is a public key from github.com/meltingscales.keys, so the GitHub check passes.
-* `tools/gen_circuits.py` generates course2's Logisim circuits: references here (wired with Tunnels from a netlist)
+* `courses/course900-git/0b_ssh/my_key.pub` is a public key from github.com/meltingscales.keys, so the GitHub check passes.
+* `tools/gen_circuits.py` generates trackA-architecture's Logisim circuits: references here (wired with Tunnels from a netlist)
   and pin-only skeletons in the course repo (`python tools/gen_circuits.py ../MiloCyberCourse`). Gate port offsets
   are documented in the script; check them with `java -jar logisim.jar --tty table file.circ`.
-* `tools/gen_course4_data.py` generates course4's datasets (logs, CSVs) deterministically into both repos
+* `tools/gen_course4_data.py` generates course904-pythonExcel's datasets (logs, CSVs) deterministically into both repos
   (`python tools/gen_course4_data.py ../MiloCyberCourse`). Planted answers (attackers, the fraudster) live in that script.

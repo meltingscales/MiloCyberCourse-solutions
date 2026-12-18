@@ -9,7 +9,7 @@ build/
 a.out
 .venv/
 
-# outputs written by running the course4 references
-courses/course4-pythonExcel/4h_charts/*.png
-courses/course4-pythonExcel/4i_excel/report.xlsx
-courses/course4-pythonExcel/4j_cleanup/signups_clean.csv
+# outputs written by running the course904 references
+courses/course904-pythonExcel/4h_charts/*.png
+courses/course904-pythonExcel/4i_excel/report.xlsx
+courses/course904-pythonExcel/4j_cleanup/signups_clean.csv

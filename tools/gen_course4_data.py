@@ -1,4 +1,4 @@
-"""Generate course4's datasets (deterministic) into both repos.
+"""Generate course904-pythonExcel's datasets (deterministic) into both repos.
 
     python tools/gen_course4_data.py ../MiloCyberCourse
 
@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
-C4 = "courses/course4-pythonExcel"
+C4 = "courses/course904-pythonExcel"
 
 AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
