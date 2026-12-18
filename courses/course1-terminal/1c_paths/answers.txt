@@ -1,0 +1,33 @@
+# 1c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What is the absolute path of mom.txt?
+#hint q1: The idea, part 1: start at C:\ and list every folder.
+q1: c:\users\milo\documents\letters\mom.txt
+
+# q2. You're in C:\Users\milo\Documents. What's the relative path to mom.txt?
+#hint q2: The idea, part 2: start inside the current folder.
+q2: letters\mom.txt | .\letters\mom.txt
+
+# q3. You're in C:\Users\milo\Documents\letters. What's the relative path to budget.xlsx?
+#hint q3: budget.xlsx is one level up: see the table in part 3.
+q3: ..\budget.xlsx
+
+# q4. You're in C:\Users\milo\Documents. What's the relative path to setup.exe?
+#hint q4: Go up to milo, then down into Downloads.
+q4: ..\downloads\setup.exe
+
+# q5. What does a single dot   .   mean in a path?
+#    a) this folder   b) the folder above   c) the C: drive   d) your home folder
+#hint q5: The idea, part 3.
+q5: a
+
+# q6. What does   ~   mean in PowerShell, Git Bash and Linux?
+#    a) your home folder   b) the current folder   c) the Recycle Bin   d) the C: drive
+#hint q6: The idea, part 4.
+q6: a
+
+# q7. Is   letters\mom.txt   an absolute or a relative path?
+#hint q7: Does it start with a drive like C:\ ?
+q7: relative

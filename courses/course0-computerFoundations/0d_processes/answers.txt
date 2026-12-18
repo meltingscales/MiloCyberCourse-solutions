@@ -1,0 +1,35 @@
+# 0d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_0d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. In tasklist.txt, how many chrome.exe processes are running?
+#hint q1: Count the lines that start with chrome.exe.
+q1: 3 | three
+
+# q2. Notepad was opened twice. How many notepad.exe processes are in tasklist.txt?
+#hint q2: The idea, part 1: one program, many processes.
+q2: 2 | two
+
+# q3. What is the PID of explorer.exe?
+#hint q3: The PID is the number in the second column.
+q3: 4120
+
+# q4. Which single process uses the most memory? Write its name.
+#hint q4: Compare the Mem Usage column as whole numbers (412,880 K is bigger than 98,304 K).
+q4: chrome.exe | chrome | chrome.exe 6012 | 6012
+
+# q5. One process name is a fake made to look like a real Windows process. Which name?
+#hint q5: Compare each name letter by letter with the real Windows ones in the same list.
+q5: svch0st.exe | svch0st
+
+# q6. You end a process in Task Manager. What happens?
+#    a) the program is uninstalled
+#    b) that running copy stops right away (unsaved work in it is lost)
+#    c) the program file is deleted
+#    d) the computer restarts
+#hint q6: The idea, part 3.
+q6: b
+
+# q7. What does PID stand for?
+#hint q7: New words, at the top.
+q7: process id | process identifier | process id number | process identification

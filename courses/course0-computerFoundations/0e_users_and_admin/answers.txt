@@ -1,0 +1,39 @@
+# 0e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_0e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You open a PDF from an email and Windows asks "Do you want to allow this app to make changes to your device?" What should you do?
+#    a) click Yes: it's probably fine
+#    b) click No: opening a PDF never needs admin rights, so something is wrong
+#    c) restart the computer
+#    d) forward the email to a friend
+#hint q1: The idea, part 3: did you just do something that should need this?
+q1: b
+
+# q2. Which of these needs administrator rights?
+#    a) writing a Word document in your Documents folder
+#    b) installing a program for every user of the PC
+#    c) browsing a website
+#    d) changing your own desktop background
+#hint q2: The idea, part 2: admin is for things that affect everyone.
+q2: b
+
+# q3. Why use a standard (non-admin) account day to day?
+#    a) it's faster
+#    b) if malware runs as you, it can do less damage
+#    c) admins can't browse the web
+#    d) there's no reason
+#hint q3: The idea, part 4, and the Example.
+q3: b
+
+# q4. On Linux, which command runs one command as the administrator?
+#hint q4: The idea, part 2: "superuser do".
+q4: sudo
+
+# q5. What is the Linux administrator account called?
+#hint q5: New words, at the top.
+q5: root
+
+# q6. "Give every person and program only the access it needs" is called...
+#hint q6: New words, at the top.
+q6: least privilege | principle of least privilege | the principle of least privilege

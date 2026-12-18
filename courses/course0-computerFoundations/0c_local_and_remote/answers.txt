@@ -1,0 +1,45 @@
+# 0c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_0c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A Google Doc you edit in your browser is stored...
+#    a) on your computer (local)   b) on Google's computers (remote)
+#hint q1: The idea, part 1: your browser shows a copy.
+q1: b
+
+# q2. A file in your Downloads folder is...
+#    a) local   b) remote
+#hint q2: The idea, part 1: it's on your own disk.
+q2: a
+
+# q3. You download setup.exe. Has anything been installed yet?
+#    a) yes   b) no: you only have the installer file
+#hint q3: The idea, part 2: downloading is not installing.
+q3: b
+
+# q4. What does installing a program usually do?
+#    a) copies its files into Program Files and adds it to the Start menu (sometimes to the PATH too)
+#    b) deletes the download
+#    c) uploads it to the internet
+#    d) nothing
+#hint q4: The idea, part 2.
+q4: a
+
+# q5. What's the name of the folder where browsers save downloads by default?
+#hint q5: It's in your user folder, next to Documents.
+q5: downloads
+
+# q6. Which is the safest place to get software?
+#    a) a link in an unexpected email
+#    b) a pop-up saying your PC is infected
+#    c) the official website or app store of the software's maker
+#    d) a random file-sharing site
+#hint q6: The idea, part 3.
+q6: c
+
+# q7. When is a downloaded file most likely to harm you?
+#    a) as soon as it's downloaded
+#    b) when you open or run it
+#    c) never
+#hint q7: The idea, part 3: the risky moment.
+q7: b

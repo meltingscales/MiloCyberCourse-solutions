@@ -1,0 +1,35 @@
+# 1g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which shell shows this prompt?   PS C:\Users\milo>
+#hint q1: First table in The idea.
+q1: powershell | windows powershell
+
+# q2. Which shell shows this prompt?   C:\Users\milo>
+#hint q2: No PS at the start.
+q2: cmd | command prompt | cmd.exe
+
+# q3. Which shell shows this prompt?   milo@laptop MINGW64 ~/Documents $
+#hint q3: MINGW64 is the clue.
+q3: git bash | gitbash | bash
+
+# q4. Which shell shows this prompt?   milo@laptop:~$
+#hint q4: No MINGW64, no C:\.
+q4: linux | wsl | bash | ubuntu | linux bash | wsl bash
+
+# q5. In Git Bash, how do you write the folder C:\Users\milo ?
+#hint q5: Second table, the C:\Users\milo row.
+q5: /c/users/milo
+
+# q6. In WSL, how do you write the folder C:\Users\milo ?
+#hint q6: Second table, the C:\Users\milo row.
+q6: /mnt/c/users/milo
+
+# q7. Which command shows a file's contents in PowerShell, Git Bash AND Linux?
+#hint q7: Second table, "show a file".
+q7: cat
+
+# q8. What's the Command Prompt (cmd) command that does the same job as ls?
+#hint q8: Second table, "list files".
+q8: dir

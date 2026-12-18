@@ -1,0 +1,31 @@
+# 1a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Your prompt shows   PS C:\Users\milo\Documents>   Which folder are you in? (write the full path)
+#hint q1: The idea, part 3: everything between PS and >.
+q1: c:\users\milo\documents
+
+# q2. In the command   py add.py --verbose   which program runs?
+#hint q2: The idea, part 4: the first word.
+q2: py
+
+# q3. In that same command, how many arguments are there?
+#hint q3: Everything after the command, split at the spaces.
+q3: 2 | two
+
+# q4. Which key brings back the command you typed before?
+#hint q4: The idea, part 5.
+q4: up | up arrow | arrow up | the up arrow | uparrow | ↑
+
+# q5. Which key finishes typing a file or folder name for you?
+#hint q5: The idea, part 5.
+q5: tab | the tab key
+
+# q6. A command is stuck and won't stop. Which keys stop it?
+#hint q6: The idea, part 5.
+q6: ctrl+c | ctrl c | ctrl-c | control+c | control c | control-c
+
+# q7. Run   echo "hello terminal"   What does it print?
+#hint q7: Try it in the VS Code terminal and copy what it prints.
+q7: hello terminal

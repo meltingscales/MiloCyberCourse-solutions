@@ -1,0 +1,19 @@
+# 1d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which command makes a new folder?
+#hint q1: The table in The idea.
+q1: mkdir | md | new-item
+
+# q2. What's the difference between cp and mv?
+#    a) there's no difference
+#    b) cp makes a copy and leaves the original; mv moves it, so the original is gone
+#    c) mv copies and cp deletes
+#    d) cp only works on folders
+#hint q2: The table in The idea.
+q2: b
+
+# built. When your my_project folder is finished (see "Your turn"), write yes.
+#hint built: Finish the folders and files, then write yes.
+built: yes

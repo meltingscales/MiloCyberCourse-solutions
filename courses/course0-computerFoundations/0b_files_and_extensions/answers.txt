@@ -1,0 +1,36 @@
+# 0b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_0b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many FILES are in the sample_downloads folder?
+#hint q1: Count files only; turn on extensions first.
+q1: 6 | six
+
+# q2. What is the real extension of invoice.pdf.exe?
+#hint q2: The extension is only what comes after the LAST dot.
+q2: .exe | exe
+
+# q3. To Windows, is invoice.pdf.exe a document or a program?
+#hint q3: Look at its real extension in the table in The idea.
+q3: program | a program
+
+# q4. Which file in sample_downloads has no extension at all?
+#hint q4: Look for a name with no dot in it.
+q4: readme
+
+# q5. With extensions hidden, what name would File Explorer show for invoice.pdf.exe?
+#hint q5: Hiding extensions removes only the last one.
+q5: invoice.pdf
+
+# q6. Which app would Windows usually open budget.csv with?
+#    a) Excel or another spreadsheet app   b) Photos   c) a music player   d) the web browser
+#hint q6: See the table in The idea, part 1.
+q6: a
+
+# q7. Why do attackers name files like invoice.pdf.exe?
+#    a) to make the file smaller
+#    b) so it looks like a harmless document when it's really a program
+#    c) because Windows needs two extensions
+#    d) it's a typo
+#hint q7: The idea, part 2.
+q7: b

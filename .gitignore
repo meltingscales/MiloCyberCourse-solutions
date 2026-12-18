@@ -13,3 +13,5 @@ a.out
 courses/course904-pythonExcel/4h_charts/*.png
 courses/course904-pythonExcel/4i_excel/report.xlsx
 courses/course904-pythonExcel/4j_cleanup/signups_clean.csv
+# 0b: a harmless text file named like a program, on purpose (the lesson is about spotting it)
+!courses/course0-computerFoundations/0b_files_and_extensions/sample_downloads/invoice.pdf.exe

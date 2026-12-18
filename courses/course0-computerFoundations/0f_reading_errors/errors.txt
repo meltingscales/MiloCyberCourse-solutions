@@ -1,0 +1,32 @@
+Six error messages from a practice PC. Lesson 0f's answers.txt asks about them.
+
+=== Error 1 ===
+Traceback (most recent call last):
+  File "C:\Users\milo\MiloCyberCourse\add.py", line 7, in <module>
+    total = first + second
+TypeError: can only concatenate str (not "int") to str
+
+=== Error 2 ===
+py : The term 'py' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+=== Error 3 ===
+C:\Users\milo\AppData\Local\Programs\Python\Python312\python.exe: can't open file 'C:\\Users\\milo\\greet.py': [Errno 2] No such file or directory
+
+=== Error 4 ===
+  File "C:\Users\milo\MiloCyberCourse\slots.py", line 12
+    if bet > 10
+               ^
+SyntaxError: expected ':'
+
+=== Error 5 ===
+Traceback (most recent call last):
+  File "C:\Users\milo\MiloCyberCourse\edit_hosts.py", line 3, in <module>
+    open("C:\\Windows\\System32\\drivers\\etc\\hosts", "w")
+PermissionError: [Errno 13] Permission denied: 'C:\\Windows\\System32\\drivers\\etc\\hosts'
+
+=== Error 6 ===
+Traceback (most recent call last):
+  File "C:\Users\milo\MiloCyberCourse\charts.py", line 1, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'

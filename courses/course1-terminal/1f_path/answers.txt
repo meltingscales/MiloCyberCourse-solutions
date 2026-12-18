@@ -1,0 +1,39 @@
+# 1f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Inside the 1f_path folder, run   .\hello.cmd   What's the code word?
+#hint q1: Your turn, step 2.
+q1: compass
+
+# q2. Typing just   hello.cmd   (without .\) says "not recognized". Why?
+#    a) the file is broken
+#    b) PowerShell only looks for commands in the PATH folders, not the current folder, unless you write .\
+#    c) you need administrator rights
+#    d) .cmd files can't run
+#hint q2: The idea, part 3.
+q2: b
+
+# q3. What is PATH?
+#    a) the folder you're in
+#    b) a list of folders the shell searches for programs
+#    c) a file's address
+#    d) the internet
+#hint q3: New words, at the top.
+q3: b
+
+# q4. Which character separates the folders in PATH on Windows?
+#hint q4: Look at the command in The idea, part 1.
+q4: ; | semicolon | a semicolon
+
+# q5. You just installed a program, but typing its name says "not recognized". What should you try first?
+#    a) reinstall Windows
+#    b) close the terminal and open a new one
+#    c) buy a new PC
+#    d) rename the program
+#hint q5: The idea, part 2, cause 2.
+q5: b
+
+# q6. Which PowerShell command tells you where a program (like py) lives?
+#hint q6: The idea, part 1.
+q6: get-command | gcm | get-command py | gcm py | where.exe | where.exe py | where | where py

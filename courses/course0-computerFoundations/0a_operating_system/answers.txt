@@ -1,0 +1,38 @@
+# 0a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_0a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which of these is an operating system?
+#    a) Microsoft Word   b) Windows 11   c) Google Chrome   d) a .docx file
+#hint q1: The idea, part 1: the OS runs the whole computer; the others run on top of it.
+q1: b
+
+# q2. You double-click report.docx. What happens?
+#    a) the file runs itself
+#    b) Windows starts the program for .docx files (like Word), and that program opens the file
+#    c) Windows turns the file into a program
+#    d) nothing: documents can't be opened
+#hint q2: The idea, part 2: documents never run by themselves.
+q2: b
+
+# q3. Which one of these is a program?
+#    a) notes.txt   b) photo.jpg   c) notepad.exe   d) budget.xlsx
+#hint q3: Programs do things; files hold things. Look at the endings.
+q3: c
+
+# q4. Your music app saves a song. Who actually writes it onto the disk?
+#    a) the app, directly   b) the operating system, when the app asks it to   c) the internet   d) the keyboard
+#hint q4: The idea, part 3: programs have to ask.
+q4: b
+
+# q5. Name one operating system that isn't Windows.
+#hint q5: The idea, part 1 names several: what runs Macs, phones and most servers?
+q5: macos | mac os | mac os x | os x | osx | mac | linux | ubuntu | debian | fedora | mint | linux mint | android | ios | ipados | chromeos | chrome os | freebsd | unix
+
+# q6. Why does it help security that programs have to ask the OS before touching files?
+#    a) it makes programs faster
+#    b) the OS can say no, so a program only gets what it's allowed
+#    c) it saves disk space
+#    d) it doesn't help
+#hint q6: The idea, part 3: the OS can refuse.
+q6: b

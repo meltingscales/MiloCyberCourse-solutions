@@ -1,0 +1,1 @@
+Use ls to look around and cd to move. Find treasure.txt. Read notes with cat.

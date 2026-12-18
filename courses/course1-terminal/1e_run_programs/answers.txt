@@ -1,0 +1,27 @@
+# 1e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Run   py secret.py   inside the 1e_run_programs folder. What is the secret word?
+#hint q1: Your turn, step 1.
+q1: marmalade
+
+# q2. Run it with the argument --shout. What does it print after "The secret word is:"?
+#hint q2: Your turn, step 2.
+q2: marmalade! | marmalade
+
+# q3. Step 3 (running it from the main course folder): which kind of problem was that? (setup / folder / typo / permission)
+#hint q3: The idea, part 3.
+q3: folder
+
+# q4. Why did step 3 fail?
+#    a) Python is broken
+#    b) the program looks for clue.txt in the current folder, and you were in a different folder
+#    c) the file was deleted
+#    d) you need administrator rights
+#hint q4: The idea, part 3.
+q4: b
+
+# q5. What do you type to run a Python file called hello.py that's in the current folder?
+#hint q5: The idea, part 1.
+q5: py hello.py | python hello.py | python3 hello.py | py .\hello.py | python .\hello.py | python3 ./hello.py

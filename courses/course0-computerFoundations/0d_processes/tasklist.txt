@@ -1,0 +1,15 @@
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0      1,204 K
+svchost.exe                    912 Services                   0     24,512 K
+svchost.exe                   1068 Services                   0     18,904 K
+explorer.exe                  4120 Console                    1     98,304 K
+chrome.exe                    6012 Console                    1    412,880 K
+chrome.exe                    6044 Console                    1    156,224 K
+chrome.exe                    6100 Console                    1     88,112 K
+notepad.exe                   7344 Console                    1     14,020 K
+notepad.exe                   7512 Console                    1     13,876 K
+Teams.exe                     8020 Console                    1    301,560 K
+svch0st.exe                   9136 Console                    1     45,300 K
+tasklist.exe                  9904 Console                    1      9,800 K

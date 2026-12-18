@@ -1,0 +1,39 @@
+# 0f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_0f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Error 1: in which FILE did it happen? (just the file name)
+#hint q1: Look at the line that starts with File, just above the last lines.
+q1: add.py
+
+# q2. Error 1: on which LINE number?
+#hint q2: Same line as the file name: "line ...".
+q2: 7
+
+# q3. Error 1: what is the error's name (the word before the colon on the last line)?
+#hint q3: The last line starts with it.
+q3: typeerror
+
+# q4. Error 2: which kind of problem? (setup / folder / typo / permission)
+#hint q4: "is not recognized": see the table in The idea, part 3.
+q4: setup
+
+# q5. Error 3: which kind of problem? (setup / folder / typo / permission)
+#hint q5: "No such file or directory".
+q5: folder
+
+# q6. Error 4: which kind of problem? (setup / folder / typo / permission)
+#hint q6: A SyntaxError means the code isn't written correctly.
+q6: typo
+
+# q7. Error 5: which kind of problem? (setup / folder / typo / permission)
+#hint q7: "Permission denied".
+q7: permission
+
+# q8. Error 6: which kind of problem? (setup / folder / typo / permission)
+#hint q8: "No module named ..." means something isn't installed.
+q8: setup
+
+# q9. Error 4: on which LINE number is the mistake?
+#hint q9: The File line just above it gives the number.
+q9: 12

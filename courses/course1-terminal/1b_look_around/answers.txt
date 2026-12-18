@@ -1,0 +1,31 @@
+# 1b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py -m pytest -k test_1b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many FOLDERS are directly inside maze (not counting folders inside those)?
+#hint q1: cd into maze and run ls.
+q1: 3 | three
+
+# q2. What is the code word in treasure.txt?
+#hint q2: Follow the notes: cat them as you go.
+q2: lantern
+
+# q3. Write the path from the maze folder to the folder that holds treasure.txt (like  folder\folder\folder).
+#hint q3: List the folders you cd'd into after maze, in order.
+q3: cave\right\deeper | .\cave\right\deeper | maze\cave\right\deeper
+
+# q4. What does   cd ..   do?
+#    a) goes into a folder named ..
+#    b) goes up one level, to the folder that contains the current one
+#    c) deletes the folder
+#    d) goes to the C: drive
+#hint q4: See the table in The idea, part 2.
+q4: b
+
+# q5. Which command prints the folder you're in now?
+#hint q5: The idea, part 2: print working directory.
+q5: pwd | get-location | gl
+
+# q6. Which command lists what's inside the current folder?
+#hint q6: The idea, part 2.
+q6: ls | dir | get-childitem | gci
