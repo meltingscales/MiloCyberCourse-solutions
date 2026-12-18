@@ -21,6 +21,11 @@ jobs:
           path: .course
           fetch-depth: 0
 
+      - name: 0) curriculum.toml matches the grader, and the course's Markdown links work
+        run: |
+          python3 .course/scripts/check_curriculum.py .course
+          python3 .course/scripts/check_links.py .course
+
       - name: Install tools with the FULL learner bootstrap (also tests the script)
         run: |
           bash .course/scripts/bootstrap-linux.sh
