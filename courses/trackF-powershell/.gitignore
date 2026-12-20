@@ -1,0 +1,10 @@
+# Files the trackF scripts make when you run them (the grader makes its own, in a temporary folder)
+F1_first_script/*/
+F3_tidy_downloads/downloads/
+F4_csv_filter/needs_attention.csv
+F5_report/summary.csv
+F5_report/summary.html
+F7_docx_to_text/letter.txt
+F7_docx_to_text/letter-copy.zip
+F7_docx_to_text/letter-unzipped/
+F8_convert_all/converted/

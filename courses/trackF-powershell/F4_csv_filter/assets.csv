@@ -1,0 +1,16 @@
+computer,owner,os,days_since_patch,disk_free_gb
+PC-200A,ned,Windows 11,20,150
+PC-990B,cy,Windows 11,36,19
+PC-891C,max,Windows Server 2022,17,5
+PC-162D,pat,Windows 11,6,19
+PC-333E,lee,Windows 10,37,150
+PC-177F,ana,Ubuntu 24.04,32,80
+PC-435G,dee,Windows Server 2022,30,300
+PC-130H,kim,Windows 10,27,19
+PC-532I,gus,Windows 11,28,240
+PC-791J,ola,Windows 11,44,300
+PC-959K,eli,Windows 10,43,80
+PC-648L,ben,Windows 11,19,80
+PC-341M,jo,Windows 11,29,20
+PC-390N,ivy,Ubuntu 24.04,14,5
+PC-177O,hal,Windows 11,22,19
