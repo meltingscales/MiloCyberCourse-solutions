@@ -1,5 +1,5 @@
 # 1a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1a
+# Check your answers from the main course folder:  py check.py 1a
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. Your prompt shows   PS C:\Users\milo\Documents>   Which folder are you in? (write the full path)

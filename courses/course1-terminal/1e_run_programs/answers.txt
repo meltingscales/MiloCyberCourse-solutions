@@ -1,5 +1,5 @@
 # 1e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1e
+# Check your answers from the main course folder:  py check.py 1e
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. Run   py secret.py   inside the 1e_run_programs folder. What is the secret word?

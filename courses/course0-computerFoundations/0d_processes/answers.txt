@@ -1,5 +1,5 @@
 # 0d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_0d
+# Check your answers from the main course folder:  py check.py 0d
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. In tasklist.txt, how many chrome.exe processes are running?

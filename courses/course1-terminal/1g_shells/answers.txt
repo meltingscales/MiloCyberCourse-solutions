@@ -1,5 +1,5 @@
 # 1g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1g
+# Check your answers from the main course folder:  py check.py 1g
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. Which shell shows this prompt?   PS C:\Users\milo>

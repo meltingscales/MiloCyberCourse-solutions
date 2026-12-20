@@ -1,5 +1,5 @@
 # 0c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_0c
+# Check your answers from the main course folder:  py check.py 0c
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. A Google Doc you edit in your browser is stored...

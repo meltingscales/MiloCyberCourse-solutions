@@ -1,5 +1,5 @@
 # 1b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1b
+# Check your answers from the main course folder:  py check.py 1b
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. How many FOLDERS are directly inside maze (not counting folders inside those)?

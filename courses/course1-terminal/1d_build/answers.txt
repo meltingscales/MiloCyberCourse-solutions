@@ -1,5 +1,5 @@
 # 1d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1d
+# Check your answers from the main course folder:  py check.py 1d
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. Which command makes a new folder?

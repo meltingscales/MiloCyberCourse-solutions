@@ -279,7 +279,7 @@ SOLUTIONS_ONLY = {  # 1d's finished state
 
 def answers_file(item: str, questions: list[Q], reference: bool) -> str:
     out = [f"# {item}: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).",
-           f"# Check your answers from the main course folder:  py -m pytest -k test_{item}",
+           f"# Check your answers from the main course folder:  py check.py {item}",
            "# Multiple choice: write just the letter, like  q1: b",
            ""]
     for key, question, accepted, hint in questions:

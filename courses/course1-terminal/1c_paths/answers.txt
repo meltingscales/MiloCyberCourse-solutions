@@ -1,5 +1,5 @@
 # 1c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1c
+# Check your answers from the main course folder:  py check.py 1c
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. What is the absolute path of mom.txt?

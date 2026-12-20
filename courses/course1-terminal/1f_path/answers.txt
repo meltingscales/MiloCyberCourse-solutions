@@ -1,5 +1,5 @@
 # 1f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
-# Check your answers from the main course folder:  py -m pytest -k test_1f
+# Check your answers from the main course folder:  py check.py 1f
 # Multiple choice: write just the letter, like  q1: b
 
 # q1. Inside the 1f_path folder, run   .\hello.cmd   What's the code word?
