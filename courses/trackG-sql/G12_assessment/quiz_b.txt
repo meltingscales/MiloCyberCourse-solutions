@@ -1,0 +1,99 @@
+# G12: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G12
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which part of a query says which TABLE to read?
+#    a) SELECT   b) FROM   c) WHERE   d) AS
+#hint q1: G1: FROM names the table.
+q1: b
+
+# q2. What does LIMIT 10 do?
+#    a) only values under 10   b) at most 10 columns   c) at most 10 rows   d) it stops after 10 seconds
+#hint q2: G1: it keeps the first rows of the result.
+q2: c
+
+# q3. Which rows does   WHERE city = 'Rome' OR city = 'Oslo'   give?
+#    a) rows from either city   b) no rows: a city can't be both   c) only Rome   d) every row
+#hint q3: G2: OR needs at least one of them to be true.
+q3: a
+
+# q4. color is NULL in 3 of 10 rows, and 'red' in 2. How many rows does   WHERE color = NULL   give?
+#hint q4: G2: = NULL never finds anything. Use IS NULL.
+q4: 0 | zero | none
+
+# q5. Which function adds up a column?
+#    a) COUNT   b) SUM   c) AVG   d) ADD
+#hint q5: G3: COUNT counts rows, SUM adds values.
+q5: b
+
+# q6. "Count only this year's orders, per country." Where does 'only this year' go?
+#    a) WHERE   b) HAVING   c) GROUP BY   d) LIMIT
+#hint q6: G3: it's about single rows, before grouping.
+q6: a
+
+# q7. Which column is different for every row of a table?
+#    a) the foreign key   b) the primary key   c) the first text column   d) none
+#hint q7: G4: that's what makes it a primary key.
+q7: b
+
+# q8. orders has customer_id. Which ON is right for   orders JOIN customers ?
+#    a) orders.id = customers.id   b) orders.customer_id = customers.id   c) orders.customer_id = customers.name   d) customers.id = 1
+#hint q8: G4: the foreign key of one, the primary key of the other.
+q8: b
+
+# q9. How do you find customers WITHOUT orders?
+#    a) JOIN orders, WHERE orders.id = 0   b) LEFT JOIN orders, WHERE orders.id IS NULL   c) JOIN orders, ORDER BY orders.id   d) COUNT(*) = 0 in WHERE
+#hint q9: G5: keep everybody, then look for the empty side.
+q9: b
+
+# q10. customers LEFT JOIN orders, one row per customer. Which one gives 0 for a customer without orders?
+#    a) COUNT(*)   b) COUNT(orders.id)   c) both   d) neither
+#hint q10: G5: COUNT(column) skips NULL, COUNT(*) counts the row.
+q10: b
+
+# q11. What does   REPLACE('2026/12/01', '/', '-')   give?
+#hint q11: G6: every / becomes a -.
+q11: 2026-12-01
+
+# q12. What does   SUBSTR('ticket-88', INSTR('ticket-88', '-') + 1)   give?
+#hint q12: G6: everything after the dash.
+q12: 88
+
+# q13. Which one turns the text '7.5' into a decimal number?
+#    a) CAST('7.5' AS REAL)   b) CAST('7.5' AS TEXT)   c) ROUND('7.5')   d) REAL '7.5'
+#hint q13: G7: CAST(value AS type).
+q13: a
+
+# q14. What does   CAST('1,500' AS REAL)   give in SQLite?
+#    a) 1500.0   b) 1.0   c) an error   d) NULL
+#hint q14: G7: it stops at the comma, without any error.
+q14: b
+
+# q15. A trip of 10 hours has 3 rows in catches. You join them and take SUM(hours). What do you get for this trip?
+#hint q15: G9: the trip is repeated once per catch, and its hours too.
+q15: 30 | 30 hours | 30.0
+
+# q16. logins AS good JOIN logins AS bad: why the two names?
+#    a) it makes a copy on disk   b) the same table is used twice, and the names tell the two apart   c) it's faster   d) for nicer output
+#hint q16: G10: a table joined with itself.
+q16: b
+
+# q17. A query shows a login at 3 a.m. after 12 failures. What do you do first?
+#    a) accuse the owner of the account   b) delete the account   c) look closer and ask: it's a reason to investigate, not proof   d) nothing
+#hint q17: G10: a query says what happened, not who or why.
+q17: c
+
+# q18. What does a file's extension tell Windows?
+#    a) which program opens it   b) who made it   c) how old it is   d) that it's safe
+#hint q18: 0b: and a wrong extension can hide what a file really is.
+q18: a
+
+# q19. Which command shows the folder you're in?
+#    a) cd ..   b) pwd   c) ls   d) mkdir
+#hint q19: 1b: print working directory.
+q19: b
+
+# q20. The terminal says a command is not recognized. What is the FIRST thing to check?
+#    a) reinstall Windows   b) the spelling   c) buy a new PC   d) turn off the antivirus
+#hint q20: 0f and 1f: a typo first, then whether it's installed and on the PATH.
+q20: b

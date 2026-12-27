@@ -1,0 +1,29 @@
+# G9: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G9
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which species was caught the most in a single season? (its name)
+#hint q1: Look for the biggest number in 1_yields.sql.
+q1: mackerel
+
+# q2. How many species went OVER their quota (more than 100%)?
+#hint q2: The top rows of 2_quota.sql.
+q2: 1
+
+# q3. Which boat catches the most per hour at sea?
+#hint q3: The first row of 3_per_hour.sql.
+q3: Pelican
+
+# q4. How many trips didn't send in a report?
+#hint q4: The number of rows of 4_no_report.sql.
+q4: 3
+
+# q5. Why does 3_per_hour.sql make one row per TRIP before it joins?
+#    a) to sort the trips   b) a trip with 3 catches would appear 3 times, and its hours would be counted 3 times   c) WITH is faster   d) the weights are text
+#hint q5: The idea, part 2: rows that repeat make sums too big.
+q5: b
+
+# q6. Some trips didn't report. What does that mean for the quota percentages?
+#    a) nothing   b) the real percentages may be higher than these   c) they're exactly right   d) the real ones must be lower
+#hint q6: Fish that nobody reported isn't in the data. Missing data has consequences.
+q6: b

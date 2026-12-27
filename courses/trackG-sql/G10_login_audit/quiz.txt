@@ -1,0 +1,29 @@
+# G10: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G10
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which username has the most failed logins? (lowercase)
+#hint q1: The first row of 1_most_failed.sql.
+q1: a.lopez
+
+# q2. From which IP address did somebody log in after a lot of failures?
+#hint q2: The source in 2_guessed.sql.
+q2: 203.0.113.77
+
+# q3. Whose account was used after they left? (the full name)
+#hint q3: 3_left.sql.
+q3: Chloe Kim
+
+# q4. Which IP address tried many different accounts?
+#hint q4: 4_one_source.sql.
+q4: 192.0.2.140
+
+# q5. Trying ONE common password on MANY accounts is called password spraying. Why do attackers do that?
+#    a) it's more fun   b) one failure per account doesn't lock it and hardly stands out   c) it needs no internet   d) passwords are the same everywhere
+#hint q5: Most systems lock an account after several failures on that one account.
+q5: b
+
+# q6. You're sure an account was taken over. What is the best first step?
+#    a) tell whoever is responsible, block the account, and keep the logs   b) delete the logs   c) log in to it yourself to check   d) wait and see
+#hint q6: Stop the damage, keep the evidence, and don't work alone.
+q6: a

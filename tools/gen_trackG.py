@@ -83,6 +83,78 @@ QUERIES = {
     "G8_auto_shop/4_unpaid.sql": (
         "Who still has to pay? Cars that were picked up but not paid for, the highest price first.\nTables: jobs, cars, customers. Columns: the customer's name, plate, price",
         "[[SELECT customers.name, plate, price\nFROM jobs\nJOIN cars ON jobs.car_id = cars.id\nJOIN customers ON cars.customer_id = customers.id\nWHERE picked_up IS NOT NULL AND paid_on IS NULL\nORDER BY price DESC]];"),
+    "G9_fishery/1_yields.sql": (
+        "The yield table: how many kilos of each species were caught in each season. The weights are text, like '1,250 kg'.\nSort by species, then season, A to Z. Tables: catches, trips, species. Columns: species name, season, kilos",
+        "[[SELECT species.name, season, SUM(CAST(REPLACE(weight, ',', '') AS REAL)) AS kilos\nFROM catches\nJOIN trips ON catches.trip_id = trips.id\nJOIN species ON catches.species_id = species.id\nGROUP BY species.name, season\nORDER BY species.name, season]];"),
+    "G9_fishery/2_quota.sql": (
+        "How much of its quota is used up, for EVERY species, also one that nobody caught (that's 0, not NULL).\nThe highest percentage first. Tables: species, catches.\nColumns: species name, the percentage of quota_kg that was caught, rounded to 1 decimal",
+        "[[SELECT species.name, ROUND(100 * COALESCE(SUM(CAST(REPLACE(weight, ',', '') AS REAL)), 0) / quota_kg, 1) AS used\nFROM species\nLEFT JOIN catches ON catches.species_id = species.id\nGROUP BY species.id\nORDER BY used DESC]];"),
+    "G9_fishery/3_per_hour.sql": (
+        "How many kilos each boat catches per hour at sea: all its kilos divided by all its hours, rounded to 1 decimal.\nOnly count the trips that sent in a report. The best boat first. Columns: boat name, kilos per hour\nStep 1 (the WITH part): one row per trip, with its total kilos. Step 2: join that with trips and boats.",
+        "WITH per_trip AS (\n  SELECT trip_id, [[SUM(CAST(REPLACE(weight, ',', '') AS REAL))]] AS kilos\n  FROM catches\n  [[GROUP BY trip_id]]\n)\nSELECT boats.name, ROUND(SUM(kilos) / SUM([[(julianday(returned) - julianday(departed)) * 24]]), 1) AS per_hour\nFROM trips\nJOIN per_trip ON [[per_trip.trip_id = trips.id]]\nJOIN boats ON trips.boat_id = boats.id\n[[GROUP BY boats.id\nORDER BY per_hour DESC]];"),
+    "G9_fishery/4_no_report.sql": (
+        "The trips that didn't send in a report: they have no rows in catches. Sort by the trip's id.\nTables: trips, boats, catches. Columns: the trip's id, boat name, returned",
+        "[[SELECT trips.id, boats.name, returned\nFROM trips\nJOIN boats ON trips.boat_id = boats.id\nLEFT JOIN catches ON catches.trip_id = trips.id\nWHERE catches.id IS NULL\nORDER BY trips.id]];"),
+    "G10_login_audit/1_most_failed.sql": (
+        "The usernames with 5 or more failed logins, the most first. Same number? Then A to Z.\nThe usernames were typed by hand, so make them lowercase first. Table: logins. Columns: username in lowercase, failed logins",
+        "[[SELECT LOWER(username) AS who, COUNT(*) AS failures\nFROM logins\nWHERE result = 'failed'\nGROUP BY who\nHAVING COUNT(*) >= 5\nORDER BY failures DESC, who]];"),
+    "G10_login_audit/2_guessed.sql": (
+        "Did somebody guess a password? Find each successful login that had 5 or more failed logins of the same username\nin the hour before it. Table: logins, twice: once as good, once as bad.\nColumns: the good login's id, its logged_at, its source, the number of failed logins in that hour",
+        "SELECT good.id, good.logged_at, good.source, COUNT(*)\nFROM logins AS good\nJOIN logins AS bad ON LOWER(bad.username) = LOWER([[good.username]])\nWHERE good.result = 'ok'\n  AND bad.result = [['failed']]\n  AND bad.logged_at < [[good.logged_at]]\n  AND (julianday(good.logged_at) - julianday([[bad.logged_at]])) * 24 < [[1]]\nGROUP BY good.id\n[[HAVING COUNT(*) >= 5]];"),
+    "G10_login_audit/3_left.sql": (
+        "Successful logins by people who had already left: the DAY of the login is after left_on.\nlogged_at has a time in it (2026-11-20 08:15), left_on doesn't (2026-11-20): cut off the time before you compare.\nTables: logins, accounts, staff. Columns: the person's name, logged_at, source",
+        "[[SELECT staff.name, logged_at, source\nFROM logins\nJOIN accounts ON LOWER(logins.username) = accounts.username\nJOIN staff ON accounts.staff_id = staff.id\nWHERE result = 'ok' AND SUBSTR(logged_at, 1, 10) > left_on]];"),
+    "G10_login_audit/4_one_source.sql": (
+        "Addresses that failed to log in on 3 or more DIFFERENT usernames. Capitals don't make a username different.\nThe most usernames first. Table: logins. Columns: source, the number of different usernames",
+        "[[SELECT source, COUNT(DISTINCT LOWER(username)) AS names\nFROM logins\nWHERE result = 'failed'\nGROUP BY source\nHAVING COUNT(DISTINCT LOWER(username)) >= 3\nORDER BY names DESC]];"),
+    "G11_patches/1_missing.sql": (
+        "Every critical patch that is missing on a computer. The capitals in severity differ: use LOWER.\nTables: computers, patches, installed. Columns: the computer's name, the patch's name",
+        "SELECT computers.name, patches.name\nFROM computers\nCROSS JOIN [[patches]]\nLEFT JOIN installed ON installed.computer_id = computers.id AND [[installed.patch_id = patches.id]]\nWHERE LOWER(severity) = [['critical'\n  AND installed.patch_id IS NULL]];"),
+    "G11_patches/2_overdue.sql": (
+        "Critical patches have to be installed within 14 days after their release. Pretend that today is 2026-12-01.\nWhich missing ones are overdue, and by how many days? (Released 20 days ago is 6 days overdue.)\nThe longest overdue first. Same number? Then by computer, then by patch. Columns: the computer's name, the patch's name, days overdue",
+        "[[SELECT computers.name, patches.name, julianday('2026-12-01') - julianday(released) - 14 AS overdue\nFROM computers\nCROSS JOIN patches\nLEFT JOIN installed ON installed.computer_id = computers.id AND installed.patch_id = patches.id\nWHERE LOWER(severity) = 'critical'\n  AND installed.patch_id IS NULL\n  AND julianday('2026-12-01') - julianday(released) > 14\nORDER BY overdue DESC, computers.name, patches.name]];"),
+    "G11_patches/3_departments.sql": (
+        "Which department is the most at risk? For EVERY department: its number of computers, its number of missing critical patches,\nand the missing patches per computer, rounded to 1 decimal. The highest per computer first.\nStep 1 (the WITH part) is your first query, with the computer's id. Watch out: whole number / whole number stays whole.",
+        "WITH missing AS (\n  SELECT computers.id AS computer_id\n  FROM computers\n  [[CROSS JOIN patches\n  LEFT JOIN installed ON installed.computer_id = computers.id AND installed.patch_id = patches.id\n  WHERE LOWER(severity) = 'critical' AND installed.patch_id IS NULL]]\n)\nSELECT department, COUNT(DISTINCT computers.id), COUNT(missing.computer_id),\n       ROUND([[1.0 * COUNT(missing.computer_id) / COUNT(DISTINCT computers.id)]], 1) AS per_computer\nFROM computers\n[[LEFT JOIN missing ON missing.computer_id = computers.id\nGROUP BY department\nORDER BY per_computer DESC]];"),
+    "G11_patches/4_nobody.sql": (
+        "Computers that nobody owns AND that miss at least one critical patch: nobody will fix these by themselves.\nThe most missing patches first. Same number? Then by name. Columns: the computer's name, the number of missing critical patches",
+        "[[SELECT computers.name, COUNT(*) AS missing\nFROM computers\nCROSS JOIN patches\nLEFT JOIN installed ON installed.computer_id = computers.id AND installed.patch_id = patches.id\nWHERE owner IS NULL AND LOWER(severity) = 'critical' AND installed.patch_id IS NULL\nGROUP BY computers.id\nORDER BY missing DESC, computers.name]];"),
+    "G12_assessment/a1_long_books.sql": (
+        "Books with more than 300 pages, the longest first. Same length? Then by title. Columns: title, pages",
+        "[[SELECT title, pages\nFROM books\nWHERE pages > 300\nORDER BY pages DESC, title]];"),
+    "G12_assessment/a2_big_genres.sql": (
+        "The genres with more than 3 books. Columns: genre, the number of books",
+        "[[SELECT genre, COUNT(*)\nFROM books\nGROUP BY genre\nHAVING COUNT(*) > 3]];"),
+    "G12_assessment/a3_loans_per_genre.sql": (
+        "How many times books of each genre were borrowed. Columns: genre, the number of loans",
+        "[[SELECT genre, COUNT(*)\nFROM loans\nJOIN books ON loans.book_id = books.id\nGROUP BY genre]];"),
+    "G12_assessment/a4_never_borrowed.sql": (
+        "The members who never borrowed a book. Column: name",
+        "[[SELECT name\nFROM members\nLEFT JOIN loans ON loans.member_id = members.id\nWHERE loans.id IS NULL]];"),
+    "G12_assessment/a5_fines_per_member.sql": (
+        "The total of each member's old fines, rounded to 2 decimals. Clean the names first: no spaces around them, all UPPERCASE.\nTable: old_fines. Columns: the clean name, the total",
+        "[[SELECT UPPER(TRIM(member)) AS who, ROUND(SUM(CAST(REPLACE(REPLACE(amount, '$', ''), ',', '') AS REAL)), 2)\nFROM old_fines\nGROUP BY who]];"),
+    "G12_assessment/a6_reading_time.sql": (
+        "How many days books of each genre stay away on average, rounded to 1 decimal, the longest first. Only loans that came back.\nColumns: genre, the average number of days",
+        "[[SELECT genre, ROUND(AVG(julianday(returned) - julianday(borrowed)), 1) AS days\nFROM loans\nJOIN books ON loans.book_id = books.id\nWHERE returned IS NOT NULL\nGROUP BY genre\nORDER BY days DESC]];"),
+    "G12_assessment/b1_new_members.sql": (
+        "Members who joined on 2026-01-01 or later, the newest first. Same day? Then by name. Columns: name, joined",
+        "[[SELECT name, joined\nFROM members\nWHERE joined >= '2026-01-01'\nORDER BY joined DESC, name]];"),
+    "G12_assessment/b2_big_cities.sql": (
+        "The cities with more than 3 members. Columns: city, the number of members",
+        "[[SELECT city, COUNT(*)\nFROM members\nGROUP BY city\nHAVING COUNT(*) > 3]];"),
+    "G12_assessment/b3_loans_per_city.sql": (
+        "How many times members from each city borrowed a book. Columns: city, the number of loans",
+        "[[SELECT city, COUNT(*)\nFROM loans\nJOIN members ON loans.member_id = members.id\nGROUP BY city]];"),
+    "G12_assessment/b4_dusty_books.sql": (
+        "The books that nobody ever borrowed. Column: title",
+        "[[SELECT title\nFROM books\nLEFT JOIN loans ON loans.book_id = books.id\nWHERE loans.id IS NULL]];"),
+    "G12_assessment/b5_lost_books.sql": (
+        "The total of all old fines with the word lost anywhere in the note, rounded to 2 decimals. Table: old_fines. One column: the total",
+        "[[SELECT ROUND(SUM(CAST(REPLACE(REPLACE(amount, '$', ''), ',', '') AS REAL)), 2)\nFROM old_fines\nWHERE note LIKE '%lost%']];"),
+    "G12_assessment/b6_long_loans.sql": (
+        "The loans that took more than 21 days, the longest first. Same number of days? Then the lowest id first. Only loans that came back.\nColumns: the loan's id, the number of days",
+        "[[SELECT id, julianday(returned) - julianday(borrowed) AS days\nFROM loans\nWHERE julianday(returned) - julianday(borrowed) > 21\nORDER BY days DESC, id]];"),
 }
 
 QUIZZES = {
@@ -132,29 +204,105 @@ QUIZZES = {
         ("q4", "What does   CAST('$50' AS REAL)   give in SQLite?\n  a) 50.0   b) 0.0   c) an error   d) NULL", "b", "The idea, part 2: it stops at the first character that isn't part of a number."),
         ("q5", "julianday(b) - julianday(a) is 0.5. How many hours are between a and b?", "12 | 12 hours | twelve", "The idea, part 4: the difference is in days."),
     ],
-    "G8_auto_shop": None,  # filled in below: its answers come from the data
+    "G12_assessment/quiz_a.txt": [
+        ("q1", "Which part of a query decides which COLUMNS you get?\n  a) SELECT   b) FROM   c) WHERE   d) LIMIT", "a", "G1: SELECT picks columns, WHERE picks rows."),
+        ("q2", "A shop has 5000 orders from 12 countries. How many rows does   SELECT DISTINCT country FROM orders   give?", "12 | twelve", "G1: each different value once."),
+        ("q3", "Which condition finds orders that have no delivery date yet?\n  a) delivered = NULL   b) delivered IS NULL   c) delivered = 0   d) delivered = ''", "b", "G2: nothing is ever equal to NULL."),
+        ("q4", "Which word after a column in ORDER BY puts the biggest first?", "desc", "G2: smallest first is the default."),
+        ("q5", "300 orders, 12 countries. How many rows does   SELECT country, COUNT(*) FROM orders GROUP BY country   give?", "12 | twelve", "G3: one row per group."),
+        ("q6", "\"Only countries with more than 20 orders.\" Where does that condition go?\n  a) WHERE   b) HAVING   c) ORDER BY   d) SELECT", "b", "G3: the count only exists after grouping."),
+        ("q7", "What does a foreign key hold?\n  a) a password   b) the id of a row in another table   c) the name of a table   d) the number of rows", "b", "G4: it points at a row somewhere else."),
+        ("q8", "orders JOIN customers gives 40 times more rows than there are orders. What is the most likely mistake?\n  a) a missing or wrong ON   b) a missing ORDER BY   c) too many columns   d) the database is broken", "a", "G4: without a good ON, every row is paired with every other row."),
+        ("q9", "You want a list of ALL customers, with their orders if they have any. What do you need?\n  a) customers JOIN orders   b) customers LEFT JOIN orders   c) orders LEFT JOIN customers   d) two databases", "b", "G5: LEFT JOIN keeps every row of the first table."),
+        ("q10", "Which function shows 'unknown' instead of NULL?", "coalesce | coalesce()", "G5: it gives the first value that isn't NULL."),
+        ("q11", "What does   LOWER(TRIM('  Rome '))   give?", "rome", "G6: from the inside out: TRIM, then LOWER."),
+        ("q12", "Which pattern finds every file name that ENDS with .exe?\n  a) LIKE '.exe%'   b) LIKE '%.exe'   c) LIKE '.exe'   d) = '%.exe'", "b", "G6: % stands for any text, and here it comes before the ending."),
+        ("q13", "The column price is TEXT. Sorted from small to big, which comes first: '100' or '20'?", "100 | '100'", "G7: text is compared character by character."),
+        ("q14", "What does   SELECT 9 / 2   give in SQLite?", "4", "G7: whole number divided by whole number stays whole."),
+        ("q15", "WITH totals AS (SELECT ...)  What is totals after that?\n  a) a new table saved in the database   b) a name for that result, usable as a table in this query   c) a column   d) a backup", "b", "G9: WITH names a step; nothing is saved."),
+        ("q16", "How do you find computers that SHOULD have a patch but don't?\n  a) COUNT the installed patches   b) make every computer + patch pair, LEFT JOIN what is installed, keep the empty ones   c) ORDER BY patch   d) you can't with SQL", "b", "G11: first list what should be there, then look for the gaps."),
+        ("q17", "One address fails to log in once on each of 30 different accounts. What does that look like?\n  a) 30 people with typos   b) one person trying a common password on many accounts   c) a broken keyboard   d) a normal Monday", "b", "G10: password spraying. One failure per account stays under the radar."),
+        ("q18", "What is a running program called? (one word)", "process | a process", "0d: a program is a file; when it runs, it's a process."),
+        ("q19", "You're in C:\\milo\\course. Which path is relative?\n  a) C:\\milo\\notes.txt   b) ..\\notes.txt   c) C:\\   d) D:\\notes.txt", "b", "1c: a relative path starts from the current folder."),
+        ("q20", "Which is the safest account for everyday work?\n  a) administrator   b) a standard user   c) a shared account   d) somebody else's", "b", "0e: use only the rights you need."),
+    ],
+    "G12_assessment/quiz_b.txt": [
+        ("q1", "Which part of a query says which TABLE to read?\n  a) SELECT   b) FROM   c) WHERE   d) AS", "b", "G1: FROM names the table."),
+        ("q2", "What does LIMIT 10 do?\n  a) only values under 10   b) at most 10 columns   c) at most 10 rows   d) it stops after 10 seconds", "c", "G1: it keeps the first rows of the result."),
+        ("q3", "Which rows does   WHERE city = 'Rome' OR city = 'Oslo'   give?\n  a) rows from either city   b) no rows: a city can't be both   c) only Rome   d) every row", "a", "G2: OR needs at least one of them to be true."),
+        ("q4", "color is NULL in 3 of 10 rows, and 'red' in 2. How many rows does   WHERE color = NULL   give?", "0 | zero | none", "G2: = NULL never finds anything. Use IS NULL."),
+        ("q5", "Which function adds up a column?\n  a) COUNT   b) SUM   c) AVG   d) ADD", "b", "G3: COUNT counts rows, SUM adds values."),
+        ("q6", "\"Count only this year's orders, per country.\" Where does 'only this year' go?\n  a) WHERE   b) HAVING   c) GROUP BY   d) LIMIT", "a", "G3: it's about single rows, before grouping."),
+        ("q7", "Which column is different for every row of a table?\n  a) the foreign key   b) the primary key   c) the first text column   d) none", "b", "G4: that's what makes it a primary key."),
+        ("q8", "orders has customer_id. Which ON is right for   orders JOIN customers ?\n  a) orders.id = customers.id   b) orders.customer_id = customers.id   c) orders.customer_id = customers.name   d) customers.id = 1", "b", "G4: the foreign key of one, the primary key of the other."),
+        ("q9", "How do you find customers WITHOUT orders?\n  a) JOIN orders, WHERE orders.id = 0   b) LEFT JOIN orders, WHERE orders.id IS NULL   c) JOIN orders, ORDER BY orders.id   d) COUNT(*) = 0 in WHERE", "b", "G5: keep everybody, then look for the empty side."),
+        ("q10", "customers LEFT JOIN orders, one row per customer. Which one gives 0 for a customer without orders?\n  a) COUNT(*)   b) COUNT(orders.id)   c) both   d) neither", "b", "G5: COUNT(column) skips NULL, COUNT(*) counts the row."),
+        ("q11", "What does   REPLACE('2026/12/01', '/', '-')   give?", "2026-12-01", "G6: every / becomes a -."),
+        ("q12", "What does   SUBSTR('ticket-88', INSTR('ticket-88', '-') + 1)   give?", "88", "G6: everything after the dash."),
+        ("q13", "Which one turns the text '7.5' into a decimal number?\n  a) CAST('7.5' AS REAL)   b) CAST('7.5' AS TEXT)   c) ROUND('7.5')   d) REAL '7.5'", "a", "G7: CAST(value AS type)."),
+        ("q14", "What does   CAST('1,500' AS REAL)   give in SQLite?\n  a) 1500.0   b) 1.0   c) an error   d) NULL", "b", "G7: it stops at the comma, without any error."),
+        ("q15", "A trip of 10 hours has 3 rows in catches. You join them and take SUM(hours). What do you get for this trip?", "30 | 30 hours | 30.0", "G9: the trip is repeated once per catch, and its hours too."),
+        ("q16", "logins AS good JOIN logins AS bad: why the two names?\n  a) it makes a copy on disk   b) the same table is used twice, and the names tell the two apart   c) it's faster   d) for nicer output", "b", "G10: a table joined with itself."),
+        ("q17", "A query shows a login at 3 a.m. after 12 failures. What do you do first?\n  a) accuse the owner of the account   b) delete the account   c) look closer and ask: it's a reason to investigate, not proof   d) nothing", "c", "G10: a query says what happened, not who or why."),
+        ("q18", "What does a file's extension tell Windows?\n  a) which program opens it   b) who made it   c) how old it is   d) that it's safe", "a", "0b: and a wrong extension can hide what a file really is."),
+        ("q19", "Which command shows the folder you're in?\n  a) cd ..   b) pwd   c) ls   d) mkdir", "b", "1b: print working directory."),
+        ("q20", "The terminal says a command is not recognized. What is the FIRST thing to check?\n  a) reinstall Windows   b) the spelling   c) buy a new PC   d) turn off the antivirus", "b", "0f and 1f: a typo first, then whether it's installed and on the PATH."),
+    ],
 }
 
 
-def shop_quiz() -> list[tuple[str, str, str, str]]:
+def data_quizzes() -> dict[str, list[tuple[str, str, str, str]]]:
+    """The projects' questions: their answers come from the reference queries on the shipped data."""
     sys.path.insert(0, str(COURSE / "grader"))
     import sqlrun
     import trackg_data
-    db = sqlrun.open_db(trackg_data.build("shop", 0))
 
-    def rows(name: str) -> list[tuple]:
-        return sqlrun.run(db, reference(QUERIES[f"G8_auto_shop/{name}.sql"][1]))[1]
+    def rows(folder: str, database: str, *names: str) -> list[list[tuple]]:
+        db = sqlrun.open_db(trackg_data.build(database, 0))
+        return [sqlrun.run(db, reference(QUERIES[f"{folder}/{name}.sql"][1]))[1] for name in names]
 
-    waits, profits, busy, unpaid = rows("1_wait_times"), rows("2_profit"), rows("3_busiest"), rows("4_unpaid")
+    waits, profits, busy, unpaid = rows("G8_auto_shop", "shop", "1_wait_times", "2_profit", "3_busiest", "4_unpaid")
     owed = sum(r[2] for r in unpaid)
-    return [
-        ("q1", "Which kind of job has the longest average wait?", waits[0][0], "The first row of 1_wait_times.sql."),
-        ("q2", "How many jobs LOST money (a profit below 0)?", str(sum(r[2] < 0 for r in profits)), "Count the negative rows at the top of 2_profit.sql."),
-        ("q3", "Which mechanic worked the most hours? (the full name)", busy[0][0], "The first row of 3_busiest.sql."),
-        ("q4", "How much money is still owed in total? (just the number)", f"{owed:.0f} | {owed:.1f} | {owed:.2f} | ${owed:.0f}", "Add up the prices of 4_unpaid.sql, or let SUM do it."),
-        ("q5", "Why does 2_profit.sql need a LEFT JOIN for the parts?\n  a) it's faster   b) a plain JOIN would leave out the jobs without parts   c) parts have no id   d) to sort the result", "b", "G5: a plain JOIN only keeps rows with a match."),
-        ("q6", "The owner says: \"Fire the mechanic with the fewest hours.\" What is the best reply?\n  a) \"Right away.\"   b) \"The hours alone don't say why: maybe they work part-time or were given fewer jobs. Let's look first.\"   c) \"SQL says so.\"", "b", "A query says what happened, not why."),
-    ]
+    yields, quota, rates, silent = rows("G9_fishery", "fishery", "1_yields", "2_quota", "3_per_hour", "4_no_report")
+    best = max(yields, key=lambda r: r[2])
+    assert sum(r[2] == best[2] for r in yields) == 1
+    failed, guessed, left, sprayed = rows("G10_login_audit", "logins", "1_most_failed", "2_guessed", "3_left", "4_one_source")
+    assert len(guessed) == len(left) == len(sprayed) == 1
+    missing, overdue, rooms, nobody = rows("G11_patches", "patches", "1_missing", "2_overdue", "3_departments", "4_nobody")
+    return {
+        "G8_auto_shop": [
+            ("q1", "Which kind of job has the longest average wait?", waits[0][0], "The first row of 1_wait_times.sql."),
+            ("q2", "How many jobs LOST money (a profit below 0)?", str(sum(r[2] < 0 for r in profits)), "Count the negative rows at the top of 2_profit.sql."),
+            ("q3", "Which mechanic worked the most hours? (the full name)", busy[0][0], "The first row of 3_busiest.sql."),
+            ("q4", "How much money is still owed in total? (just the number)", f"{owed:.0f} | {owed:.1f} | {owed:.2f} | ${owed:.0f}", "Add up the prices of 4_unpaid.sql, or let SUM do it."),
+            ("q5", "Why does 2_profit.sql need a LEFT JOIN for the parts?\n  a) it's faster   b) a plain JOIN would leave out the jobs without parts   c) parts have no id   d) to sort the result", "b", "G5: a plain JOIN only keeps rows with a match."),
+            ("q6", "The owner says: \"Fire the mechanic with the fewest hours.\" What is the best reply?\n  a) \"Right away.\"   b) \"The hours alone don't say why: maybe they work part-time or were given fewer jobs. Let's look first.\"   c) \"SQL says so.\"", "b", "A query says what happened, not why."),
+        ],
+        "G9_fishery": [
+            ("q1", "Which species was caught the most in a single season? (its name)", best[0], "Look for the biggest number in 1_yields.sql."),
+            ("q2", "How many species went OVER their quota (more than 100%)?", str(sum(r[1] > 100 for r in quota)), "The top rows of 2_quota.sql."),
+            ("q3", "Which boat catches the most per hour at sea?", rates[0][0], "The first row of 3_per_hour.sql."),
+            ("q4", "How many trips didn't send in a report?", str(len(silent)), "The number of rows of 4_no_report.sql."),
+            ("q5", "Why does 3_per_hour.sql make one row per TRIP before it joins?\n  a) to sort the trips   b) a trip with 3 catches would appear 3 times, and its hours would be counted 3 times   c) WITH is faster   d) the weights are text", "b", "The idea, part 2: rows that repeat make sums too big."),
+            ("q6", "Some trips didn't report. What does that mean for the quota percentages?\n  a) nothing   b) the real percentages may be higher than these   c) they're exactly right   d) the real ones must be lower", "b", "Fish that nobody reported isn't in the data. Missing data has consequences."),
+        ],
+        "G10_login_audit": [
+            ("q1", "Which username has the most failed logins? (lowercase)", failed[0][0], "The first row of 1_most_failed.sql."),
+            ("q2", "From which IP address did somebody log in after a lot of failures?", guessed[0][2], "The source in 2_guessed.sql."),
+            ("q3", "Whose account was used after they left? (the full name)", left[0][0], "3_left.sql."),
+            ("q4", "Which IP address tried many different accounts?", sprayed[0][0], "4_one_source.sql."),
+            ("q5", "Trying ONE common password on MANY accounts is called password spraying. Why do attackers do that?\n  a) it's more fun   b) one failure per account doesn't lock it and hardly stands out   c) it needs no internet   d) passwords are the same everywhere", "b", "Most systems lock an account after several failures on that one account."),
+            ("q6", "You're sure an account was taken over. What is the best first step?\n  a) tell whoever is responsible, block the account, and keep the logs   b) delete the logs   c) log in to it yourself to check   d) wait and see", "a", "Stop the damage, keep the evidence, and don't work alone."),
+        ],
+        "G11_patches": [
+            ("q1", "How many computer + critical patch pairs are missing? (the number of rows)", str(len(missing)), "The row count under 1_missing.sql."),
+            ("q2", "How many days is the longest overdue patch overdue?", f"{overdue[0][2]:.0f} | {overdue[0][2]:.1f} | {overdue[0][2]:.0f} days", "The first row of 2_overdue.sql."),
+            ("q3", "Which department has the most missing critical patches PER COMPUTER?", rooms[0][0], "The first row of 3_departments.sql."),
+            ("q4", "How many computers without an owner miss a critical patch?", str(len(nobody)), "The number of rows of 4_nobody.sql."),
+            ("q5", "Why compare departments per computer, and not just by their total?\n  a) a big department has more missing patches just because it has more computers   b) totals are always wrong   c) SQL can't add   d) it looks better", "a", "A fair comparison needs the same size: per computer, per hour, per person."),
+            ("q6", "Why does a missing patch have no row in the table installed?\n  a) somebody deleted it   b) the table lists what IS there, so you have to build the list of what SHOULD be there yourself   c) it's a mistake in the data   d) it's NULL", "b", "The idea, part 1: a database can't show you what was never written down."),
+        ],
+    }
 
 
 def reference(query: str) -> str:
@@ -166,11 +314,12 @@ def main() -> None:
         comment = "".join(f"-- {line}\n" for line in task.splitlines())
         write(COURSE, f"{T}/{rel}", comment + re.sub(r"\[\[.*?\]\]", "FILLMEIN", query, flags=re.S) + "\n")
         write(SOL, f"{T}/{rel}", comment + reference(query) + "\n")
-    for folder, questions in QUIZZES.items():
-        questions = questions or shop_quiz()
-        write(COURSE, f"{T}/{folder}/quiz.txt", answers_file(folder.split("_")[0], questions, reference=False))
-        write(SOL, f"{T}/{folder}/quiz.txt", answers_file(folder.split("_")[0], questions, reference=True))
-    print(f"wrote {len(QUERIES)} queries and {len(QUIZZES)} quizzes into {COURSE} and {SOL}")
+    quizzes = QUIZZES | data_quizzes()
+    for name, questions in quizzes.items():
+        rel = name if name.endswith(".txt") else f"{name}/quiz.txt"
+        for root, is_reference in ((COURSE, False), (SOL, True)):
+            write(root, f"{T}/{rel}", answers_file(name.split("_")[0], questions, reference=is_reference))
+    print(f"wrote {len(QUERIES)} queries and {len(quizzes)} quizzes into {COURSE} and {SOL}")
 
 
 if __name__ == "__main__":

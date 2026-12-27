@@ -1,0 +1,95 @@
+# G12: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G12
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which part of a query decides which COLUMNS you get?
+#    a) SELECT   b) FROM   c) WHERE   d) LIMIT
+#hint q1: G1: SELECT picks columns, WHERE picks rows.
+q1: a
+
+# q2. A shop has 5000 orders from 12 countries. How many rows does   SELECT DISTINCT country FROM orders   give?
+#hint q2: G1: each different value once.
+q2: 12 | twelve
+
+# q3. Which condition finds orders that have no delivery date yet?
+#    a) delivered = NULL   b) delivered IS NULL   c) delivered = 0   d) delivered = ''
+#hint q3: G2: nothing is ever equal to NULL.
+q3: b
+
+# q4. Which word after a column in ORDER BY puts the biggest first?
+#hint q4: G2: smallest first is the default.
+q4: desc
+
+# q5. 300 orders, 12 countries. How many rows does   SELECT country, COUNT(*) FROM orders GROUP BY country   give?
+#hint q5: G3: one row per group.
+q5: 12 | twelve
+
+# q6. "Only countries with more than 20 orders." Where does that condition go?
+#    a) WHERE   b) HAVING   c) ORDER BY   d) SELECT
+#hint q6: G3: the count only exists after grouping.
+q6: b
+
+# q7. What does a foreign key hold?
+#    a) a password   b) the id of a row in another table   c) the name of a table   d) the number of rows
+#hint q7: G4: it points at a row somewhere else.
+q7: b
+
+# q8. orders JOIN customers gives 40 times more rows than there are orders. What is the most likely mistake?
+#    a) a missing or wrong ON   b) a missing ORDER BY   c) too many columns   d) the database is broken
+#hint q8: G4: without a good ON, every row is paired with every other row.
+q8: a
+
+# q9. You want a list of ALL customers, with their orders if they have any. What do you need?
+#    a) customers JOIN orders   b) customers LEFT JOIN orders   c) orders LEFT JOIN customers   d) two databases
+#hint q9: G5: LEFT JOIN keeps every row of the first table.
+q9: b
+
+# q10. Which function shows 'unknown' instead of NULL?
+#hint q10: G5: it gives the first value that isn't NULL.
+q10: coalesce | coalesce()
+
+# q11. What does   LOWER(TRIM('  Rome '))   give?
+#hint q11: G6: from the inside out: TRIM, then LOWER.
+q11: rome
+
+# q12. Which pattern finds every file name that ENDS with .exe?
+#    a) LIKE '.exe%'   b) LIKE '%.exe'   c) LIKE '.exe'   d) = '%.exe'
+#hint q12: G6: % stands for any text, and here it comes before the ending.
+q12: b
+
+# q13. The column price is TEXT. Sorted from small to big, which comes first: '100' or '20'?
+#hint q13: G7: text is compared character by character.
+q13: 100 | '100'
+
+# q14. What does   SELECT 9 / 2   give in SQLite?
+#hint q14: G7: whole number divided by whole number stays whole.
+q14: 4
+
+# q15. WITH totals AS (SELECT ...)  What is totals after that?
+#    a) a new table saved in the database   b) a name for that result, usable as a table in this query   c) a column   d) a backup
+#hint q15: G9: WITH names a step; nothing is saved.
+q15: b
+
+# q16. How do you find computers that SHOULD have a patch but don't?
+#    a) COUNT the installed patches   b) make every computer + patch pair, LEFT JOIN what is installed, keep the empty ones   c) ORDER BY patch   d) you can't with SQL
+#hint q16: G11: first list what should be there, then look for the gaps.
+q16: b
+
+# q17. One address fails to log in once on each of 30 different accounts. What does that look like?
+#    a) 30 people with typos   b) one person trying a common password on many accounts   c) a broken keyboard   d) a normal Monday
+#hint q17: G10: password spraying. One failure per account stays under the radar.
+q17: b
+
+# q18. What is a running program called? (one word)
+#hint q18: 0d: a program is a file; when it runs, it's a process.
+q18: process | a process
+
+# q19. You're in C:\milo\course. Which path is relative?
+#    a) C:\milo\notes.txt   b) ..\notes.txt   c) C:\   d) D:\notes.txt
+#hint q19: 1c: a relative path starts from the current folder.
+q19: b
+
+# q20. Which is the safest account for everyday work?
+#    a) administrator   b) a standard user   c) a shared account   d) somebody else's
+#hint q20: 0e: use only the rights you need.
+q20: b

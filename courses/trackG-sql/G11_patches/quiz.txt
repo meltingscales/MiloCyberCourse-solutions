@@ -1,0 +1,29 @@
+# G11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G11
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many computer + critical patch pairs are missing? (the number of rows)
+#hint q1: The row count under 1_missing.sql.
+q1: 11
+
+# q2. How many days is the longest overdue patch overdue?
+#hint q2: The first row of 2_overdue.sql.
+q2: 26 | 26.0 | 26 days
+
+# q3. Which department has the most missing critical patches PER COMPUTER?
+#hint q3: The first row of 3_departments.sql.
+q3: Sales
+
+# q4. How many computers without an owner miss a critical patch?
+#hint q4: The number of rows of 4_nobody.sql.
+q4: 3
+
+# q5. Why compare departments per computer, and not just by their total?
+#    a) a big department has more missing patches just because it has more computers   b) totals are always wrong   c) SQL can't add   d) it looks better
+#hint q5: A fair comparison needs the same size: per computer, per hour, per person.
+q5: a
+
+# q6. Why does a missing patch have no row in the table installed?
+#    a) somebody deleted it   b) the table lists what IS there, so you have to build the list of what SHOULD be there yourself   c) it's a mistake in the data   d) it's NULL
+#hint q6: The idea, part 1: a database can't show you what was never written down.
+q6: b
