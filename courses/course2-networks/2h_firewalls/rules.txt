@@ -1,0 +1,10 @@
+(Practice rules, made up for this course. Your own computer shows other values.)
+
+The firewall in front of a small office. It reads the rules from top to bottom, and the FIRST one that matches decides.
+
+rule  from              to port   what to do
+----  ----------------  --------  ----------
+1     anywhere          443       allow
+2     192.168.1.0/24    3389      allow
+3     anywhere          3389      block
+4     anywhere          any       block

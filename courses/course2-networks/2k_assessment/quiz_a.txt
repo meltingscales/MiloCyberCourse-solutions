@@ -1,0 +1,85 @@
+# 2k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which one is a server?
+#    a) a program that waits for requests and answers them   b) the fastest PC in the office   c) a browser   d) a network cable
+#hint q1: 2a: it's a role, not a size.
+q1: a
+
+# q2. Which device passes data from your home network to the internet?
+#    a) a switch   b) the router   c) the printer   d) the browser
+#hint q2: 2a: a router connects networks.
+q2: b
+
+# q3. Private or public: 192.168.50.2
+#hint q3: 2b: everything that starts with 192.168 is private.
+q3: private
+
+# q4. Private or public: 198.51.100.2
+#hint q4: 2b: it's in none of the three private ranges.
+q4: public
+
+# q5. A program connects to 127.0.0.1. Which computer is that?
+#    a) the router   b) the same computer   c) the DNS server   d) nobody's
+#hint q5: 2b: localhost.
+q5: b
+
+# q6. 10.1.2.3 and 10.1.9.3, both with mask 255.255.255.0. On the same network? (yes or no)
+#hint q6: 2c: with /24 the first three numbers have to match.
+q6: no
+
+# q7. A laptop has the address 169.254.7.7. What happened?
+#    a) it's on the internet directly   b) it asked for an address, and no DHCP server answered   c) it was hacked   d) nothing special
+#hint q7: 2c: 169.254 means: no answer from DHCP.
+q7: b
+
+# q8. nslookup says "Non-existent domain". What do you check first?
+#    a) the spelling of the name   b) the firewall   c) the cable   d) the certificate
+#hint q8: 2d: the DNS server answered: that name doesn't exist.
+q8: a
+
+# q9. Who owns   microsoft.com.help-desk.example ?
+#    a) Microsoft   b) the owner of help-desk.example
+#hint q9: 2d: read a name from the right.
+q9: b
+
+# q10. Which port does plain HTTP normally use?
+#hint q10: 2e: 80 for HTTP, 443 for HTTPS.
+q10: 80 | port 80
+
+# q11. A file download has to arrive complete. TCP or UDP?
+#hint q11: 2e: TCP checks and sends again.
+q11: tcp
+
+# q12. You ask for a page and get 404. What does that mean?
+#    a) the server is down   b) the server is fine, but it has no such page   c) you're not allowed   d) DNS failed
+#hint q12: 2f: 4xx is about the request.
+q12: b
+
+# q13. What is the host in   https://files.example.org/reports/may.pdf ?
+#hint q13: 2f: between :// and the next /.
+q13: files.example.org
+
+# q14. What does the lock in your browser prove?
+#    a) the company is honest   b) the connection is encrypted, to the name in the address bar   c) the site has no viruses   d) your password is strong
+#hint q14: 2g: a certificate is about the name, not about honesty.
+q14: b
+
+# q15. Firewall rules: 1) block port 22 from anywhere  2) allow everything. Someone connects to port 22. Allow or block?
+#hint q15: 2h: the first match wins.
+q15: block
+
+# q16. What does the browser need FIRST to open   https://www.example.com   for the first time?
+#    a) the page   b) the certificate   c) the address, from DNS   d) a password
+#hint q16: 2i: without an address there's nothing to connect to.
+q16: c
+
+# q17. Which command shows where you are in the folders? (terminal)
+#hint q17: 1b: print working directory.
+q17: pwd | get-location | gl
+
+# q18. Why shouldn't you work as administrator all day?
+#    a) it's slower   b) any bad program you open gets those rights too   c) Windows forbids it   d) it costs money
+#hint q18: 0e: use only the rights you need.
+q18: b

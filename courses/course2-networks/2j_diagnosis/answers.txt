@@ -1,0 +1,43 @@
+# 2j: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2j
+# Multiple choice: write just the letter, like  q1: b
+
+# t1. ticket1.txt. What is the cause?
+#    a) DNS   b) the PC got no address from DHCP   c) the website is down   d) the internet provider   e) the PC's clock
+#hint t1: Step 1 of the checklist: look at the IPv4 address (2c).
+t1: b
+
+# t2. ticket2.txt. Same choices:
+#    a) DNS   b) no address from DHCP   c) the website is down   d) the internet provider   e) the PC's clock
+#hint t2: An address works, a name doesn't (2d).
+t2: a
+
+# t3. ticket3.txt. Same choices:
+#    a) DNS   b) no address from DHCP   c) the website is down   d) the internet provider   e) the PC's clock
+#hint t3: Everything works, except one port on one server (2e).
+t3: c
+
+# t4. ticket4.txt. Same choices:
+#    a) DNS   b) no address from DHCP   c) the website is down   d) the internet provider   e) the PC's clock
+#hint t4: How far does tracert get?
+t4: d
+
+# t5. ticket5.txt. Same choices:
+#    a) DNS   b) no address from DHCP   c) the website is down   d) the internet provider   e) the PC's clock
+#hint t5: Compare the certificate's dates with the date on the PC (2g).
+t5: e
+
+# q6. In ticket 1, what is a good first thing to try?
+#    a) reinstall Windows   b) disconnect and connect again, so the PC asks for an address again   c) buy a new router   d) change the DNS server
+#hint q6: Start with the smallest fix that fits the cause.
+q6: b
+
+# q7. In ticket 3, a colleague wants to restart the office router. Good idea?
+#    a) yes, it always helps   b) no: the network works, so it would only bother everyone
+#hint q7: Fix where the problem is.
+q7: b
+
+# q8. Why do you check your own PC before the internet?
+#    a) it's closest and quickest to rule out   b) the internet never fails   c) it's more polite
+#hint q8: The checklist goes from near to far.
+q8: a

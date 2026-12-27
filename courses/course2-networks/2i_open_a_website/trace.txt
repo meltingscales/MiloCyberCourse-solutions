@@ -1,0 +1,18 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+What the browser did after typing   example.com   (a simplified log)
+
+request 1:  http://example.com/
+  DNS        example.com is 203.0.113.80                 24 ms
+  connect    203.0.113.80 port 80                        11 ms
+  sent       GET /
+  answer     301 Moved Permanently
+             Location: https://example.com/
+
+request 2:  https://example.com/
+  DNS        (already known)                              0 ms
+  connect    203.0.113.80 port 443                       12 ms
+  secure     TLS handshake, certificate for example.com  31 ms
+  sent       GET /
+  wait       waiting for the server's answer           1840 ms
+  answer     200 OK, 14 kB of HTML

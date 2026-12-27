@@ -1,0 +1,45 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"No internet in the whole office. The Wi-Fi symbol looks normal."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 192.168.1.23
+   Subnet Mask. . . . . . . . . . . .  : 255.255.255.0
+   Default Gateway. . . . . . . . . .  : 192.168.1.1
+   DHCP Server. . . . . . . . . . . .  : 192.168.1.1
+   DNS Servers. . . . . . . . . . . .  : 192.168.1.1
+
+PS C:\Users\sam> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> ping 203.0.113.80
+
+Pinging 203.0.113.80 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 203.0.113.80:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss)
+
+PS C:\Users\sam> tracert -d 203.0.113.80
+
+Tracing route to 203.0.113.80 over a maximum of 30 hops
+
+  1     2 ms     1 ms     2 ms  192.168.1.1
+  2     *        *        *     Request timed out.
+  3     *        *        *     Request timed out.
+  4     *        *        *     Request timed out.

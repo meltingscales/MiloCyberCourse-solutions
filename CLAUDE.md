@@ -20,6 +20,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `tools/gen_course01.py` generates course0's and course1's `answers.txt` files (learner copy with placeholders in the course repo,
   reference with answers and `#hint` lines here) and their practice files, into both repos
   (`python tools/gen_course01.py ../MiloCyberCourse`). The questions live in that script. 1d's finished tree exists only here.
+* `tools/gen_course2.py` does the same for course2-networks: questions, saved command output, and the assessment's versions A and B.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's
   `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). The `.ps1` references here are written by hand.
 * `tools/gen_trackG.py` generates trackG-sql's query files and `quiz.txt` files into both repos (`python tools/gen_trackG.py ../MiloCyberCourse`).

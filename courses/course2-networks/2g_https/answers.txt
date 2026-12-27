@@ -1,0 +1,35 @@
+# 2g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You log in on a website over plain HTTP, on a cafe's Wi-Fi. What could someone on that network see?
+#    a) nothing   b) only the website's name   c) your password
+#hint q1: The idea, part 1: HTTP is readable for everyone it passes.
+q1: c
+
+# q2. And over HTTPS?
+#    a) your password   b) roughly which site you visit, but not what you send or read   c) everything
+#hint q2: The idea, part 1.
+q2: b
+
+# q3. Open certificate.txt. Which name is this certificate for?
+#hint q3: The line "Issued to".
+q3: www.example.com
+
+# q4. Who vouches for it? (the name behind "Issued by")
+#hint q4: The line "Issued by".
+q4: example trust ca
+
+# q5. Today is 2026-12-01. Is this certificate still valid? (yes or no)
+#hint q5: Look at the "Valid to" date.
+q5: no
+
+# q6. https://paypa1-login.example has a perfectly valid certificate. Is the site safe?
+#    a) yes: the lock says so   b) not necessarily: the certificate only proves you're really talking to paypa1-login.example
+#hint q6: The idea, part 3: a scammer can get a certificate for their own name too.
+q6: b
+
+# q7. Your browser warns: "Your connection is not private", on your bank's site. What do you do?
+#    a) click through it   b) stop, check the address and the network, and don't log in   c) turn off the browser's warnings
+#hint q7: The idea, part 3.
+q7: b

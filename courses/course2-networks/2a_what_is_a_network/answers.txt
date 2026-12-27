@@ -1,0 +1,32 @@
+# 2a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You read the news in your browser. Which one is the CLIENT?
+#    a) the news company's computer   b) your browser   c) the router   d) the news article
+#hint q1: The idea, part 1: the client asks.
+q1: b
+
+# q2. And what is a server?
+#    a) any big computer   b) a program (or the computer it runs on) that waits for requests and answers them   c) a website's logo   d) the cable to the internet
+#hint q2: The idea, part 1: it's about the role, not the size.
+q2: b
+
+# q3. Your laptop prints on the printer in the next room, over Wi-Fi. The internet is down. Can that work?
+#    a) yes: both are on the local network   b) no: printing needs the internet
+#hint q3: The idea, part 2: the LAN works without the internet.
+q3: a
+
+# q4. Which device connects your home network to the internet?
+#hint q4: The idea, part 2.
+q4: router | the router | a router
+
+# q5. "The Wi-Fi is on, but no website opens." What does that tell you?
+#    a) nothing works at all   b) you may well be connected to the router, while the router isn't connected to the internet   c) the laptop is broken   d) all websites are down
+#hint q5: The idea, part 3: Wi-Fi is only the first hop.
+q5: b
+
+# q6. Which one connects devices INSIDE one network, with cables?
+#    a) a switch   b) a web server   c) a browser   d) the cloud
+#hint q6: The idea, part 2: a switch connects inside, a router connects networks.
+q6: a

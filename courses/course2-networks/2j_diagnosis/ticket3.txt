@@ -1,0 +1,49 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"I can't open shop.example.org. Everything else is fine."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 192.168.1.23
+   Subnet Mask. . . . . . . . . . . .  : 255.255.255.0
+   Default Gateway. . . . . . . . . .  : 192.168.1.1
+   DHCP Server. . . . . . . . . . . .  : 192.168.1.1
+   DNS Servers. . . . . . . . . . . .  : 192.168.1.1
+
+PS C:\Users\sam> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> nslookup shop.example.org
+Server:  dns.home.example
+Address:  192.168.1.1
+
+Non-authoritative answer:
+Name:    shop.example.org
+Address:  198.51.100.25
+
+PS C:\Users\sam> Test-NetConnection www.example.com -Port 443
+
+ComputerName     : www.example.com
+RemoteAddress    : 203.0.113.80
+RemotePort       : 443
+InterfaceAlias   : Wi-Fi
+TcpTestSucceeded : True
+
+PS C:\Users\sam> Test-NetConnection shop.example.org -Port 443
+
+ComputerName     : shop.example.org
+RemoteAddress    : 198.51.100.25
+RemotePort       : 443
+InterfaceAlias   : Wi-Fi
+TcpTestSucceeded : False

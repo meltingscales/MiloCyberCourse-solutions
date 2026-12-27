@@ -1,0 +1,41 @@
+# 2f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Start the practice server and open http://localhost:8080/news in your browser. What is the code word?
+#hint q1: Your turn, step 1.
+q1: harvest
+
+# q2. Run   curl.exe -i http://localhost:8080/   One response HEADER has a code word. Which word?
+#hint q2: Look for the line X-Code-Word, above the empty line.
+q2: lighthouse
+
+# q3. The page's HTML has a comment that the browser doesn't show. What is the code word in it?
+#hint q3: Look between <!-- and --> in curl's output, or right-click the page and choose View page source.
+q3: teapot
+
+# q4. Which status code do you get for http://localhost:8080/staff-only ?
+#hint q4: Run curl.exe -i on it and read the first line.
+q4: 403
+
+# q5. And for a page that doesn't exist, like http://localhost:8080/nothing ?
+#hint q5: Try it with curl.exe -i.
+q5: 404
+
+# q6. Ask for http://localhost:8080/old-news with curl.exe -i. To which path does the server send you?
+#hint q6: The Location header.
+q6: /news
+
+# q7. A website gives status 500. Whose problem is it, most likely?
+#    a) yours: you typed something wrong   b) the server's   c) your Wi-Fi's   d) DNS
+#hint q7: The idea, part 3: 4xx is about the request, 5xx is about the server.
+q7: b
+
+# q8. In   https://shop.example.com/cart?item=42   which part is the path?
+#hint q8: The idea, part 1: after the host name, before the ?.
+q8: /cart | cart
+
+# q9. /robots.txt says   Disallow: /staff-only   Does that protect the page?
+#    a) yes, it's locked   b) no: it's only a polite request to search engines, and it even tells everyone the page exists
+#hint q9: Hiding isn't protecting. Here it's the 403 that protects.
+q9: b

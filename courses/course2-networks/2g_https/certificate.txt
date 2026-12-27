@@ -1,0 +1,9 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+Certificate
+
+Issued to:    www.example.com
+Issued by:    Example Trust CA
+Valid from:   2026-08-20
+Valid to:     2026-11-18
+Also valid for these names:  example.com, www.example.com

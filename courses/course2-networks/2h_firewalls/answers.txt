@@ -1,0 +1,39 @@
+# 2h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does a firewall do?
+#    a) it removes viruses   b) it allows or blocks network traffic, by rules   c) it encrypts traffic   d) it speeds up the network
+#hint q1: The idea, part 1.
+q1: b
+
+# q2. Use the rules in rules.txt. Someone on the internet connects to the web server on port 443. Allow or block?
+#hint q2: Rule 1 matches.
+q2: allow
+
+# q3. Someone on the internet connects to port 3389 (Remote Desktop). Allow or block?
+#hint q3: Go down the list: which is the first rule that matches?
+q3: block
+
+# q4. A PC in the office (192.168.1.50) connects to port 3389. Allow or block?
+#hint q4: Rule 2 matches first, and then the firewall stops looking.
+q4: allow
+
+# q5. Someone on the internet connects to port 23. No rule names that port. Allow or block?
+#hint q5: The last rule matches everything that's left.
+q5: block
+
+# q6. Somebody moves rule 4 to the top of the list. What happens?
+#    a) nothing changes   b) everything is blocked   c) everything is allowed   d) only the web works
+#hint q6: The idea, part 2: the first match wins.
+q6: b
+
+# q7. A firewall allows port 443, and the website on it has a security hole. Does the firewall stop an attack on that hole?
+#    a) yes   b) usually not: the attack comes in through the port that's allowed
+#hint q7: The idea, part 3.
+q7: b
+
+# q8. Windows asks whether a program you've never heard of may accept connections. What's the best answer?
+#    a) allow it, so everything works   b) don't allow it, and first find out what it is
+#hint q8: The idea, part 3: no harm in saying no first. You can allow it later.
+q8: b

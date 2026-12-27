@@ -1,0 +1,40 @@
+# 2c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Your PC is 192.168.1.23 with mask 255.255.255.0. Which computer is on the same network?
+#    a) 192.168.2.23   b) 192.168.1.200   c) 10.0.1.23   d) 203.0.113.23
+#hint q1: The idea, part 1: the first three numbers have to match.
+q1: b
+
+# q2. How do you write the mask 255.255.255.0 in the short way?
+#    a) /8   b) /16   c) /24   d) /32
+#hint q2: The idea, part 1.
+q2: c
+
+# q3. Look at devices.txt. Which device got NO address from DHCP? (its name)
+#hint q3: The idea, part 3: look for an address that starts with 169.254.
+q3: tablet
+
+# q4. Look at devices.txt. Which device is on a different network than the others, but has a normal address? (its name)
+#hint q4: Compare the first three numbers.
+q4: camera
+
+# q5. Your PC wants to reach 203.0.113.80. Where does it send the data first?
+#    a) straight to 203.0.113.80   b) to the default gateway   c) to every computer   d) to 127.0.0.1
+#hint q5: The idea, part 2: anything outside your network goes to the gateway.
+q5: b
+
+# q6. What does DHCP do?
+#    a) it encrypts your data   b) it gives a device its address and settings by itself   c) it blocks attackers   d) it turns names into addresses
+#hint q6: The idea, part 3.
+q6: b
+
+# q7. The mask is 255.255.0.0 (/16). Are 10.5.1.9 and 10.5.200.9 on the same network? (yes or no)
+#hint q7: With /16, only the first two numbers have to match.
+q7: yes
+
+# q8. Why would a company put its security cameras on a different network than its office PCs?
+#    a) cameras need faster internet   b) if a camera is broken into, the attacker isn't on the same network as the PCs   c) there are too few addresses   d) it looks tidier
+#hint q8: The idea, part 4: separating limits the damage.
+q8: b

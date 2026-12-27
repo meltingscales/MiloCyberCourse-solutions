@@ -1,0 +1,60 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"The intranet page doesn't open. Other websites do."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 10.20.5.31
+   Subnet Mask. . . . . . . . . . . .  : 255.255.255.0
+   Default Gateway. . . . . . . . . .  : 10.20.5.1
+   DHCP Server. . . . . . . . . . . .  : 10.20.5.1
+   DNS Servers. . . . . . . . . . . .  : 10.20.5.53
+
+PS C:\Users\sam> ping 10.20.5.1
+
+Pinging 10.20.5.1 with 32 bytes of data:
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 10.20.5.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> nslookup intranet.example.com
+Server:  dns.home.example
+Address:  10.20.5.53
+
+Non-authoritative answer:
+Name:    intranet.example.com
+Address:  10.20.8.10
+
+PS C:\Users\sam> ping 10.20.8.10
+
+Pinging 10.20.8.10 with 32 bytes of data:
+Reply from 10.20.8.10: bytes=32 time=3ms TTL=64
+Reply from 10.20.8.10: bytes=32 time=3ms TTL=64
+Reply from 10.20.8.10: bytes=32 time=3ms TTL=64
+Reply from 10.20.8.10: bytes=32 time=3ms TTL=64
+
+Ping statistics for 10.20.8.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> Test-NetConnection intranet.example.com -Port 443
+
+ComputerName     : intranet.example.com
+RemoteAddress    : 10.20.8.10
+RemotePort       : 443
+InterfaceAlias   : Wi-Fi
+TcpTestSucceeded : False
+
+PS C:\Users\sam> Test-NetConnection www.example.com -Port 443
+
+ComputerName     : www.example.com
+RemoteAddress    : 203.0.113.80
+RemotePort       : 443
+InterfaceAlias   : Wi-Fi
+TcpTestSucceeded : True

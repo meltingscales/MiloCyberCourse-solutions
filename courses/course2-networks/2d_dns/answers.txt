@@ -1,0 +1,40 @@
+# 2d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does DNS do?
+#    a) it makes websites faster   b) it finds the address that belongs to a name   c) it hides your address   d) it sends the web page
+#hint q1: The idea, part 1.
+q1: b
+
+# q2. Open lookup-ok.txt. Which address belongs to www.example.com there?
+#hint q2: The idea, part 2: the second block is the answer, the first block is the DNS server.
+q2: 203.0.113.80
+
+# q3. In the same file: what is the address of the DNS SERVER that answered?
+#hint q3: The idea, part 2: the first block.
+q3: 192.168.1.1
+
+# q4. Open lookup-fails.txt. What is wrong in the first lookup?
+#    a) the internet is down   b) the name doesn't exist: it was mistyped   c) the DNS server is broken   d) the website is down
+#hint q4: Read the name letter by letter. The DNS server did answer: Non-existent domain.
+q4: b
+
+# q5. And in the second lookup?
+#    a) the name doesn't exist   b) the DNS server doesn't answer   c) the website is down   d) nothing is wrong
+#hint q5: timed out: nobody answered.
+q5: b
+
+# q6. In login.shop.example.com, which part has its owner registered?
+#    a) login   b) shop   c) example.com   d) login.shop
+#hint q6: The idea, part 3: read a name from the right.
+q6: c
+
+# q7. A link goes to   paypal.com.account-check.example   Whose website is that?
+#    a) PayPal's   b) whoever owns account-check.example
+#hint q7: The idea, part 3: from the right, up to the first /. Everything before that can be made up.
+q7: b
+
+# q8. DNS is down, but you know a server's IP address. Can you still reach that server? (yes or no)
+#hint q8: The idea, part 1: DNS only finds the address. If you have it, you don't need DNS.
+q8: yes

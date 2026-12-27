@@ -1,0 +1,36 @@
+# 2i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Put these in the right order, first to last. Write the letters without spaces, like abcd.
+#    a) the server sends back the page   b) your PC asks DNS for the address   c) the browser sends an HTTP request   d) your PC connects to the server on port 443
+#hint q1: The idea: the diagram, from top to bottom.
+q1: bdca
+
+# q2. Open trace.txt. How long did the DNS lookup take, in milliseconds? (just the number)
+#hint q2: The line that starts with DNS.
+q2: 24 | 24 ms
+
+# q3. In trace.txt, which step took the longest?
+#    a) DNS   b) connecting   c) the secure (TLS) handshake   d) waiting for the server's answer
+#hint q3: Compare the numbers.
+q3: d
+
+# q4. So the site feels slow. Where would you look first?
+#    a) your Wi-Fi   b) the DNS server   c) the web server itself   d) your screen
+#hint q4: The step that takes longest is where the time goes.
+q4: c
+
+# q5. Which status code did the page get in the end?
+#hint q5: The last request in trace.txt.
+q5: 200
+
+# q6. The first request in trace.txt went to http:// . What did the server answer?
+#    a) the page   b) a redirect to https://   c) an error 404   d) nothing
+#hint q6: 301 and the Location.
+q6: b
+
+# q7. Why do you often see NO DNS lookup the second time you open a site?
+#    a) DNS is only used once a day   b) the PC remembers the answer for a while (a cache)   c) the site has moved   d) it's an error
+#hint q7: The idea, part 2.
+q7: b

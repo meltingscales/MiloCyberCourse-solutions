@@ -1,0 +1,21 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+First lookup
+------------
+PS C:\Users\sam> nslookup www.exmaple.example
+Server:  dns.home.example
+Address:  192.168.1.1
+
+*** dns.home.example can't find www.exmaple.example: Non-existent domain
+
+Second lookup
+-------------
+PS C:\Users\sam> nslookup www.example.com
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  192.168.1.99
+
+DNS request timed out.
+    timeout was 2 seconds.
+*** Request to UnKnown timed-out

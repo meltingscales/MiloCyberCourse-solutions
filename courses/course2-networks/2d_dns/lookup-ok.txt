@@ -1,0 +1,9 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+PS C:\Users\sam> nslookup www.example.com
+Server:  dns.home.example
+Address:  192.168.1.1
+
+Non-authoritative answer:
+Name:    www.example.com
+Address:  203.0.113.80

@@ -1,0 +1,46 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"I moved to another desk, and now no website opens."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 10.20.5.44
+   Subnet Mask. . . . . . . . . . . .  : 255.255.255.0
+   Default Gateway. . . . . . . . . .  : 10.20.5.1
+   DHCP Server. . . . . . . . . . . .  : 10.20.5.1
+   DNS Servers. . . . . . . . . . . .  : 10.20.9.53
+
+PS C:\Users\sam> ping 10.20.5.1
+
+Pinging 10.20.5.1 with 32 bytes of data:
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+Reply from 10.20.5.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 10.20.5.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> ping 203.0.113.80
+
+Pinging 203.0.113.80 with 32 bytes of data:
+Reply from 203.0.113.80: bytes=32 time=19ms TTL=64
+Reply from 203.0.113.80: bytes=32 time=19ms TTL=64
+Reply from 203.0.113.80: bytes=32 time=19ms TTL=64
+Reply from 203.0.113.80: bytes=32 time=19ms TTL=64
+
+Ping statistics for 203.0.113.80:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> nslookup www.example.com
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  10.20.9.53
+
+DNS request timed out.
+    timeout was 2 seconds.
+*** Request to UnKnown timed-out

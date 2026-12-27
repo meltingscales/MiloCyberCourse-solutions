@@ -1,0 +1,40 @@
+# 2e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does a port number tell the computer?
+#    a) how fast the network is   b) which program the data is for   c) where the building is   d) the user's name
+#hint q1: The idea, part 1.
+q1: b
+
+# q2. Which port does HTTPS normally use?
+#hint q2: The idea, part 1: the table.
+q2: 443 | port 443
+
+# q3. Start the practice server and run the netstat command from Try it. In which STATE is port 8080?
+#hint q3: Try it, step 2. The word in the State column.
+q3: listening | listen
+
+# q4. In netstat.txt, which PID is listening on port 3389 (Remote Desktop)?
+#hint q4: The last column of the line with :3389.
+q4: 1184
+
+# q5. In netstat.txt, one program is connected to 203.0.113.80 on port 443. What is it doing, most likely?
+#    a) printing   b) talking to a website   c) sending e-mail   d) nothing
+#hint q5: 443 is HTTPS.
+q5: b
+
+# q6. Which one checks that everything arrived, and sends it again if not?
+#    a) TCP   b) UDP
+#hint q6: The idea, part 3.
+q6: a
+
+# q7. Which one fits a video call best, where old data is useless anyway?
+#    a) TCP   b) UDP
+#hint q7: The idea, part 3.
+q7: b
+
+# q8. Why does a security person want few listening ports?
+#    a) ports cost money   b) every listening program is a door someone can knock on   c) Windows allows only 10   d) it's quieter
+#hint q8: The idea, part 2.
+q8: b

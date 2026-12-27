@@ -1,0 +1,12 @@
+(Practice data, made up for this course. Your own computer shows other values.)
+
+Every device in this house uses the mask 255.255.255.0.
+
+name       address
+---------  ---------------
+router     192.168.1.1
+laptop     192.168.1.23
+phone      192.168.1.40
+tablet     169.254.18.3
+printer    192.168.1.60
+camera     192.168.7.12

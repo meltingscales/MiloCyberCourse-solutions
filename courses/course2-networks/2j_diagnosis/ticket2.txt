@@ -1,0 +1,46 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"The internet is broken! Every website says: server not found."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 192.168.1.23
+   Subnet Mask. . . . . . . . . . . .  : 255.255.255.0
+   Default Gateway. . . . . . . . . .  : 192.168.1.1
+   DHCP Server. . . . . . . . . . . .  : 192.168.1.1
+   DNS Servers. . . . . . . . . . . .  : 192.168.1.99
+
+PS C:\Users\sam> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> ping 203.0.113.80
+
+Pinging 203.0.113.80 with 32 bytes of data:
+Reply from 203.0.113.80: bytes=32 time=18ms TTL=64
+Reply from 203.0.113.80: bytes=32 time=18ms TTL=64
+Reply from 203.0.113.80: bytes=32 time=18ms TTL=64
+Reply from 203.0.113.80: bytes=32 time=18ms TTL=64
+
+Ping statistics for 203.0.113.80:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+PS C:\Users\sam> nslookup www.example.com
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  192.168.1.99
+
+DNS request timed out.
+    timeout was 2 seconds.
+*** Request to UnKnown timed-out

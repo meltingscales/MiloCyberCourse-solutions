@@ -1,0 +1,39 @@
+# 2b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Open ipconfig.txt. What is this computer's IPv4 address?
+#hint q1: Look for the line "IPv4 Address".
+q1: 192.168.1.23
+
+# q2. And the address of its router? (Windows calls it the Default Gateway.)
+#hint q2: The line "Default Gateway".
+q2: 192.168.1.1
+
+# q3. Which one is a PRIVATE address?
+#    a) 203.0.113.9   b) 10.0.0.5   c) 198.51.100.7   d) 8.8.8.8
+#hint q3: The idea, part 2: the three private ranges.
+q3: b
+
+# q4. Private or public: 172.20.1.4
+#hint q4: The idea, part 2: 172.16 up to 172.31 is private.
+q4: private
+
+# q5. Private or public: 172.40.1.4
+#hint q5: The idea, part 2: the private range stops at 172.31.
+q5: public
+
+# q6. What is 127.0.0.1?
+#    a) the router   b) this computer itself   c) the internet provider   d) an error
+#hint q6: The idea, part 3.
+q6: b
+
+# q7. Which of these can't be an IPv4 address?
+#    a) 10.0.0.255   b) 192.168.300.1   c) 1.1.1.1   d) 172.16.0.9
+#hint q7: The idea, part 1: each number goes from 0 to 255.
+q7: b
+
+# q8. Your PC says it's 192.168.1.23, but a website says you're 203.0.113.45. Why?
+#    a) one of them is wrong   b) the website sees your router's public address   c) you were hacked   d) the website is in another country
+#hint q8: The idea, part 2: the router uses its own public address on the internet.
+q8: b

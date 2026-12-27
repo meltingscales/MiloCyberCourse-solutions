@@ -1,0 +1,30 @@
+# 2k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2k
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. Read output-b.txt. What is the address of the DNS server that this PC uses?
+#hint c1: 2b: the line DNS Servers.
+c1: 10.20.9.53
+
+# c2. Does the PC reach its router? (yes or no)
+#hint c2: 2j: the ping to the Default Gateway.
+c2: yes
+
+# c3. Does the PC reach an address on the internet? (yes or no)
+#hint c3: 2j: the ping to 203.0.113.80.
+c3: yes
+
+# c4. What does nslookup say? (two words)
+#    Write the words that say nobody answered.
+#hint c4: 2d: read the lines that start with ***, or DNS request.
+c4: timed out | timed-out | request timed out | request timed-out | dns request timed out
+
+# c5. What is the cause?
+#    a) DNS   b) no address from DHCP   c) the website is down   d) the internet provider   e) the PC's clock
+#hint c5: 2j: an address works, a name doesn't.
+c5: a
+
+# c6. Other PCs use the DNS server 10.20.5.53, and they work fine. What is the smallest fix?
+#    a) a new PC   b) set this PC's DNS server right (or let DHCP do it)   c) restart the internet   d) turn off the firewall
+#hint c6: 2c and 2d: the PC asks the wrong server.
+c6: b

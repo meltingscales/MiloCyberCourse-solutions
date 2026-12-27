@@ -1,0 +1,87 @@
+# 2k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Your phone's weather app gets its forecast from the internet. What is the app?
+#    a) the server   b) the client   c) the router   d) the network
+#hint q1: 2a: the one that asks is the client.
+q1: b
+
+# q2. The internet connection is down. Which still works?
+#    a) a website   b) a video call   c) copying a file to another PC at home   d) webmail
+#hint q2: 2a: the local network doesn't need the internet.
+q2: c
+
+# q3. Private or public: 172.31.0.8
+#hint q3: 2b: 172.16 up to 172.31.
+q3: private
+
+# q4. Private or public: 11.0.0.8
+#hint q4: 2b: only addresses that start with 10 are in that private range, not 11.
+q4: public
+
+# q5. Ten people at home use the internet. How many public IPv4 addresses do they usually need?
+#    a) ten   b) one, the router's   c) none
+#hint q5: 2b: they share the router's address.
+q5: b
+
+# q6. 10.1.2.3 and 10.1.9.3, both with mask 255.255.0.0. On the same network? (yes or no)
+#hint q6: 2c: with /16 only the first two numbers have to match.
+q6: yes
+
+# q7. To which device does your PC send everything that's meant for another network?
+#    a) the DNS server   b) the default gateway   c) the printer   d) localhost
+#hint q7: 2c: the gateway is the way out.
+q7: b
+
+# q8. Pinging 203.0.113.80 works, but www.example.com can't be found. What is broken?
+#    a) the cable   b) DNS   c) the web server   d) the firewall on the website
+#hint q8: 2d: the address works, only the name doesn't.
+q8: b
+
+# q9. Which part of   mail.example.org   did somebody register?
+#    a) mail   b) example.org   c) org   d) mail.example
+#hint q9: 2d: read a name from the right.
+q9: b
+
+# q10. netstat says port 5000 is LISTENING. What does that mean?
+#    a) a program is waiting for connections there   b) the port is blocked   c) you're being hacked   d) port 5000 is broken
+#hint q10: 2e: listening = waiting for clients.
+q10: a
+
+# q11. Live sound in an online game. TCP or UDP?
+#hint q11: 2e: speed matters more than getting every piece.
+q11: udp
+
+# q12. A site answers 503. Where is the problem?
+#    a) in your request   b) at the server   c) in your browser   d) in your password
+#hint q12: 2f: 5xx is about the server.
+q12: b
+
+# q13. What is the path in   https://files.example.org/reports/may.pdf ?
+#hint q13: 2f: everything after the host name.
+q13: /reports/may.pdf | reports/may.pdf
+
+# q14. The certificate is for www.example.com, and the address bar says www.examp1e.com. What does the browser do?
+#    a) nothing   b) it warns: the name doesn't match   c) it corrects the name
+#hint q14: 2g: the certificate has to be for exactly this name.
+q14: b
+
+# q15. Firewall rules: 1) allow port 443 from anywhere  2) block everything. Someone connects to port 80. Allow or block?
+#hint q15: 2h: rule 1 doesn't match, rule 2 does.
+q15: block
+
+# q16. What happens right AFTER the browser has the server's address?
+#    a) it shows the page   b) it connects to that address, on port 443   c) it asks DNS again   d) it sends your password
+#hint q16: 2i: address, connection, secure handshake, request, answer.
+q16: b
+
+# q17. Why can   .\tool.exe   work, when   tool.exe   is "not recognized"?
+#    a) the dot makes you administrator   b) PowerShell doesn't look in the current folder by itself   c) the file is broken
+#hint q17: 1f: only the PATH folders are searched, unless you write .\ in front.
+q17: b
+
+# q18. What does Windows look at to decide which program opens a file?
+#    a) the extension   b) the size   c) the date   d) the icon
+#hint q18: 0b: the part after the last dot.
+q18: a

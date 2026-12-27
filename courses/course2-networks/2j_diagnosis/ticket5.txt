@@ -1,0 +1,39 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"Every https site says: your connection is not private. On my phone, on the same Wi-Fi, they all work."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 192.168.1.23
+   Subnet Mask. . . . . . . . . . . .  : 255.255.255.0
+   Default Gateway. . . . . . . . . .  : 192.168.1.1
+   DHCP Server. . . . . . . . . . . .  : 192.168.1.1
+   DNS Servers. . . . . . . . . . . .  : 192.168.1.1
+
+PS C:\Users\sam> nslookup www.example.com
+Server:  dns.home.example
+Address:  192.168.1.1
+
+Non-authoritative answer:
+Name:    www.example.com
+Address:  203.0.113.80
+
+PS C:\Users\sam> Test-NetConnection www.example.com -Port 443
+
+ComputerName     : www.example.com
+RemoteAddress    : 203.0.113.80
+RemotePort       : 443
+InterfaceAlias   : Wi-Fi
+TcpTestSucceeded : True
+
+What the browser shows about the certificate:
+   Issued to:    www.example.com
+   Valid from:   2026-10-02
+   Valid to:     2026-12-31
+
+PS C:\Users\sam> Get-Date
+
+Tuesday, January 1, 2019 00:14:09

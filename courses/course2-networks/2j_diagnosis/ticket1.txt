@@ -1,0 +1,25 @@
+(Practice output, made up for this course. Your own computer shows other values.)
+
+"Since this morning nothing works. No websites, no printer."
+
+PS C:\Users\sam> ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+   DHCP Enabled . . . . . . . . . . .  : Yes
+   IPv4 Address . . . . . . . . . . .  : 169.254.77.12
+   Subnet Mask. . . . . . . . . . . .  : 255.255.0.0
+   Default Gateway. . . . . . . . . .  :
+   DHCP Server. . . . . . . . . . . .  :
+   DNS Servers. . . . . . . . . . . .  :
+
+PS C:\Users\sam> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss)

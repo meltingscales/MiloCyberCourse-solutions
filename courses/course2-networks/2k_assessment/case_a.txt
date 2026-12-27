@@ -1,0 +1,29 @@
+# 2k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2k
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. Read output-a.txt. What is this PC's own IPv4 address?
+#hint c1: 2b: the line IPv4 Address.
+c1: 10.20.5.31
+
+# c2. Does the PC reach its router? (yes or no)
+#hint c2: 2j: the ping to the Default Gateway.
+c2: yes
+
+# c3. Does DNS work? (yes or no)
+#hint c3: 2d: nslookup gives an address for the name.
+c3: yes
+
+# c4. Which port on intranet.example.com doesn't answer?
+#hint c4: 2e: TcpTestSucceeded : False.
+c4: 443 | port 443
+
+# c5. What is the cause?
+#    a) DNS   b) no address from DHCP   c) the web service on intranet.example.com isn't running, or is blocked   d) the router is down   e) the PC's clock
+#hint c5: 2j: go down the checklist. Which is the first step that fails?
+c5: c
+
+# c6. Whom do you tell?
+#    a) the internet provider   b) whoever runs the intranet server   c) everyone: turn off your PCs   d) nobody
+#hint c6: 2j: the problem is where the first failing step is.
+c6: b
