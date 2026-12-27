@@ -1,0 +1,22 @@
+# G2: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G2
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which part of a query decides which ROWS you get?
+#    a) SELECT   b) FROM   c) WHERE   d) ORDER BY
+#hint q1: The idea, part 1.
+q1: c
+
+# q2. Which one finds the cars with an unknown color?
+#    a) WHERE color = NULL   b) WHERE color IS NULL   c) WHERE color = 'NULL'   d) WHERE color = ''
+#hint q2: The idea, part 3: nothing is ever equal to NULL.
+q2: b
+
+# q3. You want the most expensive car first. What comes after ORDER BY price?
+#hint q3: The idea, part 2: the default is smallest first.
+q3: desc
+
+# q4. Which rows does   WHERE color = 'red' AND doors = 5   give?
+#    a) all red cars and all cars with 5 doors   b) only red cars that have 5 doors   c) every car   d) none, ever
+#hint q4: The idea, part 1: AND means both must be true.
+q4: b

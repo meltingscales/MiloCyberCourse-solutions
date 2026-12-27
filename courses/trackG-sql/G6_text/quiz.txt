@@ -1,0 +1,25 @@
+# G6: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G6
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does   UPPER(TRIM('  it '))   give?
+#hint q1: The idea, part 1: work from the inside out. TRIM first, then UPPER.
+q1: it
+
+# q2. Which one finds every name that STARTS with Ma?
+#    a) LIKE 'Ma'   b) LIKE '%Ma'   c) LIKE 'Ma%'   d) = 'Ma%'
+#hint q2: The idea, part 2: % stands for any text, also none.
+q2: c
+
+# q3. What does   'PC-' || '7'   give?
+#hint q3: The idea, part 1: || glues texts together.
+q3: pc-7
+
+# q4. What does   SUBSTR('router-12', 8)   give?
+#hint q4: The idea, part 3: from the 8th character to the end.
+q4: 12
+
+# q5. Why clean up text before you GROUP BY it?
+#    a) it's prettier   b) ' IT' and 'it' would count as two different groups   c) SQL refuses spaces   d) to save disk space
+#hint q5: The idea, part 1.
+q5: b

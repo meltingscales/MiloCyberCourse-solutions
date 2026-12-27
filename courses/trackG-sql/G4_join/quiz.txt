@@ -1,0 +1,26 @@
+# G4: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G4
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What is a primary key?
+#    a) the password of the database   b) a column that is different for every row, so it points at exactly one   c) the first row   d) the biggest number
+#hint q1: The idea, part 1.
+q1: b
+
+# q2. A pet has owner_id 7. Which owner is that?
+#    a) the 7th pet   b) the owner whose id is 7   c) an owner with 7 pets   d) nobody
+#hint q2: The idea, part 1: a foreign key holds another table's id.
+q2: b
+
+# q3. Which word says how the rows of two tables match?
+#hint q3: The idea, part 2: JOIN ... ON ...
+q3: on
+
+# q4. Both tables have a column called name. How do you ask for the one in owners?
+#hint q4: The idea, part 2: table, dot, column.
+q4: owners.name | select owners.name
+
+# q5. A pet has no owner (owner_id is NULL). Is it in the result of   pets JOIN owners ON pets.owner_id = owners.id ?
+#    a) yes   b) no
+#hint q5: The idea, part 3: a plain JOIN only keeps rows with a match.
+q5: b

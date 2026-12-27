@@ -1,0 +1,22 @@
+# G3: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G3
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A table has 200 sales in 8 shops. How many rows does   SELECT shop, SUM(price) FROM sales GROUP BY shop   give?
+#hint q1: The idea, part 2: one row per group.
+q1: 8 | eight
+
+# q2. Which function counts rows?
+#    a) SUM   b) COUNT   c) AVG   d) MAX
+#hint q2: The idea, part 1.
+q2: b
+
+# q3. You only want shops that sold more than 1000 in total. Where does that condition go?
+#    a) WHERE   b) HAVING   c) ORDER BY   d) SELECT
+#hint q3: The idea, part 3: the total only exists after grouping.
+q3: b
+
+# q4. You only want to count sales from November, per shop. Where does that condition go?
+#    a) WHERE   b) HAVING   c) LIMIT   d) GROUP BY
+#hint q4: The idea, part 3: it's about single rows, before grouping.
+q4: a

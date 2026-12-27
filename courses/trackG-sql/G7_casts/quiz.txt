@@ -1,0 +1,25 @@
+# G7: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G7
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Sorted as TEXT, smallest first: which comes first, '9' or '10'?
+#hint q1: The idea, part 1: text is compared character by character, and 1 comes before 9.
+q1: 10 | '10'
+
+# q2. Which one turns the text '42' into a whole number?
+#    a) NUMBER('42')   b) CAST('42' AS INTEGER)   c) '42' + INTEGER   d) ROUND('42')
+#hint q2: The idea, part 1.
+q2: b
+
+# q3. What does   SELECT 7 / 2   give in SQLite?
+#hint q3: The idea, part 3: whole number divided by whole number stays whole.
+q3: 3
+
+# q4. What does   CAST('$50' AS REAL)   give in SQLite?
+#    a) 50.0   b) 0.0   c) an error   d) NULL
+#hint q4: The idea, part 2: it stops at the first character that isn't part of a number.
+q4: b
+
+# q5. julianday(b) - julianday(a) is 0.5. How many hours are between a and b?
+#hint q5: The idea, part 4: the difference is in days.
+q5: 12 | 12 hours | twelve

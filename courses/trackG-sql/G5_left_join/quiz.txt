@@ -1,0 +1,24 @@
+# G5: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G5
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does LEFT JOIN do that JOIN doesn't?
+#    a) it's faster   b) it keeps every row of the first table, even without a match   c) it sorts the rows   d) it removes repeats
+#hint q1: The idea, part 1.
+q1: b
+
+# q2. A pet without an owner is in a LEFT JOIN result. What is in its owners.name column?
+#hint q2: The idea, part 1: the empty side is filled with it.
+q2: null
+
+# q3. What does   COALESCE(NULL, 'unknown')   give?
+#hint q3: The idea, part 3: the first value that isn't NULL.
+q3: unknown
+
+# q4. Owners LEFT JOIN pets, one row per owner. An owner has no pets. What does COUNT(pets.id) give for them?
+#hint q4: The idea, part 4: COUNT(column) skips NULL.
+q4: 0 | zero
+
+# q5. And what would COUNT(*) give for that same owner?
+#hint q5: The idea, part 4: COUNT(*) counts the row itself, even when it's half empty.
+q5: 1 | one

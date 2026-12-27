@@ -1,0 +1,29 @@
+# G8: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py G8
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which kind of job has the longest average wait?
+#hint q1: The first row of 1_wait_times.sql.
+q1: engine
+
+# q2. How many jobs LOST money (a profit below 0)?
+#hint q2: Count the negative rows at the top of 2_profit.sql.
+q2: 7
+
+# q3. Which mechanic worked the most hours? (the full name)
+#hint q3: The first row of 3_busiest.sql.
+q3: Priya Walsh
+
+# q4. How much money is still owed in total? (just the number)
+#hint q4: Add up the prices of 4_unpaid.sql, or let SUM do it.
+q4: 808 | 808.0 | 808.00 | $808
+
+# q5. Why does 2_profit.sql need a LEFT JOIN for the parts?
+#    a) it's faster   b) a plain JOIN would leave out the jobs without parts   c) parts have no id   d) to sort the result
+#hint q5: G5: a plain JOIN only keeps rows with a match.
+q5: b
+
+# q6. The owner says: "Fire the mechanic with the fewest hours." What is the best reply?
+#    a) "Right away."   b) "The hours alone don't say why: maybe they work part-time or were given fewer jobs. Let's look first."   c) "SQL says so."
+#hint q6: A query says what happened, not why.
+q6: b

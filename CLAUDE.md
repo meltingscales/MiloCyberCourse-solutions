@@ -22,5 +22,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
   (`python tools/gen_course01.py ../MiloCyberCourse`). The questions live in that script. 1d's finished tree exists only here.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's
   `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). The `.ps1` references here are written by hand.
+* `tools/gen_trackG.py` generates trackG-sql's query files and `quiz.txt` files into both repos (`python tools/gen_trackG.py ../MiloCyberCourse`).
+  The parts of a reference query between `[[ ]]` become the learner's placeholders. The databases themselves come from the course repo's `grader/trackg_data.py`.
 * `tools/gen_course4_data.py` generates course904-pythonExcel's datasets (logs, CSVs) deterministically into both repos
   (`python tools/gen_course4_data.py ../MiloCyberCourse`). Planted answers (attackers, the fraudster) live in that script.
