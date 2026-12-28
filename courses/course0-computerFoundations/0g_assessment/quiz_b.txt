@@ -1,0 +1,80 @@
+# 0g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 0g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which one IS an operating system?
+#    a) PowerPoint   b) iOS   c) Google   d) a USB stick
+#hint q1: 0a: the operating system runs the whole computer; the others run on top of it.
+q1: b
+
+# q2. You double-click song.mp3 and music starts. What made the sound?
+#    a) the file, by itself   b) the folder   c) the music program that opened the file   d) the website it came from
+#hint q2: 0a: files don't run by themselves; a program opens them.
+q2: c
+
+# q3. Why can't a game just read everything on your disk?
+#    a) disks are too slow   b) it can: nothing stops it   c) games can't read   d) it has to ask the operating system, which can say no
+#hint q3: 0a: programs have to ask.
+q3: d
+
+# q4. What is the real extension of holiday.jpg.zip?
+#hint q4: 0b: only what comes after the LAST dot counts.
+q4: .zip | zip
+
+# q5. The real name is   salary.xlsx.exe   What does File Explorer show when extensions are hidden?
+#    a) salary   b) salary.exe   c) salary.xlsx.exe   d) salary.xlsx
+#hint q5: 0b: hiding removes only the last extension.
+q5: d
+
+# q6. You read your mail on a website. Where are the mails? (local / remote)
+#hint q6: 0c: whose disk are they on?
+q6: remote
+
+# q7. What is the riskier moment?
+#    a) a strange file lands in Downloads   b) you open that file   c) you delete that file
+#hint q7: 0c: a file does nothing until something opens or runs it.
+q7: b
+
+# q8. What's the best sign that a download is safe?
+#    a) the button is big and green   b) it's free   c) you went to the maker's website yourself   d) the mail said it's urgent
+#hint q8: 0c: the safest source is the maker.
+q8: c
+
+# q9. You close one of two Notepad windows. What happens?
+#    a) one process ends, the other one keeps running   b) Notepad is uninstalled   c) both windows close   d) the file notepad.exe is deleted
+#hint q9: 0d: each window here is a process of its own.
+q9: a
+
+# q10. In which Windows program do you see everything that's running?
+#hint q10: 0d: Ctrl+Shift+Esc opens it.
+q10: task manager | taskmanager | the task manager
+
+# q11. Which name looks most like a fake Windows process?
+#    a) explorer.exe   b) expIorer.exe with a capital i   c) svchost.exe   d) chrome.exe
+#hint q11: 0d: compare letter by letter.
+q11: b
+
+# q12. You start an installer from the maker's website, and Windows asks if it may make changes. Is that prompt expected? (yes or no)
+#hint q12: 0e: did you start something that changes the whole PC?
+q12: yes
+
+# q13. Which account do you use for everyday work? (standard / administrator)
+#hint q13: 0e: malware gets the rights of the person who's logged in.
+q13: standard
+
+# q14. What's the all-powerful account on Linux called?
+#hint q14: 0e: see "New words".
+q14: root
+
+# q15. Where does a Python error say WHERE the problem is?
+#    a) only in the first word   b) just above the last line   c) nowhere   d) in another file
+#hint q15: 0f: the file and the line number stand just above the last line.
+q15: b
+
+# q16. "Access is denied": which kind of problem? (setup / folder / typo / permission)
+#hint q16: 0f: you're not allowed to touch it.
+q16: permission
+
+# q17. "SyntaxError: '(' was never closed": which kind of problem? (setup / folder / typo / permission)
+#hint q17: 0f: the computer can't understand what's written.
+q17: typo

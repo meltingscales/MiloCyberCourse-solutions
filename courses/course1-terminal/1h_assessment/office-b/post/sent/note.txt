@@ -1,0 +1,2 @@
+The new color is silver. The program is in the folder scripts, and the box is in the folder cellar.
+Run it like this:  py <path to open_box.py> --color <color>

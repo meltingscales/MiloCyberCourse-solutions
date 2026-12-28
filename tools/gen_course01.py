@@ -6,10 +6,12 @@ For every lesson it writes:
   * answers.txt: the learner's copy (questions as comments, `FILLMEIN` answers) into the course repo, and the reference copy
     (answers, `a | b` alternatives, `#hint` lines) here. The grader's check_answers() compares the two.
   * practice files (sample folders, logs, small programs) into both repos.
+  * 0g and 1h, the assessments: quiz_a/b.txt and case_a/b.txt, with the practice PC and the folders that the cases are about.
   * 1d_build: the starting inbox into the course repo only, the finished tree here only. Its BUILD-HERE.md (both repos) tells
     the grader's whole-tree check not to expect the finished tree in a fresh skeleton.
 Re-running it overwrites these files, so run it only on upstream, never on a learner's fork.
 """
+import codecs
 import sys
 from pathlib import Path
 
@@ -260,6 +262,211 @@ SHARED: dict[str, str] = {
     f"{C1}/1f_path/hello.cmd": "@echo off\r\necho The code word is: COMPASS\r\n",
     f"{C1}/1f_path/hello.sh": "#!/bin/sh\necho \"The code word is: COMPASS\"\n",
 }
+# Assessments: version A and version B of each part. Every hint starts with the lesson to reread ("Worth rereading: 0b").
+KIND = "(setup / folder / typo / permission)"
+A0, A1 = f"{C0}/0g_assessment", f"{C1}/1h_assessment"
+ASSESSMENTS: dict[str, tuple[str, list[Q]]] = {
+    f"{A0}/quiz_a.txt": ("0g", [
+        ("q1", "Which one is NOT an operating system?\n  a) Linux   b) Android   c) Excel   d) macOS", "c", "0a: the operating system runs the whole computer; the others run on top of it."),
+        ("q2", "You double-click holiday.png. What actually runs?\n  a) the picture itself   b) the program that Windows uses for .png files   c) nothing   d) the internet", "b", "0a: files don't run by themselves; a program opens them."),
+        ("q3", "A drawing app wants to save a file. Who decides whether that's allowed?\n  a) the operating system   b) the drawing app   c) the file   d) the screen", "a", "0a: programs have to ask."),
+        ("q4", "What is the real extension of cv.docx.exe?", ".exe | exe", "0b: only what comes after the LAST dot counts."),
+        ("q5", "File Explorer hides extensions, and shows a file as   photo.jpg   Which of these can its real name be?\n  a) photo.jpg.exe   b) photo.exe   c) photo.exe.jpg   d) photo", "a", "0b: hiding removes only the last extension. Put one back behind the name you see."),
+        ("q6", "Your notes are in a file on your own desktop. Local or remote? (local / remote)", "local", "0c: whose disk is the file on?"),
+        ("q7", "You downloaded a game's installer, but never opened it. Is the game installed? (yes or no)", "no", "0c: downloading and installing are two different things."),
+        ("q8", "You need a free PDF reader. Where do you get it?\n  a) from the first ad in the search results   b) from a pop-up that offers it   c) from the maker's own website   d) from a stranger's USB stick", "c", "0c: the safest source is the maker."),
+        ("q9", "Calculator is opened three times. How many PROGRAMS and how many PROCESSES is that?\n  a) 3 programs, 1 process   b) 1 program, 3 processes   c) 3 programs, 3 processes   d) 1 program, 1 process", "b", "0d: a program is the file; each running copy is a process."),
+        ("q10", "Two processes have the same name. What tells them apart?", "pid | the pid | process id | their pid", "0d: every process gets its own number."),
+        ("q11", "Which name looks most like a fake Windows process?\n  a) explorer.exe   b) svchost.exe   c) scvhost.exe   d) notepad.exe", "c", "0d: compare letter by letter."),
+        ("q12", "A photo that you received wants to \"make changes to your device\". What do you click? (yes or no)", "no", "0e: did you start something that changes the whole PC?"),
+        ("q13", "Who can do more damage when malware runs: a standard account or an administrator? (standard / administrator)", "administrator", "0e: malware gets the rights of the person who's logged in."),
+        ("q14", "The intern only needs the calendar, so the intern only gets the calendar. What's that idea called?", "least privilege | principle of least privilege | the principle of least privilege", "0e: only the access that's needed, and no more."),
+        ("q15", "Which line of a long Python error do you read first?\n  a) the first   b) the middle one   c) the last   d) none, you restart", "c", "0f: the last line says what went wrong."),
+        ("q16", f"\"No such file or directory: 'list.txt'\": which kind of problem? {KIND}", "folder", "0f: the file isn't where the program looks."),
+        ("q17", f"\"'git' is not recognized as the name of a cmdlet\": which kind of problem? {KIND}", "setup", "0f: a tool that isn't there."),
+    ]),
+    f"{A0}/quiz_b.txt": ("0g", [
+        ("q1", "Which one IS an operating system?\n  a) PowerPoint   b) iOS   c) Google   d) a USB stick", "b", "0a: the operating system runs the whole computer; the others run on top of it."),
+        ("q2", "You double-click song.mp3 and music starts. What made the sound?\n  a) the file, by itself   b) the folder   c) the music program that opened the file   d) the website it came from", "c", "0a: files don't run by themselves; a program opens them."),
+        ("q3", "Why can't a game just read everything on your disk?\n  a) disks are too slow   b) it can: nothing stops it   c) games can't read   d) it has to ask the operating system, which can say no", "d", "0a: programs have to ask."),
+        ("q4", "What is the real extension of holiday.jpg.zip?", ".zip | zip", "0b: only what comes after the LAST dot counts."),
+        ("q5", "The real name is   salary.xlsx.exe   What does File Explorer show when extensions are hidden?\n  a) salary   b) salary.exe   c) salary.xlsx.exe   d) salary.xlsx", "d", "0b: hiding removes only the last extension."),
+        ("q6", "You read your mail on a website. Where are the mails? (local / remote)", "remote", "0c: whose disk are they on?"),
+        ("q7", "What is the riskier moment?\n  a) a strange file lands in Downloads   b) you open that file   c) you delete that file", "b", "0c: a file does nothing until something opens or runs it."),
+        ("q8", "What's the best sign that a download is safe?\n  a) the button is big and green   b) it's free   c) you went to the maker's website yourself   d) the mail said it's urgent", "c", "0c: the safest source is the maker."),
+        ("q9", "You close one of two Notepad windows. What happens?\n  a) one process ends, the other one keeps running   b) Notepad is uninstalled   c) both windows close   d) the file notepad.exe is deleted", "a", "0d: each window here is a process of its own."),
+        ("q10", "In which Windows program do you see everything that's running?", "task manager | taskmanager | the task manager", "0d: Ctrl+Shift+Esc opens it."),
+        ("q11", "Which name looks most like a fake Windows process?\n  a) explorer.exe   b) expIorer.exe with a capital i   c) svchost.exe   d) chrome.exe", "b", "0d: compare letter by letter."),
+        ("q12", "You start an installer from the maker's website, and Windows asks if it may make changes. Is that prompt expected? (yes or no)", "yes", "0e: did you start something that changes the whole PC?"),
+        ("q13", "Which account do you use for everyday work? (standard / administrator)", "standard", "0e: malware gets the rights of the person who's logged in."),
+        ("q14", "What's the all-powerful account on Linux called?", "root", "0e: see \"New words\"."),
+        ("q15", "Where does a Python error say WHERE the problem is?\n  a) only in the first word   b) just above the last line   c) nowhere   d) in another file", "b", "0f: the file and the line number stand just above the last line."),
+        ("q16", f"\"Access is denied\": which kind of problem? {KIND}", "permission", "0f: you're not allowed to touch it."),
+        ("q17", f"\"SyntaxError: '(' was never closed\": which kind of problem? {KIND}", "typo", "0f: the computer can't understand what's written."),
+    ]),
+    f"{A0}/case_a.txt": ("0g", [
+        ("c1", "In Kim's Downloads folder, one file is a program that pretends to be a document. Write its full name.", "tracking-label.pdf.exe", "0b: look at what comes after the last dot."),
+        ("c2", "Kim's PC hides extensions. Which name did Kim see?", "tracking-label.pdf", "0b: hiding removes only the last extension."),
+        ("c3", "Before Kim clicked Download, was that file local or remote? (local / remote)", "remote", "0c: whose disk was it on?"),
+        ("c4", "One process has a fake name. Which one?", "expl0rer.exe | expl0rer", "0d: compare letter by letter with the real ones in the list."),
+        ("c5", "What is the PID of that fake process?", "8816", "0d: the PID is the second column."),
+        ("c6", "Which process uses the most memory? Write its PID.", "5120", "0d: compare whole numbers in the last column."),
+        ("c7", "Kim only wanted to look at a PDF. What's the right answer to the question on the screen? (yes or no)", "no", "0e: opening a document never needs administrator rights."),
+        ("c8", "Kim did click No. Kim has a standard account. What can the fake process still do?\n  a) nothing at all   b) change Kim's own files   c) install programs for everybody   d) read every user's files", "b", "0e: a program gets the rights of the account it runs in."),
+        ("c9", f"Which kind of problem is the message at the end? {KIND}", "permission", "0f: look at the last line."),
+    ]),
+    f"{A0}/case_b.txt": ("0g", [
+        ("c1", "In Sam's Downloads folder, one file is a program that pretends to be a picture. Write its full name.", "team-photo.jpg.exe", "0b: look at what comes after the last dot."),
+        ("c2", "Sam's PC hides extensions. Which name did Sam see?", "team-photo.jpg", "0b: hiding removes only the last extension."),
+        ("c3", "The file is in Sam's Downloads folder now. Is that copy local or remote? (local / remote)", "local", "0c: whose disk is it on?"),
+        ("c4", "One process has a fake name. Which one?", "svchots.exe | svchots", "0d: compare letter by letter with the real ones in the list."),
+        ("c5", "What is the PID of that fake process?", "7304", "0d: the PID is the second column."),
+        ("c6", "Which process uses the most memory? Write its PID.", "6688", "0d: compare whole numbers in the last column."),
+        ("c7", "Sam only wanted to look at a picture. What's the right answer to the question on the screen? (yes or no)", "no", "0e: opening a picture never needs administrator rights."),
+        ("c8", "Sam uses an administrator account, and clicked Yes. What can the fake process do now?\n  a) only read the picture   b) only change Sam's files   c) nothing, because pictures are safe   d) change the whole computer", "d", "0e: a program gets the rights that you give it."),
+        ("c9", f"Which kind of problem is the message at the end? {KIND}", "folder", "0f: look at the last line."),
+    ]),
+    f"{A1}/quiz_a.txt": ("1h", [
+        ("q1", "In   py backup.py photos --fast   which word is the command?", "py", "1a: the first word."),
+        ("q2", "How many arguments does that command have?", "3 | three", "1a: everything after the command, split at the spaces."),
+        ("q3", "You ran a command and there's no new prompt. What does that mean?\n  a) the PC is broken   b) the program is still running   c) you have to log in   d) the command worked", "b", "1a: the shell shows the prompt when the program is finished."),
+        ("q4", "You're lost. Which command shows the folder you're in?", "pwd | get-location | gl", "1b: print working directory."),
+        ("q5", "You're in   C:\\work\\photos\\2026   and type   cd ..   Where are you now? (the full path)", "c:\\work\\photos | c:\\work\\photos\\", "1b: one level up."),
+        ("q6", "Is   ..\\music\\list.txt   an absolute or a relative path? (absolute / relative)", "relative", "1c: does it start at the drive?"),
+        ("q7", "You're in   C:\\work\\photos   Which file is   ..\\bills\\may.pdf ? (the full path)", "c:\\work\\bills\\may.pdf", "1c: first one up, then down into bills."),
+        ("q8", "You're in   C:\\work\\photos\\2026   What's the relative path to   C:\\work\\todo.txt ?", "..\\..\\todo.txt", "1c: count how many levels you have to go up."),
+        ("q9", "After   mv plan.txt old   (old is a folder), where is plan.txt?\n  a) in both places   b) only in old   c) only where it was   d) deleted", "b", "1d: mv takes it away from where it was."),
+        ("q10", "Which command renames   a.txt   to   b.txt ?\n  a) cp a.txt b.txt   b) mkdir b.txt   c) mv a.txt b.txt   d) rename-it a.txt", "c", "1d: a new name is a kind of move."),
+        ("q11", "A program opens   data.csv   by its plain name. In which folder does it look?\n  a) the folder of the program   b) the Downloads folder   c) every folder   d) the current folder of the terminal", "d", "1e: the current folder matters."),
+        ("q12", "You type   pyy   and get \"is not recognized\". What's the most likely cause?\n  a) a typo   b) no internet   c) the file is missing   d) you need administrator rights", "a", "1f: the most common cause comes first."),
+        ("q13", "Type exactly what runs the program   start.cmd   from the current folder in PowerShell.", ".\\start.cmd", "1f: PowerShell doesn't look in the current folder unless you say so."),
+        ("q14", "Which shell shows   milo@laptop MINGW64 ~ $ ?", "git bash | gitbash", "1g: MINGW64 is the clue."),
+        ("q15", "In Git Bash, how do you write   C:\\work ?", "/c/work | /c/work/", "1g: see the second table."),
+        ("q16", "Which file is a program?\n  a) list.txt.pdf   b) list.exe.txt   c) list.txt   d) list.txt.exe", "d", "0b: the last extension counts."),
+        ("q17", f"\"Permission denied: 'C:\\Windows\\test.txt'\": which kind of problem? {KIND}", "permission", "0f: you're not allowed to touch it."),
+    ]),
+    f"{A1}/quiz_b.txt": ("1h", [
+        ("q1", "In   code notes.txt   which word is the argument?", "notes.txt", "1a: the command comes first."),
+        ("q2", "Which key brings back your last command, so you can fix a typo in it?", "up | up arrow | arrow up | the up arrow | uparrow | ↑", "1a: the four keys."),
+        ("q3", "Your terminal shows   >>   and waits. What do you do?\n  a) wait longer   b) press Ctrl+C and type it again   c) restart the PC   d) press Tab", "b", "1a: you opened a quote and didn't close it."),
+        ("q4", "Which command shows the text inside   notes.txt ?", "cat notes.txt | type notes.txt | get-content notes.txt | cat | cat .\\notes.txt | gc notes.txt", "1b: the table of commands."),
+        ("q5", "You're in   C:\\work   and type   cd photos   Where are you now? (the full path)", "c:\\work\\photos | c:\\work\\photos\\", "1b: one level down."),
+        ("q6", "Is   C:\\work\\music\\list.txt   an absolute or a relative path? (absolute / relative)", "absolute", "1c: does it start at the drive?"),
+        ("q7", "You're in   C:\\work\\bills   Which file is   ..\\photos\\cat.jpg ? (the full path)", "c:\\work\\photos\\cat.jpg", "1c: first one up, then down into photos."),
+        ("q8", "You're in   C:\\work\\bills\\2026\\may   What's the relative path to   C:\\work\\bills\\total.txt ?", "..\\..\\total.txt", "1c: count how many levels you have to go up."),
+        ("q9", "After   cp plan.txt old   (old is a folder), where is plan.txt?\n  a) only in old   b) only where it was   c) deleted   d) in both places", "d", "1d: cp leaves the original."),
+        ("q10", "You deleted a file with   rm   by mistake. Is it in the Recycle Bin? (yes or no)", "no", "1d: be careful with rm."),
+        ("q11", "A program works in one folder, and says \"No such file\" in another. What's the first thing to check?\n  a) the virus scanner   b) the current folder   c) the internet   d) the screen", "b", "1e: the current folder matters."),
+        ("q12", "You just installed a tool, but its command is \"not recognized\". What do you try first?\n  a) open a new terminal   b) reinstall Windows   c) copy it to the desktop   d) wait a day", "a", "1f: a terminal reads PATH when it starts."),
+        ("q13", "What do you call the list of folders where the shell looks for programs?", "path | the path | $env:path", "1f: see \"New words\"."),
+        ("q14", "Which shell shows   C:\\work>   without PS in front?", "cmd | command prompt | cmd.exe | the command prompt", "1g: PowerShell always starts with PS."),
+        ("q15", "In WSL, how do you write   C:\\work ?", "/mnt/c/work | /mnt/c/work/", "1g: see the second table."),
+        ("q16", "Notepad is open in three windows. How many processes can that be?\n  a) none   b) three   c) it depends on the file   d) always one", "b", "0d: each running copy is a process."),
+        ("q17", f"\"No module named 'pandas'\": which kind of problem? {KIND}", "setup", "0f: something isn't installed."),
+    ]),
+    f"{A1}/case_a.txt": ("1h", [
+        ("c1", "How many FOLDERS are directly inside office-a?", "4 | four", "1b: cd into office-a and run ls."),
+        ("c2", "One note names the color for the safe. What's the relative path to that note, starting from office-a?", "archive\\2025\\note.txt | .\\archive\\2025\\note.txt", "1c: list the folders you went through after office-a, and end with the file."),
+        ("c3", "Which color does it name?", "blue", "1b: cat shows what's in a file."),
+        ("c4", "You're in the folder vault. What's the relative path to open_safe.py?", "..\\tools\\open_safe.py", "1c: start in vault. How do you get out of it, and where to then?"),
+        ("c5", f"Run the program while you're in the folder tools. It fails. Which kind of problem is that? {KIND}", "folder", "1e: which folder does it look in?"),
+        ("c6", "Now run it from the folder vault, with the right color. What's the code word?", "harvest", "1e: the program's path comes after py, and then the arguments."),
+        ("c7", "You're in office-a. Type the command that COPIES the menu from kitchen into vault. (Only write it down; you don't have to run it.)",
+         "cp kitchen\\menu.txt vault | cp kitchen\\menu.txt vault\\ | cp kitchen\\menu.txt vault\\menu.txt | cp .\\kitchen\\menu.txt .\\vault | cp .\\kitchen\\menu.txt .\\vault\\ | copy kitchen\\menu.txt vault | copy kitchen\\menu.txt vault\\ | copy-item kitchen\\menu.txt vault",
+         "1d: cp, then from where, then to where."),
+    ]),
+    f"{A1}/case_b.txt": ("1h", [
+        ("c1", "How many FOLDERS are directly inside office-b?", "5 | five", "1b: cd into office-b and run ls."),
+        ("c2", "One note names the color for the box. What's the relative path to that note, starting from office-b?", "post\\sent\\note.txt | .\\post\\sent\\note.txt", "1c: list the folders you went through after office-b, and end with the file."),
+        ("c3", "Which color does it name?", "silver", "1b: cat shows what's in a file."),
+        ("c4", "You're in the folder cellar. What's the relative path to open_box.py?", "..\\scripts\\open_box.py", "1c: start in cellar. How do you get out of it, and where to then?"),
+        ("c5", f"Run the program while you're in the folder scripts. It fails. Which kind of problem is that? {KIND}", "folder", "1e: which folder does it look in?"),
+        ("c6", "Now run it from the folder cellar, with the right color. What's the code word?", "pebble", "1e: the program's path comes after py, and then the arguments."),
+        ("c7", "You're in office-b. Type the command that MOVES the list from garden into cellar. (Only write it down; you don't have to run it.)",
+         "mv garden\\list.txt cellar | mv garden\\list.txt cellar\\ | mv garden\\list.txt cellar\\list.txt | mv .\\garden\\list.txt .\\cellar | mv .\\garden\\list.txt .\\cellar\\ | move garden\\list.txt cellar | move garden\\list.txt cellar\\ | move-item garden\\list.txt cellar",
+         "1d: mv, then from where, then to where."),
+    ]),
+}
+PC = """\
+A practice PC. {name}, a colleague, calls you: "{quote}"
+Nothing here is real, and nothing in this folder can run.
+
+=== 1. {name}'s Downloads folder, with extensions turned on ===
+{files}
+
+=== 2. The process list ===
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+{processes}
+
+=== 3. On the screen ===
+Do you want to allow this app to make changes to your device?
+    {shown}
+    Publisher: Unknown
+              [ Yes ]      [ No ]
+
+=== 4. A message that {name} saw later ===
+{error}
+"""
+
+
+def process(name: str, pid: int, memory: int, desk: bool = True) -> str:
+    where, session = ("Console", 1) if desk else ("Services", 0)
+    return f"{name:<25} {pid:>8} {where:<16} {session:>11} {memory:>10,} K"
+
+
+PC_A = PC.format(
+    name="Kim", quote="I downloaded a label for my parcel, and now my PC is slow.", shown="tracking-label.pdf",
+    files="  train-times.pdf            88 KB\n  recipe.docx                31 KB\n  tracking-label.pdf.exe    412 KB\n  beach.jpg               2,104 KB\n  budget.2026.xlsx           54 KB",
+    processes="\n".join([process("System", 4, 1310, False), process("svchost.exe", 884, 21480, False), process("svchost.exe", 1204, 17092, False), process("explorer.exe", 3988, 96740),
+                         process("chrome.exe", 5120, 388204), process("chrome.exe", 5344, 97660), process("WINWORD.EXE", 6072, 143908), process("expl0rer.exe", 8816, 98120)]),
+    error='Traceback (most recent call last):\n  File "C:\\Tools\\cleanup.py", line 9, in <module>\n    log = open("C:\\\\Windows\\\\cleanup.log", "w")\nPermissionError: [Errno 13] Permission denied: \'C:\\\\Windows\\\\cleanup.log\'')
+PC_B = PC.format(
+    name="Sam", quote="Somebody sent me a photo of our team, but it doesn't open.", shown="team-photo.jpg",
+    files="  menu.pdf                  120 KB\n  team-photo.jpg.exe        655 KB\n  notes.v2.txt                3 KB\n  invoice-0412.pdf           77 KB\n  garden.jpg              1,890 KB",
+    processes="\n".join([process("System", 4, 1288, False), process("svchost.exe", 936, 25016, False), process("svchost.exe", 1188, 9204, False), process("explorer.exe", 4204, 102388),
+                         process("Teams.exe", 6688, 402116), process("msedge.exe", 6912, 96004), process("svchots.exe", 7304, 98840), process("notepad.exe", 7720, 13644)]),
+    error="Traceback (most recent call last):\n  File \"C:\\Tools\\sort_photos.py\", line 4, in <module>\n    names = open(\"photos.txt\").read()\nFileNotFoundError: [Errno 2] No such file or directory: 'photos.txt'")
+OPEN_PY = '''\
+"""1h: opens the {thing}, if you run it from the right folder and give it the right color. You don't need to understand the code yet."""
+import codecs
+import sys
+from pathlib import Path
+
+box = Path("{thing}.txt")
+if not box.exists():
+    sys.exit("I can't find {thing}.txt in the current folder. Which folder is the terminal in? (Try: pwd)")
+if len(sys.argv) != 3 or sys.argv[1] != "--color":
+    sys.exit("I need two arguments: --color and the color.")
+words = dict(line.split(": ") for line in box.read_text(encoding="utf-8").splitlines())
+color = sys.argv[2].lower()
+if color not in words:
+    sys.exit(f"{{color}} isn't a color that I know.")
+print("The code word is:", codecs.decode(words[color], "rot13"))
+'''
+
+
+def locked(words: dict[str, str]) -> str:
+    return "".join(f"{color}: {codecs.encode(word, 'rot13')}\n" for color, word in words.items())
+
+
+SHARED |= {
+    f"{A0}/pc-a.txt": PC_A,
+    f"{A0}/pc-b.txt": PC_B,
+    f"{A1}/office-a/read-me-first.txt": "The code word is in the safe. A program opens the safe, but it wants a color.\nSomebody wrote the color down in the archive.\n",
+    f"{A1}/office-a/archive/2024/note.txt": "An old year. The color was green then, but it was changed in 2025.\n",
+    f"{A1}/office-a/archive/2025/note.txt": "The color is blue now. The program is in the folder tools, and the safe is in the folder vault.\nRun it like this:  py <path to open_safe.py> --color <color>\n",
+    f"{A1}/office-a/kitchen/menu.txt": "Monday: soup. Tuesday: soup. Wednesday: guess.\n",
+    f"{A1}/office-a/tools/open_safe.py": OPEN_PY.format(thing="safe"),
+    f"{A1}/office-a/vault/safe.txt": locked({"red": "basket", "green": "window", "blue": "harvest"}),
+    f"{A1}/office-b/read-me-first.txt": "The code word is in the box. A program opens the box, but it wants a color.\nSomebody wrote the color in a note, somewhere in the post.\n",
+    f"{A1}/office-b/post/received/note.txt": "Please don't use gold any more. I'll send you the new color.\n",
+    f"{A1}/office-b/post/sent/note.txt": "The new color is silver. The program is in the folder scripts, and the box is in the folder cellar.\nRun it like this:  py <path to open_box.py> --color <color>\n",
+    f"{A1}/office-b/garden/list.txt": "Tomatoes, beans, one very old bicycle.\n",
+    f"{A1}/office-b/attic/dust.txt": "Only dust here.\n",
+    f"{A1}/office-b/scripts/open_box.py": OPEN_PY.format(thing="box"),
+    f"{A1}/office-b/cellar/box.txt": locked({"gold": "ladder", "silver": "pebble", "copper": "candle"}),
+}
 REPORT = "Quarterly report: all systems normal. (Practice file for lesson 1d.)\n"
 PHOTO = "Pretend this is a photo. (Practice file for lesson 1d.)\n"
 TODO = "1. Learn mkdir. 2. Learn cp. 3. Learn mv. (Practice file for lesson 1d.)\n"
@@ -303,6 +510,10 @@ def main() -> None:
     for folder, (item, questions) in LESSONS.items():
         write(COURSE, f"{folder}/answers.txt", answers_file(item, questions, reference=False))
         write(SOL, f"{folder}/answers.txt", answers_file(item, questions, reference=True))
+    for rel, (item, questions) in ASSESSMENTS.items():
+        assert all(hint[2] == ":" for *_, hint in questions), f"{rel}: every hint starts with a lesson id"
+        write(COURSE, rel, answers_file(item, questions, reference=False))
+        write(SOL, rel, answers_file(item, questions, reference=True))
     for rel, text in SHARED.items():
         write(COURSE, rel, text)
         write(SOL, rel, text)
@@ -310,7 +521,7 @@ def main() -> None:
         write(COURSE, rel, text)
     for rel, text in SOLUTIONS_ONLY.items():
         write(SOL, rel, text)
-    print(f"wrote {len(LESSONS)} answer files and {len(SHARED)} practice files into {COURSE} and {SOL}")
+    print(f"wrote {len(LESSONS) + len(ASSESSMENTS)} answer files and {len(SHARED)} practice files into {COURSE} and {SOL}")
 
 
 if __name__ == "__main__":

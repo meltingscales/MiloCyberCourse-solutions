@@ -1,0 +1,76 @@
+# 1h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 1h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. In   code notes.txt   which word is the argument?
+#hint q1: 1a: the command comes first.
+q1: notes.txt
+
+# q2. Which key brings back your last command, so you can fix a typo in it?
+#hint q2: 1a: the four keys.
+q2: up | up arrow | arrow up | the up arrow | uparrow | ↑
+
+# q3. Your terminal shows   >>   and waits. What do you do?
+#    a) wait longer   b) press Ctrl+C and type it again   c) restart the PC   d) press Tab
+#hint q3: 1a: you opened a quote and didn't close it.
+q3: b
+
+# q4. Which command shows the text inside   notes.txt ?
+#hint q4: 1b: the table of commands.
+q4: cat notes.txt | type notes.txt | get-content notes.txt | cat | cat .\notes.txt | gc notes.txt
+
+# q5. You're in   C:\work   and type   cd photos   Where are you now? (the full path)
+#hint q5: 1b: one level down.
+q5: c:\work\photos | c:\work\photos\
+
+# q6. Is   C:\work\music\list.txt   an absolute or a relative path? (absolute / relative)
+#hint q6: 1c: does it start at the drive?
+q6: absolute
+
+# q7. You're in   C:\work\bills   Which file is   ..\photos\cat.jpg ? (the full path)
+#hint q7: 1c: first one up, then down into photos.
+q7: c:\work\photos\cat.jpg
+
+# q8. You're in   C:\work\bills\2026\may   What's the relative path to   C:\work\bills\total.txt ?
+#hint q8: 1c: count how many levels you have to go up.
+q8: ..\..\total.txt
+
+# q9. After   cp plan.txt old   (old is a folder), where is plan.txt?
+#    a) only in old   b) only where it was   c) deleted   d) in both places
+#hint q9: 1d: cp leaves the original.
+q9: d
+
+# q10. You deleted a file with   rm   by mistake. Is it in the Recycle Bin? (yes or no)
+#hint q10: 1d: be careful with rm.
+q10: no
+
+# q11. A program works in one folder, and says "No such file" in another. What's the first thing to check?
+#    a) the virus scanner   b) the current folder   c) the internet   d) the screen
+#hint q11: 1e: the current folder matters.
+q11: b
+
+# q12. You just installed a tool, but its command is "not recognized". What do you try first?
+#    a) open a new terminal   b) reinstall Windows   c) copy it to the desktop   d) wait a day
+#hint q12: 1f: a terminal reads PATH when it starts.
+q12: a
+
+# q13. What do you call the list of folders where the shell looks for programs?
+#hint q13: 1f: see "New words".
+q13: path | the path | $env:path
+
+# q14. Which shell shows   C:\work>   without PS in front?
+#hint q14: 1g: PowerShell always starts with PS.
+q14: cmd | command prompt | cmd.exe | the command prompt
+
+# q15. In WSL, how do you write   C:\work ?
+#hint q15: 1g: see the second table.
+q15: /mnt/c/work | /mnt/c/work/
+
+# q16. Notepad is open in three windows. How many processes can that be?
+#    a) none   b) three   c) it depends on the file   d) always one
+#hint q16: 0d: each running copy is a process.
+q16: b
+
+# q17. "No module named 'pandas'": which kind of problem? (setup / folder / typo / permission)
+#hint q17: 0f: something isn't installed.
+q17: setup

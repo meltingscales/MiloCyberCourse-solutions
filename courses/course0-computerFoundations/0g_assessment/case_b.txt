@@ -1,0 +1,40 @@
+# 0g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 0g
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. In Sam's Downloads folder, one file is a program that pretends to be a picture. Write its full name.
+#hint c1: 0b: look at what comes after the last dot.
+c1: team-photo.jpg.exe
+
+# c2. Sam's PC hides extensions. Which name did Sam see?
+#hint c2: 0b: hiding removes only the last extension.
+c2: team-photo.jpg
+
+# c3. The file is in Sam's Downloads folder now. Is that copy local or remote? (local / remote)
+#hint c3: 0c: whose disk is it on?
+c3: local
+
+# c4. One process has a fake name. Which one?
+#hint c4: 0d: compare letter by letter with the real ones in the list.
+c4: svchots.exe | svchots
+
+# c5. What is the PID of that fake process?
+#hint c5: 0d: the PID is the second column.
+c5: 7304
+
+# c6. Which process uses the most memory? Write its PID.
+#hint c6: 0d: compare whole numbers in the last column.
+c6: 6688
+
+# c7. Sam only wanted to look at a picture. What's the right answer to the question on the screen? (yes or no)
+#hint c7: 0e: opening a picture never needs administrator rights.
+c7: no
+
+# c8. Sam uses an administrator account, and clicked Yes. What can the fake process do now?
+#    a) only read the picture   b) only change Sam's files   c) nothing, because pictures are safe   d) change the whole computer
+#hint c8: 0e: a program gets the rights that you give it.
+c8: d
+
+# c9. Which kind of problem is the message at the end? (setup / folder / typo / permission)
+#hint c9: 0f: look at the last line.
+c9: folder

@@ -1,0 +1,79 @@
+# 0g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 0g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which one is NOT an operating system?
+#    a) Linux   b) Android   c) Excel   d) macOS
+#hint q1: 0a: the operating system runs the whole computer; the others run on top of it.
+q1: c
+
+# q2. You double-click holiday.png. What actually runs?
+#    a) the picture itself   b) the program that Windows uses for .png files   c) nothing   d) the internet
+#hint q2: 0a: files don't run by themselves; a program opens them.
+q2: b
+
+# q3. A drawing app wants to save a file. Who decides whether that's allowed?
+#    a) the operating system   b) the drawing app   c) the file   d) the screen
+#hint q3: 0a: programs have to ask.
+q3: a
+
+# q4. What is the real extension of cv.docx.exe?
+#hint q4: 0b: only what comes after the LAST dot counts.
+q4: .exe | exe
+
+# q5. File Explorer hides extensions, and shows a file as   photo.jpg   Which of these can its real name be?
+#    a) photo.jpg.exe   b) photo.exe   c) photo.exe.jpg   d) photo
+#hint q5: 0b: hiding removes only the last extension. Put one back behind the name you see.
+q5: a
+
+# q6. Your notes are in a file on your own desktop. Local or remote? (local / remote)
+#hint q6: 0c: whose disk is the file on?
+q6: local
+
+# q7. You downloaded a game's installer, but never opened it. Is the game installed? (yes or no)
+#hint q7: 0c: downloading and installing are two different things.
+q7: no
+
+# q8. You need a free PDF reader. Where do you get it?
+#    a) from the first ad in the search results   b) from a pop-up that offers it   c) from the maker's own website   d) from a stranger's USB stick
+#hint q8: 0c: the safest source is the maker.
+q8: c
+
+# q9. Calculator is opened three times. How many PROGRAMS and how many PROCESSES is that?
+#    a) 3 programs, 1 process   b) 1 program, 3 processes   c) 3 programs, 3 processes   d) 1 program, 1 process
+#hint q9: 0d: a program is the file; each running copy is a process.
+q9: b
+
+# q10. Two processes have the same name. What tells them apart?
+#hint q10: 0d: every process gets its own number.
+q10: pid | the pid | process id | their pid
+
+# q11. Which name looks most like a fake Windows process?
+#    a) explorer.exe   b) svchost.exe   c) scvhost.exe   d) notepad.exe
+#hint q11: 0d: compare letter by letter.
+q11: c
+
+# q12. A photo that you received wants to "make changes to your device". What do you click? (yes or no)
+#hint q12: 0e: did you start something that changes the whole PC?
+q12: no
+
+# q13. Who can do more damage when malware runs: a standard account or an administrator? (standard / administrator)
+#hint q13: 0e: malware gets the rights of the person who's logged in.
+q13: administrator
+
+# q14. The intern only needs the calendar, so the intern only gets the calendar. What's that idea called?
+#hint q14: 0e: only the access that's needed, and no more.
+q14: least privilege | principle of least privilege | the principle of least privilege
+
+# q15. Which line of a long Python error do you read first?
+#    a) the first   b) the middle one   c) the last   d) none, you restart
+#hint q15: 0f: the last line says what went wrong.
+q15: c
+
+# q16. "No such file or directory: 'list.txt'": which kind of problem? (setup / folder / typo / permission)
+#hint q16: 0f: the file isn't where the program looks.
+q16: folder
+
+# q17. "'git' is not recognized as the name of a cmdlet": which kind of problem? (setup / folder / typo / permission)
+#hint q17: 0f: a tool that isn't there.
+q17: setup

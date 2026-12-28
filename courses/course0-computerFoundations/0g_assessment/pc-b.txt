@@ -1,0 +1,33 @@
+A practice PC. Sam, a colleague, calls you: "Somebody sent me a photo of our team, but it doesn't open."
+Nothing here is real, and nothing in this folder can run.
+
+=== 1. Sam's Downloads folder, with extensions turned on ===
+  menu.pdf                  120 KB
+  team-photo.jpg.exe        655 KB
+  notes.v2.txt                3 KB
+  invoice-0412.pdf           77 KB
+  garden.jpg              1,890 KB
+
+=== 2. The process list ===
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System                           4 Services                   0      1,288 K
+svchost.exe                    936 Services                   0     25,016 K
+svchost.exe                   1188 Services                   0      9,204 K
+explorer.exe                  4204 Console                    1    102,388 K
+Teams.exe                     6688 Console                    1    402,116 K
+msedge.exe                    6912 Console                    1     96,004 K
+svchots.exe                   7304 Console                    1     98,840 K
+notepad.exe                   7720 Console                    1     13,644 K
+
+=== 3. On the screen ===
+Do you want to allow this app to make changes to your device?
+    team-photo.jpg
+    Publisher: Unknown
+              [ Yes ]      [ No ]
+
+=== 4. A message that Sam saw later ===
+Traceback (most recent call last):
+  File "C:\Tools\sort_photos.py", line 4, in <module>
+    names = open("photos.txt").read()
+FileNotFoundError: [Errno 2] No such file or directory: 'photos.txt'

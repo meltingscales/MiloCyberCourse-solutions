@@ -1,0 +1,33 @@
+A practice PC. Kim, a colleague, calls you: "I downloaded a label for my parcel, and now my PC is slow."
+Nothing here is real, and nothing in this folder can run.
+
+=== 1. Kim's Downloads folder, with extensions turned on ===
+  train-times.pdf            88 KB
+  recipe.docx                31 KB
+  tracking-label.pdf.exe    412 KB
+  beach.jpg               2,104 KB
+  budget.2026.xlsx           54 KB
+
+=== 2. The process list ===
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System                           4 Services                   0      1,310 K
+svchost.exe                    884 Services                   0     21,480 K
+svchost.exe                   1204 Services                   0     17,092 K
+explorer.exe                  3988 Console                    1     96,740 K
+chrome.exe                    5120 Console                    1    388,204 K
+chrome.exe                    5344 Console                    1     97,660 K
+WINWORD.EXE                   6072 Console                    1    143,908 K
+expl0rer.exe                  8816 Console                    1     98,120 K
+
+=== 3. On the screen ===
+Do you want to allow this app to make changes to your device?
+    tracking-label.pdf
+    Publisher: Unknown
+              [ Yes ]      [ No ]
+
+=== 4. A message that Kim saw later ===
+Traceback (most recent call last):
+  File "C:\Tools\cleanup.py", line 9, in <module>
+    log = open("C:\\Windows\\cleanup.log", "w")
+PermissionError: [Errno 13] Permission denied: 'C:\\Windows\\cleanup.log'

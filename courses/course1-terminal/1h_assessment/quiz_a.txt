@@ -1,0 +1,77 @@
+# 1h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 1h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. In   py backup.py photos --fast   which word is the command?
+#hint q1: 1a: the first word.
+q1: py
+
+# q2. How many arguments does that command have?
+#hint q2: 1a: everything after the command, split at the spaces.
+q2: 3 | three
+
+# q3. You ran a command and there's no new prompt. What does that mean?
+#    a) the PC is broken   b) the program is still running   c) you have to log in   d) the command worked
+#hint q3: 1a: the shell shows the prompt when the program is finished.
+q3: b
+
+# q4. You're lost. Which command shows the folder you're in?
+#hint q4: 1b: print working directory.
+q4: pwd | get-location | gl
+
+# q5. You're in   C:\work\photos\2026   and type   cd ..   Where are you now? (the full path)
+#hint q5: 1b: one level up.
+q5: c:\work\photos | c:\work\photos\
+
+# q6. Is   ..\music\list.txt   an absolute or a relative path? (absolute / relative)
+#hint q6: 1c: does it start at the drive?
+q6: relative
+
+# q7. You're in   C:\work\photos   Which file is   ..\bills\may.pdf ? (the full path)
+#hint q7: 1c: first one up, then down into bills.
+q7: c:\work\bills\may.pdf
+
+# q8. You're in   C:\work\photos\2026   What's the relative path to   C:\work\todo.txt ?
+#hint q8: 1c: count how many levels you have to go up.
+q8: ..\..\todo.txt
+
+# q9. After   mv plan.txt old   (old is a folder), where is plan.txt?
+#    a) in both places   b) only in old   c) only where it was   d) deleted
+#hint q9: 1d: mv takes it away from where it was.
+q9: b
+
+# q10. Which command renames   a.txt   to   b.txt ?
+#    a) cp a.txt b.txt   b) mkdir b.txt   c) mv a.txt b.txt   d) rename-it a.txt
+#hint q10: 1d: a new name is a kind of move.
+q10: c
+
+# q11. A program opens   data.csv   by its plain name. In which folder does it look?
+#    a) the folder of the program   b) the Downloads folder   c) every folder   d) the current folder of the terminal
+#hint q11: 1e: the current folder matters.
+q11: d
+
+# q12. You type   pyy   and get "is not recognized". What's the most likely cause?
+#    a) a typo   b) no internet   c) the file is missing   d) you need administrator rights
+#hint q12: 1f: the most common cause comes first.
+q12: a
+
+# q13. Type exactly what runs the program   start.cmd   from the current folder in PowerShell.
+#hint q13: 1f: PowerShell doesn't look in the current folder unless you say so.
+q13: .\start.cmd
+
+# q14. Which shell shows   milo@laptop MINGW64 ~ $ ?
+#hint q14: 1g: MINGW64 is the clue.
+q14: git bash | gitbash
+
+# q15. In Git Bash, how do you write   C:\work ?
+#hint q15: 1g: see the second table.
+q15: /c/work | /c/work/
+
+# q16. Which file is a program?
+#    a) list.txt.pdf   b) list.exe.txt   c) list.txt   d) list.txt.exe
+#hint q16: 0b: the last extension counts.
+q16: d
+
+# q17. "Permission denied: 'C:\Windows\test.txt'": which kind of problem? (setup / folder / typo / permission)
+#hint q17: 0f: you're not allowed to touch it.
+q17: permission

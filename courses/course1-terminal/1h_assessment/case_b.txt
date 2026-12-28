@@ -1,0 +1,31 @@
+# 1h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 1h
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. How many FOLDERS are directly inside office-b?
+#hint c1: 1b: cd into office-b and run ls.
+c1: 5 | five
+
+# c2. One note names the color for the box. What's the relative path to that note, starting from office-b?
+#hint c2: 1c: list the folders you went through after office-b, and end with the file.
+c2: post\sent\note.txt | .\post\sent\note.txt
+
+# c3. Which color does it name?
+#hint c3: 1b: cat shows what's in a file.
+c3: silver
+
+# c4. You're in the folder cellar. What's the relative path to open_box.py?
+#hint c4: 1c: start in cellar. How do you get out of it, and where to then?
+c4: ..\scripts\open_box.py
+
+# c5. Run the program while you're in the folder scripts. It fails. Which kind of problem is that? (setup / folder / typo / permission)
+#hint c5: 1e: which folder does it look in?
+c5: folder
+
+# c6. Now run it from the folder cellar, with the right color. What's the code word?
+#hint c6: 1e: the program's path comes after py, and then the arguments.
+c6: pebble
+
+# c7. You're in office-b. Type the command that MOVES the list from garden into cellar. (Only write it down; you don't have to run it.)
+#hint c7: 1d: mv, then from where, then to where.
+c7: mv garden\list.txt cellar | mv garden\list.txt cellar\ | mv garden\list.txt cellar\list.txt | mv .\garden\list.txt .\cellar | mv .\garden\list.txt .\cellar\ | move garden\list.txt cellar | move garden\list.txt cellar\ | move-item garden\list.txt cellar

@@ -1,0 +1,40 @@
+# 0g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 0g
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. In Kim's Downloads folder, one file is a program that pretends to be a document. Write its full name.
+#hint c1: 0b: look at what comes after the last dot.
+c1: tracking-label.pdf.exe
+
+# c2. Kim's PC hides extensions. Which name did Kim see?
+#hint c2: 0b: hiding removes only the last extension.
+c2: tracking-label.pdf
+
+# c3. Before Kim clicked Download, was that file local or remote? (local / remote)
+#hint c3: 0c: whose disk was it on?
+c3: remote
+
+# c4. One process has a fake name. Which one?
+#hint c4: 0d: compare letter by letter with the real ones in the list.
+c4: expl0rer.exe | expl0rer
+
+# c5. What is the PID of that fake process?
+#hint c5: 0d: the PID is the second column.
+c5: 8816
+
+# c6. Which process uses the most memory? Write its PID.
+#hint c6: 0d: compare whole numbers in the last column.
+c6: 5120
+
+# c7. Kim only wanted to look at a PDF. What's the right answer to the question on the screen? (yes or no)
+#hint c7: 0e: opening a document never needs administrator rights.
+c7: no
+
+# c8. Kim did click No. Kim has a standard account. What can the fake process still do?
+#    a) nothing at all   b) change Kim's own files   c) install programs for everybody   d) read every user's files
+#hint c8: 0e: a program gets the rights of the account it runs in.
+c8: b
+
+# c9. Which kind of problem is the message at the end? (setup / folder / typo / permission)
+#hint c9: 0f: look at the last line.
+c9: permission

@@ -1,0 +1,2 @@
+The color is blue now. The program is in the folder tools, and the safe is in the folder vault.
+Run it like this:  py <path to open_safe.py> --color <color>

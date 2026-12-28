@@ -1,0 +1,31 @@
+# 1h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 1h
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. How many FOLDERS are directly inside office-a?
+#hint c1: 1b: cd into office-a and run ls.
+c1: 4 | four
+
+# c2. One note names the color for the safe. What's the relative path to that note, starting from office-a?
+#hint c2: 1c: list the folders you went through after office-a, and end with the file.
+c2: archive\2025\note.txt | .\archive\2025\note.txt
+
+# c3. Which color does it name?
+#hint c3: 1b: cat shows what's in a file.
+c3: blue
+
+# c4. You're in the folder vault. What's the relative path to open_safe.py?
+#hint c4: 1c: start in vault. How do you get out of it, and where to then?
+c4: ..\tools\open_safe.py
+
+# c5. Run the program while you're in the folder tools. It fails. Which kind of problem is that? (setup / folder / typo / permission)
+#hint c5: 1e: which folder does it look in?
+c5: folder
+
+# c6. Now run it from the folder vault, with the right color. What's the code word?
+#hint c6: 1e: the program's path comes after py, and then the arguments.
+c6: harvest
+
+# c7. You're in office-a. Type the command that COPIES the menu from kitchen into vault. (Only write it down; you don't have to run it.)
+#hint c7: 1d: cp, then from where, then to where.
+c7: cp kitchen\menu.txt vault | cp kitchen\menu.txt vault\ | cp kitchen\menu.txt vault\menu.txt | cp .\kitchen\menu.txt .\vault | cp .\kitchen\menu.txt .\vault\ | copy kitchen\menu.txt vault | copy kitchen\menu.txt vault\ | copy-item kitchen\menu.txt vault

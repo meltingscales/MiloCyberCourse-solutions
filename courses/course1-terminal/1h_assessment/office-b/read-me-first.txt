@@ -1,0 +1,2 @@
+The code word is in the box. A program opens the box, but it wants a color.
+Somebody wrote the color in a note, somewhere in the post.

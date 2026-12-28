@@ -1,0 +1,2 @@
+The code word is in the safe. A program opens the safe, but it wants a color.
+Somebody wrote the color down in the archive.

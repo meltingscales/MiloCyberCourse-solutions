@@ -22,6 +22,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
   (`python tools/gen_course01.py ../MiloCyberCourse`). The questions live in that script. 1d's finished tree exists only here.
 * `tools/gen_course2.py` does the same for course2-networks: questions, saved command output, and the assessment's versions A and B.
 * `tools/gen_course3.py` does it for course3-securityFoundations. It needs the course repo's path, because it uses that course's `crypto_lab.py` for the codes and hashes.
+* `tools/gen_course01.py` also writes the assessments of course0 and course1 (0g, 1h), with the practice PC and the two offices.
 * `tools/gen_course7.py` does it for course7-practicalSecurity. It makes the logs too, and counts the answers in them.
 * `tools/gen_trackE.py` does it for trackE-crypto. It needs the course repo's path too: every answer is calculated with that track's `by_hand.py`.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's
