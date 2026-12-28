@@ -1,0 +1,11 @@
+(Made up for this course: no real people, companies or messages.)
+
+What runs in a small office, and who can reach it
+
+what                     port   who can reach it       who uses it
+----------------------   ----   --------------------   -------------------------------
+website                  443    the whole internet     customers, all day
+remote desktop           3389   the whole internet     two people on the staff
+shared folders           445    the office only        everybody in the office
+printer                  9100   the office only        everybody in the office
+old photo gallery        8081   the whole internet     nobody, since 2019

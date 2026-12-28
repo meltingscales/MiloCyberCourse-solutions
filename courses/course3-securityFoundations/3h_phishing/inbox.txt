@@ -1,0 +1,32 @@
+(Made up for this course: no real people, companies or messages.)
+
+You work at Harbor Bikes. The company's own domain is harborbikes.example, and it uses the bank Coastbank (coastbank.example).
+
+=== Message 1 ===
+From:     Coastbank Security <alert@coastbank.example.secure-login.example>
+Subject:  Your account will be CLOSED today
+We noticed a strange login. Confirm your password within 2 hours, or your account will be closed.
+Link:     https://coastbank.example.secure-login.example/confirm
+
+=== Message 2 ===
+From:     Pia (Finance) <pia@harborbikes.example>
+Subject:  Lunch on Thursday
+Hi! We're having lunch with the team on Thursday at 12:30, in the kitchen. Tell me if you don't eat something.
+
+=== Message 3 ===
+From:     Ruth Harbor, Director <ruth.harbor.director@freemail.example>
+Subject:  Quick favor, confidential
+I'm in a meeting and can't talk. I need five gift cards of 100 for a client, right now. Send me photos of the codes.
+Don't tell anyone, it's a surprise. My new number: 555-0147
+
+=== Message 4 ===
+From:     Parts & Pedals <orders@parts-pedals.example>
+Subject:  Unpaid invoice 88213
+Dear customer, the invoice is attached. Please pay today to avoid extra costs.
+Attachment:  invoice_88213.pdf.exe
+
+=== Message 5 ===
+From:     Coastbank <news@coastbank.example>
+Subject:  Your monthly statement is ready
+Your statement for October is ready. Log in as you always do to read it. We never ask for your password by email.
+Link:     https://www.coastbank.example/

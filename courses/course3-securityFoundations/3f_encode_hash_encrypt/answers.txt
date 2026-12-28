@@ -1,0 +1,45 @@
+# 3f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Decode the first code in codes.txt. What is the code word?
+#hint q1: py crypto_lab.py decode, then the code. Copy it with the = at the end.
+q1: lighthouse
+
+# q2. Decrypt the second code in codes.txt. The key is  harbor . What is the code word?
+#hint q2: py crypto_lab.py decrypt, then the code, then the key.
+q2: sandcastle
+
+# q3. One of the three reports was changed after it was published. Compare their hashes with published.txt. Which one was changed? (a, b or c)
+#hint q3: Get-FileHash for each file. Compare the first few characters; capitals don't matter.
+q3: c
+
+# q4. Which one needs a key to read it again?
+#    a) encoding   b) hashing   c) encryption
+#hint q4: The idea: the table.
+q4: c
+
+# q5. Which one can't be turned back, not even by the person who made it?
+#    a) encoding   b) hashing   c) encryption
+#hint q5: The idea, part 2.
+q5: b
+
+# q6. "Our passwords are safe: we store them in Base64." What do you say?
+#    a) not safe: anybody can decode it, no key needed   b) safe, nobody can read that   c) safe, if the text is long
+#hint q6: The idea, part 1: encoding isn't a secret.
+q6: a
+
+# q7. You change one letter in a large file. What happens to its hash?
+#    a) nothing   b) one character changes   c) it becomes completely different
+#hint q7: Try it: hash hello and hash Hello.
+q7: c
+
+# q8. You want to send a contract, and nobody else may read it. What do you use?
+#    a) encoding   b) hashing   c) encryption
+#hint q8: Confidentiality, and the other person has to read it.
+q8: c
+
+# q9. Which part of CIA does comparing a hash check?
+#    a) confidentiality   b) integrity   c) availability
+#hint q9: 3a: is it still the right data?
+q9: b

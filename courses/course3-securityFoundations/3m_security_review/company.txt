@@ -1,0 +1,30 @@
+(Made up for this course: no real people, companies or messages.)
+
+HARBOR BIKES: what you found on your visit (with the owner's written permission)
+
+A bicycle shop with 12 people and a small webshop.
+
+The webshop computer
+* stands in the back room. The door has a lock, and it's used.
+* its operating system got its last update in 2023, and there won't be any more.
+* can be reached from the whole internet on port 443 (the webshop) and port 3389 (remote desktop, used by the owner now and then).
+* its log goes back two days.
+
+People and accounts
+* everybody logs in with the same account, "shop", and the same password. That account is administrator.
+* someone who left in June still knows the password.
+* there is no MFA.
+
+Data
+* customers.csv has the name, address and order history of 6,000 customers.
+* the customers' passwords are stored as plain SHA-256 hashes, without a salt.
+* there's one backup, on a USB disk. It's always plugged in to the webshop computer. Nobody has ever tried to restore it.
+
+Your first list of risks
+
+id   risk                                                   likelihood (1-5)   impact (1-5)
+r1   the former employee logs in and looks around           2                  4
+r2   a burglar steals the webshop computer                  1                  4
+r3   the old, open webshop computer is hacked               5                  5
+r4   someone deletes files by accident, and there's no      3                  4
+     working backup

@@ -1,0 +1,14 @@
+(Made up for this course: no real people, companies or messages.)
+
+PERMISSION FOR A SECURITY TEST (short version)
+
+Harbor Bikes gives permission to: you
+Signed by the owner:              Ruth Harbor, 2 November 2026
+
+In scope (you may test):          shop.harborbikes.example
+Out of scope (do not touch):      mail.harborbikes.example  (another company runs it)
+                                  everything that isn't on this list
+When:                             Monday to Friday, 18:00 to 22:00, from 9 to 20 November 2026
+Not allowed:                      making the shop unavailable, changing or deleting data, tricking the staff
+If you find personal data:        stop, don't copy it, and call the contact person
+Contact person:                   Ruth Harbor, 555-0112

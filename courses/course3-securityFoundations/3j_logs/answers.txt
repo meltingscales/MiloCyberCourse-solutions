@@ -1,0 +1,43 @@
+# 3j: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3j
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read log.txt. At 08:03 a login fails. Is that suspicious?
+#    a) yes: call the police   b) not by itself: a few seconds later it works, from the same office PC
+#hint q1: What happens right after it, and from which address?
+q1: b
+
+# q2. Which address outside the office tries to log in at night?
+#hint q2: Office addresses start with 10.20.5 in this log.
+q2: 203.0.113.77
+
+# q3. How many logins from that address fail before one works?
+#hint q3: Count the lines with 'login failed' and that address.
+q3: 6 | six
+
+# q4. Whose account did the attacker get into?
+#hint q4: The first 'login ok' from that address.
+q4: tom
+
+# q5. Which new account did the attacker make, to be able to come back?
+#hint q5: Look for 'user added'.
+q5: support2
+
+# q6. Which file did they open? Write its name.
+#hint q6: Look for 'file read' at night.
+q6: customers.xlsx
+
+# q7. What did the attacker do last, and why?
+#    a) logged out, to be polite   b) cleared the log, to hide the traces   c) made a backup
+#hint q7: Read the last line.
+q7: b
+
+# q8. How could you still have the log after that?
+#    a) you can't   b) print it every year   c) every line is also sent to another computer right away
+#hint q8: The idea, part 3.
+q8: c
+
+# q9. Which of these should NOT be in a log?
+#    a) the time   b) the password that somebody typed   c) the address it came from
+#hint q9: Who can read the log?
+q9: b

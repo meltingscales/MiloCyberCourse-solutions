@@ -1,0 +1,95 @@
+# 3n: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3n
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A colleague can read everybody's salary by mistake. Which part of CIA is broken?
+#    a) confidentiality   b) integrity   c) availability
+#hint q1: 3a: who can read it?
+q1: a
+
+# q2. A disk breaks, and there's no copy. Which part?
+#    a) confidentiality   b) integrity   c) availability
+#hint q2: 3a: can you still use it?
+q2: c
+
+# q3. A web server with a known hole that nobody fixed. The hole is:
+#    a) a threat   b) an asset   c) a vulnerability   d) a control
+#hint q3: 3b: a weak spot.
+q3: c
+
+# q4. Risk A: likelihood 2, impact 5. Risk B: likelihood 4, impact 3. Which is higher? (a or b)
+#hint q4: 3b: multiply the two numbers.
+q4: b
+
+# q5. A smoke detector:
+#    a) prevents   b) detects   c) helps you recover
+#hint q5: 3c: it doesn't stop a fire. What does it do?
+q5: b
+
+# q6. Which one makes the attack surface smaller?
+#    a) removing a program that nobody uses   b) a louder alarm   c) a bigger disk
+#hint q6: 3c: fewer ways in.
+q6: a
+
+# q7. The printer's account can read all documents in the company. What is wrong?
+#    a) nothing   b) it has more access than it needs   c) the printer is too old
+#hint q7: 3d: least privilege is for programs and devices too.
+q7: b
+
+# q8. A fingerprint opens your phone. Authentication or authorization?
+#hint q8: 3e: it proves who you are.
+q8: authentication
+
+# q9. c2VjcmV0  is Base64 for "secret". Who can read it?
+#    a) only the person with the key   b) nobody   c) everybody
+#hint q9: 3f: encoding has no key.
+q9: c
+
+# q10. A download page shows a SHA-256 hash. What is it for?
+#    a) to check that your file is exactly the published one   b) to make the download faster   c) to encrypt your file
+#hint q10: 3f: a fingerprint of the file.
+q10: a
+
+# q11. What does a salt do?
+#    a) it encrypts the password   b) the same password gets a different hash for each person   c) it makes the password longer to type
+#hint q11: 3g: think of the two equal hashes.
+q11: b
+
+# q12. Which two together are MFA?
+#    a) a password and the name of your pet   b) a PIN and a password   c) a password and a security key that you plug in
+#hint q12: 3g: two different kinds: know, have, are.
+q12: c
+
+# q13. "Your parcel is waiting! Pay 1.99 within 2 hours:  post.example.delivery-fee.example ". Who owns that link?
+#    a) post.example   b) delivery-fee.example
+#hint q13: 3h: read it from the right.
+q13: b
+
+# q14. Which backup survives ransomware best?
+#    a) a disk that isn't connected   b) a second folder on the same PC   c) a USB disk that's always plugged in
+#hint q14: 3i: the PC can't write to it.
+q14: a
+
+# q15. Forty accounts have one failed login each, all from one address, within a minute. What is it most likely?
+#    a) forty people who made a typo   b) one attacker trying one password on many accounts   c) a broken keyboard
+#hint q15: 3j: look at the pattern, not at one line.
+q15: b
+
+# q16. What comes first when a PC is infected?
+#    a) the meeting about what we learned   b) restoring files   c) taking it off the network
+#hint q16: 3k: contain, then the rest.
+q16: c
+
+# q17. A friend asks you to "test" the Wi-Fi of the café. What do you need first?
+#    a) written permission from the café   b) a faster laptop   c) your friend's permission
+#hint q17: 3l: only the owner can give permission.
+q17: a
+
+# q18. nslookup turns a name into ...? (two words)
+#hint q18: 2d: what does DNS give you?
+q18: ip address | an ip address | the ip address | an address | ip addresses
+
+# q19. A file is called  photo.jpg.exe . What is it?
+#    a) a photo   b) a program   c) a folder
+#hint q19: 0b: the last extension counts.
+q19: b

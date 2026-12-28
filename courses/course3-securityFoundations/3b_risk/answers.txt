@@ -1,0 +1,41 @@
+# 3b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. "A thief who steals laptops from cars." What is that?
+#    a) an asset   b) a threat   c) a vulnerability   d) a risk
+#hint q1: The idea, part 1: who or what could cause harm?
+q1: b
+
+# q2. "The laptop's disk isn't encrypted." What is that?
+#    a) an asset   b) a threat   c) a vulnerability   d) an exploit
+#hint q2: The idea, part 1: a weak spot.
+q2: c
+
+# q3. A small program that uses a known hole in an old web server to get in. What is that?
+#    a) an exploit   b) an asset   c) a control   d) a risk
+#hint q3: The idea, part 1: the tool or trick that uses the weak spot.
+q3: a
+
+# q4. Open risks.csv. Which risk has the highest score (likelihood x impact)? Write its id, like r1.
+#hint q4: Multiply the two numbers in each row, then compare. The Try it section shows how to do that in Excel.
+q4: r4
+
+# q5. And which one comes second? Write its id.
+#hint q5: Sort the scores from high to low.
+q5: r2
+
+# q6. Risk r5 has the biggest impact of all. Why isn't it at the top?
+#    a) impact doesn't count   b) it's a mistake in the file   c) it's very unlikely
+#hint q6: The idea, part 2: a risk needs both.
+q6: c
+
+# q7. The office moves its backups to another city, because of the fire risk. The chance of a fire stays the same. What gets smaller?
+#    a) the impact   b) the likelihood   c) nothing
+#hint q7: What would a fire cost them now?
+q7: a
+
+# q8. A company buys insurance against theft. What did it do with the risk?
+#    a) reduced it   b) transferred it   c) accepted it   d) avoided it
+#hint q8: The idea, part 3: somebody else carries (part of) the cost.
+q8: b

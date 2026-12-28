@@ -1,0 +1,50 @@
+# 3k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Disconnecting an infected laptop from the network. Which step?
+#    a) prepare   b) detect   c) contain   d) remove the cause   e) recover   f) learn
+#hint q1: The idea, part 1: stop it from spreading.
+q1: c
+
+# q2. Writing a list of phone numbers, before anything happens. Which step?
+#    a) prepare   b) detect   c) contain   d) remove the cause   e) recover   f) learn
+#hint q2: The idea, part 1.
+q2: a
+
+# q3. Putting clean files back from the backup. Which step?
+#    a) prepare   b) detect   c) contain   d) remove the cause   e) recover   f) learn
+#hint q3: The idea, part 1: back to work.
+q3: e
+
+# q4. Deleting the attacker's extra account, and installing the missing update. Which step?
+#    a) prepare   b) detect   c) contain   d) remove the cause   e) recover   f) learn
+#hint q4: The idea, part 1: how did they get in, and how would they come back?
+q4: d
+
+# q5. A meeting two weeks later: what do we change? Which step?
+#    a) prepare   b) detect   c) contain   d) remove the cause   e) recover   f) learn
+#hint q5: The idea, part 1.
+q5: f
+
+# q6. Read incident.txt. At what time did Mia report it? (like 09:30)
+#hint q6: Look for the line where Mia calls.
+q6: 09:14 | 9:14
+
+# q7. When was the laptop taken off the network? (like 09:30)
+#hint q7: Look for the containment.
+q7: 09:21 | 9:21
+
+# q8. How many minutes were between the click and the report?
+#hint q8: Subtract the two times.
+q8: 8 | 8 minutes | eight
+
+# q9. Somebody wants to wipe and reinstall the laptop at 09:25. Why is it better to wait?
+#    a) it's too much work   b) wiping destroys the traces that show what happened   c) laptops don't like it
+#hint q9: The idea, part 2: evidence.
+q9: b
+
+# q10. In a timeline you write "09:06 Mia opened the link". Why not "Mia stupidly opened the link"?
+#    a) it's too long   b) a report has facts, and people who get blamed stop reporting
+#hint q10: The idea, part 2.
+q10: b

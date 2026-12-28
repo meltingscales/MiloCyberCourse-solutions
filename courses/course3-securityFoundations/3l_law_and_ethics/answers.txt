@@ -1,0 +1,40 @@
+# 3l: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3l
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You see that a shop's website has an old, weak version. May you test whether you can get in, to help them?
+#    a) yes, if you mean well   b) yes, if you don't break anything   c) no: not without their written permission
+#hint q1: The idea, part 1: good intentions aren't permission.
+q1: c
+
+# q2. Read scope.txt. May you test  shop.harborbikes.example ? (yes or no)
+#hint q2: Look at the list 'in scope'.
+q2: yes
+
+# q3. May you test  mail.harborbikes.example ? (yes or no)
+#hint q3: Another company runs it. Look at 'out of scope'.
+q3: no
+
+# q4. It's Saturday 14:00. May you test now? (yes or no)
+#hint q4: Look at the hours.
+q4: no
+
+# q5. During the test you find a file with customers' addresses. What do you do?
+#    a) stop there, don't copy it, and tell the contact person   b) download it as proof   c) show it to a friend
+#hint q5: The scope says what to do with personal data.
+q5: a
+
+# q6. You find a hole in a website by accident, as a normal visitor. What is the right thing to do?
+#    a) post it online   b) tell the owner privately, and give them time to fix it   c) ask money first
+#hint q6: The idea, part 3: responsible disclosure.
+q6: b
+
+# q7. As an administrator you *can* read everybody's email. May you?
+#    a) yes: you have the rights   b) only on Fridays   c) only when the job and the rules call for it
+#hint q7: Can isn't may.
+q7: c
+
+# q8. Where may you practice attacks?
+#    a) on your neighbor's Wi-Fi   b) on your own machines, or labs made for it   c) on any site without a password
+#hint q8: The idea, part 2.
+q8: b

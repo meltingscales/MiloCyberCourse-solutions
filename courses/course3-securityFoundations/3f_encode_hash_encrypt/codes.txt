@@ -1,0 +1,7 @@
+1. Encoded (Base64):
+
+VGhlIGNvZGUgd29yZCBpcyBsaWdodGhvdXNlLg==
+
+2. Encrypted. The key is   harbor
+
+413f68d99d0fbfd94bfa9d2c8d63f2b36f37acf08b0e0978b01aac20e1f9bf21

@@ -1,0 +1,13 @@
+(Made up for this course: no real people, companies or messages.)
+
+Accounts of a small company, and what they can do
+
+account           job                               can do                                  notes
+---------------   -------------------------------   -------------------------------------   ----------------------------
+ruth              looks after all computers         administrator on all computers          uses a second, normal account
+                                                                                            for email
+leo               makes the social media posts      administrator on all computers          "was easier at the time"
+sara              sales                             read and change customers               left the company in March
+yusuf             sales                             read and change customers
+backup program    copies all files every night      read all files, write to the backups
+newsletter tool   sends one email a month           read and delete all customers

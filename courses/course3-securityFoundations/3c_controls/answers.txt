@@ -1,0 +1,41 @@
+# 3c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A lock on the door. Its main job:
+#    a) prevents   b) detects   c) helps you recover
+#hint q1: The idea, part 1: before, during or after?
+q1: a
+
+# q2. An alarm that goes off when a door opens at night. Its main job:
+#    a) prevents   b) detects   c) helps you recover
+#hint q2: The idea, part 1: it doesn't stop anybody. What does it do?
+q2: b
+
+# q3. A copy of all files on another disk. Its main job:
+#    a) prevents   b) detects   c) helps you recover
+#hint q3: The idea, part 1: when is it useful?
+q3: c
+
+# q4. A list of all logins that somebody checks every morning. Its main job:
+#    a) prevents   b) detects   c) helps you recover
+#hint q4: The idea, part 1: it shows what happened.
+q4: b
+
+# q5. Read office.txt. Which port is open to the whole internet, although only the staff use it? Write the number.
+#hint q5: Look for the line that says who uses it, and compare it with who can reach it.
+q5: 3389
+
+# q6. Still in office.txt: which program should be removed, because nobody uses it anymore? Write its name.
+#hint q6: Look at the last column.
+q6: old photo gallery | photo gallery | the old photo gallery
+
+# q7. What does removing it do?
+#    a) it makes the attack surface smaller   b) it makes the backups better   c) nothing, since nobody used it
+#hint q7: The idea, part 2: nobody uses it, but an attacker still can.
+q7: a
+
+# q8. An old machine can't be updated anymore, and the factory can't do without it. What is a good mitigation?
+#    a) ignore it   b) put it on its own network, where hardly anything can reach it   c) write its password on it
+#hint q8: You can't remove the weak spot, so make it harder to reach (2c).
+q8: b

@@ -1,0 +1,15 @@
+(Made up for this course: no real people, companies or messages.)
+
+Two weeks later. The log of the webshop computer. The shop's own address is 192.0.2.10.
+
+2026-11-20 17:55:10  login ok      user=shop   from=192.0.2.10
+2026-11-20 18:04:41  logout        user=shop
+2026-11-20 23:38:02  login failed  user=admin  from=198.51.100.23
+2026-11-20 23:38:04  login failed  user=admin  from=198.51.100.23
+2026-11-20 23:39:15  login failed  user=shop   from=198.51.100.23
+2026-11-20 23:39:17  login failed  user=shop   from=198.51.100.23
+2026-11-20 23:40:20  login failed  user=shop   from=198.51.100.23
+2026-11-20 23:40:58  login failed  user=shop   from=198.51.100.23
+2026-11-20 23:41:07  login ok      user=shop   from=198.51.100.23
+2026-11-20 23:44:30  file read     user=shop   file=customers.csv
+2026-11-20 23:47:12  user added    user=shop   new=helpdesk1

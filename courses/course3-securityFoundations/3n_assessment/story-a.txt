@@ -1,0 +1,11 @@
+(Made up for this course: no real people, companies or messages.)
+
+An ordinary Wednesday. Office computers have addresses that start with 10.30.1.
+
+2026-11-25 08:32:15  login ok      user=nora   from=10.30.1.12
+2026-11-25 09:02:40  login ok      user=ben    from=10.30.1.15
+2026-11-25 10:12:08  mail opened   user=nora   subject="Your mailbox is full, log in to keep it"
+2026-11-25 10:12:51  web page      user=nora   https://mailbox-login.example/
+2026-11-25 10:31:19  login ok      user=nora   from=203.0.113.140
+2026-11-25 10:33:02  file read     user=nora   file=payroll.xlsx
+2026-11-25 10:36:55  file read     user=ben    file=stock.xlsx

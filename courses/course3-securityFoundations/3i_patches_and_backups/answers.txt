@@ -1,0 +1,40 @@
+# 3i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read updates.txt. Which update goes first? Write its letter.
+#hint q1: Which hole is being used by attackers right now, on a machine they can reach?
+q1: c
+
+# q2. Which one can wait the longest? Write its letter.
+#hint q2: Does it fix a security hole at all?
+q2: d
+
+# q3. Why do many attacks come right AFTER an update is published?
+#    a) the update shows attackers where the hole is, and many people wait   b) updates contain viruses   c) that's a coincidence
+#hint q3: The idea, part 1.
+q3: a
+
+# q4. The 3-2-1 rule: how many copies should be somewhere else (another building, or the cloud)?
+#hint q4: 3 copies, 2 kinds of storage, and ...
+q4: 1 | one | at least 1 | at least one
+
+# q5. The backup disk is always plugged in. Ransomware hits the PC. What happens to the backup?
+#    a) nothing: it's a backup   b) it will probably be encrypted too   c) it becomes faster
+#hint q5: The PC can write to it, so the malware can too.
+q5: b
+
+# q6. You delete a photo by accident. Your folder syncs to the cloud right away. Is the synced copy a real backup?
+#    a) yes, always   b) no: the deletion is synced too, unless the service keeps old versions
+#hint q6: The idea, part 2.
+q6: b
+
+# q7. How do you know that a backup works?
+#    a) the program says 100%   b) the disk is nearly full   c) you restore a file from it, and open it
+#hint q7: The idea, part 2: test it before you need it.
+q7: c
+
+# q8. Which part of CIA does a backup protect most?
+#    a) confidentiality   b) integrity   c) availability
+#hint q8: 3a: can you still use your files after something went wrong?
+q8: c

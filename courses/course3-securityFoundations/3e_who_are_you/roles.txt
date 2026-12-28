@@ -1,0 +1,16 @@
+(Made up for this course: no real people, companies or messages.)
+
+What each role may do with invoices
+
+role       read   change   delete
+--------   ----   ------   ------
+Sales      yes    no       no
+Finance    yes    yes      no
+Admin      yes    yes      yes
+
+Who has which role
+
+Kim     Sales
+Omar    Sales
+Pia     Finance
+Ruth    Admin

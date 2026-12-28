@@ -1,0 +1,12 @@
+(Made up for this course: no real people, companies or messages.)
+
+Notes about the computers
+* PC-07 (reception): an important security update has been waiting for 60 days
+* FS01 (file server): up to date. A backup disk is always plugged in. Every Sunday, a second backup goes to the cloud, where old versions can't be changed
+* the machines in the workshop: old, on their own network, which the office network can't reach
+
+2026-11-26 13:02:11  PC-07   a program that came in through the missing update starts
+2026-11-26 13:04:38  PC-07   all files encrypted
+2026-11-26 13:09:20  PC-07   connects to the shared folders on FS01
+2026-11-26 13:15:47  FS01    shared folders encrypted, and the backup disk too
+2026-11-26 13:20:05  PC-07   tries to connect to the workshop: no answer

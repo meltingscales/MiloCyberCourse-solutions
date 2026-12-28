@@ -1,0 +1,35 @@
+# 3d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read access.txt. Who has admin rights without needing them for the job? Write the first name.
+#hint q1: Compare the column 'can do' with the column 'job'.
+q1: leo
+
+# q2. Whose account should have been switched off? Write the first name.
+#hint q2: Read the notes.
+q2: sara
+
+# q3. Which program has more rights than it needs? Write its name.
+#hint q3: Programs have accounts too. What does each one do, and what can it do?
+q3: newsletter tool | the newsletter tool | newsletter
+
+# q4. Malware runs on the PC of someone with a normal account. What can it do?
+#    a) everything on the network   b) nothing at all   c) what that person can do
+#hint q4: 0e: a program gets the rights of whoever starts it.
+q4: c
+
+# q5. "Defense in depth" means:
+#    a) one very strong lock   b) several different layers, so that one failure isn't a disaster   c) a server in the basement
+#hint q5: The idea, part 2.
+q5: b
+
+# q6. A bad attachment gets past the mail filter. Which layer could still stop it?
+#    a) none: it's too late   b) only a new mail filter   c) the person who doesn't open it, or a normal account that can't install it
+#hint q6: The idea, part 2: look at the next layers in the picture.
+q6: c
+
+# q7. Two locks on one door, and both open with the same key. Is that good defense in depth?
+#    a) no: one stolen key opens both   b) yes: two is more than one
+#hint q7: Layers should fail for different reasons.
+q7: a

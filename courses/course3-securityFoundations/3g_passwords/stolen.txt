@@ -1,0 +1,6 @@
+# Made up. A careless website stored its passwords as plain SHA-256 hashes, without a salt.
+adam 8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92
+bea a941a4c4fd0c01cddef61b8be963bf4c1e2b0811c037ce3f1835fddf6ef6c223
+carl 6382deaf1f5dc6e792b76db4a4a7bf2ba468884e000b25e7928e621e27fb23cb
+dina a941a4c4fd0c01cddef61b8be963bf4c1e2b0811c037ce3f1835fddf6ef6c223
+ines 27b9b8697a2bd90d8b17547f220755dd9b777a43dac6d7de2fc1b730f215d740

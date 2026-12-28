@@ -1,0 +1,59 @@
+# 3m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3m
+# Multiple choice: write just the letter, like  q1: b
+
+# p1. Read company.txt. Which port should be closed to the internet first? Write the number.
+#hint p1: 3c: who uses it, and who can reach it?
+p1: 3389
+
+# p2. Everybody at the shop is administrator. Which idea does that break?
+#    a) integrity   b) least privilege   c) encoding
+#hint p2: 3d, part 1.
+p2: b
+
+# p3. All twelve people log in as "shop". What can the log not tell you?
+#    a) what time it was   b) which file was opened   c) who did it
+#hint p3: 3j: who, what, when, from where.
+p3: c
+
+# p4. Ransomware hits the webshop computer. What happens to the backup?
+#    a) it's safe   b) it's probably lost as well   c) it updates itself
+#hint p4: 3i: where is the backup disk?
+p4: b
+
+# p5. What is missing in how the shop stores its customers' passwords?
+#    a) a salt and slow hashing   b) Base64   c) a longer file name
+#hint p5: 3g, part 1.
+p5: a
+
+# p6. Calculate the scores in company.txt. Which risk is the highest? Write its id, like r1.
+#hint p6: 3b: likelihood x impact.
+p6: r3
+
+# p7. The shop has money for one thing this month. Which one makes the highest risk smaller?
+#    a) a new logo   b) a second camera at the front door   c) a new computer with a system that still gets updates
+#hint p7: Look at what the highest risk is about.
+p7: c
+
+# p8. Read incident-log.txt. At what time did the attacker get in? (like 21:05)
+#hint p8: 3j: the first login that works, after the failed ones.
+p8: 23:41
+
+# p9. From which address?
+#hint p9: The same line.
+p9: 198.51.100.23
+
+# p10. It's 23:50, and you're the first to see this log. What do you do FIRST?
+#    a) reinstall the computer   b) take the computer off the network, and call the owner   c) wait until Monday   d) write the report
+#hint p10: 3k: contain first.
+p10: b
+
+# p11. Which part of CIA is broken when the attacker reads customers.csv?
+#    a) confidentiality   b) integrity   c) availability
+#hint p11: 3a.
+p11: a
+
+# p12. Would MFA have stopped this attack?
+#    a) no: MFA only helps against viruses   b) most likely: a guessed password alone wouldn't be enough
+#hint p12: 3g, part 3.
+p12: b

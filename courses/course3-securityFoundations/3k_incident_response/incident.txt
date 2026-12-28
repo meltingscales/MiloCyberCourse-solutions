@@ -1,0 +1,13 @@
+(Made up for this course: no real people, companies or messages.)
+
+Notes from Tuesday morning, in the order they happened
+
+09:06  Mia opens a link in an email, and types her password on the page behind it
+09:11  Mia's mailbox sends the same email to 40 colleagues, by itself
+09:14  Mia calls the helpdesk: "I think I did something wrong"
+09:17  The helpdesk switches off Mia's account, and ends all its sessions
+09:21  Mia's laptop is taken off the network. It stays on
+09:30  A message to all staff: don't open the email "Shared document", and report it if you did
+10:05  Two more people report that they typed their password. Their accounts are switched off too
+11:40  All three have a new password, and MFA. A forwarding rule that the attacker made in Mia's mailbox is removed
+13:00  Everybody is back at work

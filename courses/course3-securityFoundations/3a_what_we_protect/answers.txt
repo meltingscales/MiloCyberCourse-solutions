@@ -1,0 +1,38 @@
+# 3a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A customer list is posted on a public forum. Which part of CIA is broken?
+#    a) confidentiality   b) integrity   c) availability
+#hint q1: The idea, part 2: who could read it?
+q1: a
+
+# q2. A webshop is flooded with requests, and no customer can open it. Which part?
+#    a) confidentiality   b) integrity   c) availability
+#hint q2: The idea, part 2: can the people who need it use it?
+q2: c
+
+# q3. Somebody changes the bank account number on an invoice before it's paid. Which part?
+#    a) confidentiality   b) integrity   c) availability
+#hint q3: The idea, part 2: is the data still right?
+q3: b
+
+# q4. A water pipe breaks above the server room, and the file server is off for two days. Which part?
+#    a) confidentiality   b) integrity   c) availability
+#hint q4: The idea, part 2. It doesn't have to be an attack.
+q4: c
+
+# q5. Ransomware locks all files, and the attacker also threatens to publish them. Which TWO parts of CIA suffer most?
+#    a) confidentiality and availability   b) only integrity   c) only availability
+#hint q5: Two harms: you can't use your files, and strangers can read them.
+q5: a
+
+# q6. Which one is an asset?
+#    a) a burglar   b) an unlocked window   c) the list of customers   d) the chance of rain
+#hint q6: The idea, part 1: something worth protecting.
+q6: c
+
+# q7. For which of these does availability matter most?
+#    a) an old holiday photo   b) the emergency phone line of a hospital   c) a public press release from 2015
+#hint q7: Ask for each one: what if it's gone for an hour?
+q7: b

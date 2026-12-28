@@ -1,0 +1,95 @@
+# 3n: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3n
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A student changes a grade in the school's system. Which part of CIA is broken?
+#    a) confidentiality   b) integrity   c) availability
+#hint q1: 3a: is the data still right?
+q1: b
+
+# q2. A website is down on the busiest day of the year. Which part?
+#    a) confidentiality   b) integrity   c) availability
+#hint q2: 3a: can people use it?
+q2: c
+
+# q3. A group that steals card numbers from webshops is:
+#    a) a threat   b) a vulnerability   c) an asset   d) a control
+#hint q3: 3b: who could cause harm?
+q3: a
+
+# q4. Risk A: likelihood 5, impact 2. Risk B: likelihood 3, impact 3. Which is higher? (a or b)
+#hint q4: 3b: multiply the two numbers.
+q4: a
+
+# q5. A spare laptop in the cupboard, ready to use:
+#    a) prevents   b) detects   c) helps you recover
+#hint q5: 3c: when is it useful?
+q5: c
+
+# q6. A server listens on five ports, and only one is needed. What do you do?
+#    a) open five more   b) nothing: more is better   c) close the other four
+#hint q6: 3c: a smaller attack surface.
+q6: c
+
+# q7. The firewall fails, but the malware still can't install itself, because the user isn't administrator. What is that called?
+#    a) defense in depth   b) phishing   c) availability
+#hint q7: 3d: another layer catches it.
+q7: a
+
+# q8. Your badge opens the front door, but not the server room. Authentication or authorization?
+#hint q8: 3e: what may you do?
+q8: authorization
+
+# q9. Which one needs the right key to get the text back?
+#    a) hashing   b) encryption   c) encoding
+#hint q9: 3f: the table.
+q9: b
+
+# q10. Two files have the same SHA-256 hash. What do you know?
+#    a) they have the same name   b) their contents are the same   c) they're both safe
+#hint q10: 3f: it says the same, not safe.
+q10: b
+
+# q11. A shop's stolen password table has slow, salted hashes. Your password there was  summer2026 . Are you safe?
+#    a) yes, it's hashed   b) no: a common password is still guessed, only slower   c) yes, because of the salt
+#hint q11: 3g: guessing starts with the common ones.
+q11: b
+
+# q12. What helps most when a password was stolen on another site?
+#    a) you used a different one here   b) you used capitals   c) you changed your username
+#hint q12: 3g: attackers try stolen passwords everywhere.
+q12: a
+
+# q13. Your "bank" calls and asks for the code on your phone. What do you do?
+#    a) read it out   b) hang up, and call the number on your bank card   c) give half of it
+#hint q13: 3h: use a way that the caller doesn't control.
+q13: b
+
+# q14. Which update do you install first?
+#    a) new emoji in the chat program   b) a hole in the web server that attackers already use   c) a faster start screen
+#hint q14: 3i: is it being used, and can they reach it?
+q14: b
+
+# q15. Why do computers in a company need the same, right time?
+#    a) to put the lines of different logs in the right order   b) it looks better   c) for the lunch break
+#hint q15: 3j: a timeline needs one clock.
+q15: a
+
+# q16. After an incident, the attacker's extra account still exists. Which step was forgotten?
+#    a) prepare   b) detect   c) remove the cause
+#hint q16: 3k: they can simply come back.
+q16: c
+
+# q17. You have written permission to test server A. You notice that server B looks weak too. What do you do?
+#    a) test it as well   b) leave it alone, and mention it to your contact person   c) test it, but carefully
+#hint q17: 3l: stay in scope.
+q17: b
+
+# q18. Which port does HTTPS normally use?
+#hint q18: 2e: 80 for HTTP, and ...
+q18: 443 | port 443
+
+# q19. A program starts when you double-click it. What gives it its rights?
+#    a) its size   b) the folder it's in   c) the account that started it
+#hint q19: 0e: it runs as you.
+q19: c

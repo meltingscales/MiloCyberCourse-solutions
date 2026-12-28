@@ -1,0 +1,40 @@
+# 3e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You type your password to open your laptop. Authentication or authorization?
+#hint q1: The idea, part 1: does it ask who you are, or what you may do?
+q1: authentication
+
+# q2. You're logged in, but you can't open the folder Salaries. Authentication or authorization?
+#hint q2: The idea, part 1: the computer knows who you are already.
+q2: authorization
+
+# q3. At the airport: which one is showing your passport?
+#    a) authentication   b) authorization
+#hint q3: It proves who you are.
+q3: a
+
+# q4. And which one is the boarding pass, which lets you onto one flight?
+#    a) authentication   b) authorization
+#hint q4: It says what you may do.
+q4: b
+
+# q5. Which HTTP status code fits "I know who you are, but you may not see this"?
+#    a) 401   b) 403   c) 404   d) 500
+#hint q5: The idea, part 2: 401 is about who, 403 is about may.
+q5: b
+
+# q6. Read roles.txt. May Kim change an invoice? (yes or no)
+#hint q6: First find Kim's role, then what that role may do.
+q6: no
+
+# q7. Still in roles.txt: Omar moves from Sales to Finance. What is the right change?
+#    a) give Omar the role Finance as well   b) give Omar a new account   c) give Omar the role Finance, and take Sales away
+#hint q7: Least privilege (3d): only what the job needs now.
+q7: c
+
+# q8. On a website you see your order at  /order/1001 . You change the address to  /order/1002  and see somebody else's order. What did the website forget?
+#    a) authentication   b) encryption   c) authorization
+#hint q8: It knows who you are. What didn't it check?
+q8: c

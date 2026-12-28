@@ -1,0 +1,46 @@
+# 3g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 3g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Run  py crypto_lab.py guess . How many of the five passwords are found?
+#hint q1: Count the lines with a password.
+q1: 4 | four
+
+# q2. Whose password isn't found? Write the name.
+#hint q2: The line that says: not found.
+q2: ines
+
+# q3. Two people have the same hash in stolen.txt. What does that tell a thief?
+#    a) nothing   b) they have the same password   c) one of the hashes is broken
+#hint q3: The same text always gives the same hash (3f).
+q3: b
+
+# q4. What makes those two hashes different, even with the same password?
+#    a) a salt   b) a longer username   c) Base64
+#hint q4: The idea, part 1.
+q4: a
+
+# q5. Why should hashing a password be slow?
+#    a) it isn't: that's a mistake   b) so that the server can rest   c) you notice nothing, but someone who tries billions of guesses does
+#hint q5: The idea, part 1.
+q5: c
+
+# q6. Which of these is MFA (two different kinds of proof)?
+#    a) a password and a PIN   b) a password and a code from an app on your phone   c) two passwords
+#hint q6: The idea, part 3: know, have, are.
+q6: b
+
+# q7. Your phone suddenly asks "Do you want to log in?", and you aren't logging in. What do you do?
+#    a) approve it, so it stops   b) ignore it and forget it   c) deny it, change that password, and report it
+#hint q7: Somebody already has your password.
+q7: c
+
+# q8. What is the best way to have a different, long password for every site?
+#    a) a password manager   b) one good password with the site's name after it   c) a note on the desk
+#hint q8: The idea, part 2.
+q8: a
+
+# q9. A website emails you your own old password when you click "forgot password". What does that prove?
+#    a) it stores passwords so that they can be read back   b) it's very helpful   c) it uses a salt
+#hint q9: A hash can't be turned back. So how did they do it?
+q9: a

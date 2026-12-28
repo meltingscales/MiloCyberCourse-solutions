@@ -1,0 +1,6 @@
+id,risk,likelihood,impact
+r1,Laptop stolen from a car,2,3
+r2,Someone falls for a phishing mail,5,3
+r3,Coffee spilled on a keyboard,4,1
+r4,Webshop hacked through an old plugin,4,5
+r5,Fire in the office,1,5

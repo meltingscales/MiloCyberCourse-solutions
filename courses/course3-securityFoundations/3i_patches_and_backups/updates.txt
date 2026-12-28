@@ -1,0 +1,11 @@
+(Made up for this course: no real people, companies or messages.)
+
+Five updates are waiting. You can install one at a time.
+
+    for                      what it fixes                                   used by attackers?   who can reach the machine?
+--  -----------------------  ----------------------------------------------  -------------------  --------------------------
+a   the office printer       a serious security hole                         not seen yet         the office only
+b   the text editor          a small security hole                           not seen yet         one PC
+c   the web server           a serious security hole                         yes, since Tuesday   the whole internet
+d   the music player         new colors                                      no security fix      one PC
+e   the laptops (Windows)    several security holes                          not seen yet         they go everywhere

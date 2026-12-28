@@ -1,0 +1,21 @@
+(Made up for this course: no real people, companies or messages.)
+
+The log of the file server FS01. Office computers have addresses that start with 10.20.5.
+
+2026-11-03 08:01:12  login ok      user=mia    from=10.20.5.31
+2026-11-03 08:03:40  login failed  user=tom    from=10.20.5.32
+2026-11-03 08:03:52  login ok      user=tom    from=10.20.5.32
+2026-11-03 08:15:09  file read     user=mia    file=invoices-october.xlsx
+2026-11-03 12:31:47  file changed  user=tom    file=price-list.xlsx
+2026-11-03 17:02:20  logout        user=mia
+2026-11-03 17:10:05  logout        user=tom
+2026-11-03 22:47:03  login failed  user=admin  from=203.0.113.77
+2026-11-03 22:47:05  login failed  user=admin  from=203.0.113.77
+2026-11-03 22:47:31  login failed  user=tom    from=203.0.113.77
+2026-11-03 22:47:33  login failed  user=tom    from=203.0.113.77
+2026-11-03 22:47:36  login failed  user=tom    from=203.0.113.77
+2026-11-03 22:47:38  login failed  user=tom    from=203.0.113.77
+2026-11-03 22:47:41  login ok      user=tom    from=203.0.113.77
+2026-11-03 22:51:02  user added    user=tom    new=support2
+2026-11-03 22:53:44  file read     user=tom    file=customers.xlsx
+2026-11-03 22:58:20  log cleared   user=tom
