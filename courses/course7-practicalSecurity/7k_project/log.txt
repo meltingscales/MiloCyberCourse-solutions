@@ -1,0 +1,20 @@
+(Made up for this course: no real people, companies or messages.)
+
+All times are UTC. Office computers have addresses that start with 10.20.5.
+
+THE WEB FILTER OF THE OFFICE
+2026-12-14 09:52:07  pia     10.20.5.33  GET   mail.harborbikes.example.harborbikes-mail.example/login   200
+2026-12-14 09:52:49  pia     10.20.5.33  POST  mail.harborbikes.example.harborbikes-mail.example/login   302
+
+THE FILE SERVER FS01
+2026-12-14 08:02:18  login ok       user=pia    from=10.20.5.33
+2026-12-14 08:05:44  login ok       user=tom    from=10.20.5.32
+2026-12-14 10:07:31  login ok       user=pia    from=203.0.113.88
+2026-12-14 10:09:02  access denied  user=pia    file=S:\Salaries\2026.xlsx
+2026-12-14 10:11:26  file read      user=pia    file=S:\Finance\customers-unpaid.xlsx
+2026-12-14 10:16:50  file changed   user=pia    file=S:\Templates\invoice.docx
+2026-12-14 10:18:03  logout         user=pia    from=203.0.113.88
+2026-12-14 13:30:12  file read      user=tom    file=S:\Templates\invoice.docx
+2026-12-14 13:34:55  mail sent      user=tom    to=info@bay-cycling.example  attachment=invoice-2291.pdf
+2026-12-14 14:02:20  mail sent      user=tom    to=club@northshore.example   attachment=invoice-2292.pdf
+2026-12-15 08:20:41  phone note     tom: "Bay Cycling asks why our bank account number is new"

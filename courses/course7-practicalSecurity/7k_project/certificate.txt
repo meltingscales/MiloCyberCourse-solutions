@@ -1,0 +1,8 @@
+(Made up for this course: no real people, companies or messages.)
+
+The certificate of the page behind the link, as the browser showed it on 14 December 2026.
+
+Issued to:    mail.harborbikes.example.harborbikes-mail.example
+Issued by:    Northwind Trust CA 2
+Valid from:   13 December 2026
+Valid until:  13 March 2027

@@ -1,0 +1,47 @@
+# 7d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read certificates.txt. What is wrong with certificate 1?
+#    a) it has expired   b) it's for another name   c) it signed itself   d) nothing
+#hint q1: Name, dates, issuer: check all three.
+q1: d
+
+# q2. Certificate 2?
+#    a) it's for another name   b) nothing   c) it signed itself   d) it has expired
+#hint q2: Compare the last date with today, 8 December 2026.
+q2: d
+
+# q3. Certificate 3?
+#    a) nothing   b) it signed itself   c) it's for another name   d) it has expired
+#hint q3: Compare the address with "Issued to".
+q3: c
+
+# q4. Certificate 4?
+#    a) it has expired   b) nothing   c) it signed itself   d) it isn't valid yet
+#hint q4: Who issued it?
+q4: c
+
+# q5. Certificate 5 has no mistakes at all. Is the site honest?
+#    a) no: a certificate that's one day old is always false   b) you can't tell: the certificate only proves the name, and the name isn't the bank's   c) yes: the certificate is fine
+#hint q5: The idea, part 3.
+q5: b
+
+# q6. What is remarkable about the date of certificate 5?
+#    a) it's valid for ten years   b) it has expired   c) it was made yesterday: false sites are often brand new
+#hint q6: Compare "Valid from" with today.
+q6: c
+
+# q7. Which two problems could both make your browser warn about EVERY website?
+#    a) your computer's clock is wrong, or something in between replaces the certificates   b) you have too many tabs, or an old mouse   c) your screen is too small, or the Wi-Fi is slow
+#hint q7: The idea, part 2: all sites at once means that the problem is on your side.
+q7: a
+
+# q8. A customer gets a warning on your own web shop: expired. What do you tell them?
+#    a) use another browser   b) just click on Continue   c) don't continue. We'll replace the certificate today
+#hint q8: If you teach people to click warnings away, what will they do on a false site?
+q8: c
+
+# q9. For how many days does certificate 1 still work? Count from today, 8 December, up to and including 31 December.
+#hint q9: 8 to 31 December, both included.
+q9: 24

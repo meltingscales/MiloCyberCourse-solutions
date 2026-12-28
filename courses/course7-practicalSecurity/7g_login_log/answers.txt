@@ -1,0 +1,50 @@
+# 7g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many lines of logins.csv say that a login failed?
+#hint q1: Count the lines with the word failed. Filter in the spreadsheet, or use Select-String.
+q1: 165
+
+# q2. Which account has the most failed logins?
+#hint q2: Count per account.
+q2: backup
+
+# q3. Is that one an attack?
+#    a) yes: so many failures are always an attack   b) no: it's a program in the office that still uses an old password, once every hour   c) yes: it comes from another country
+#hint q3: Look at the reason, at the address, and at the time between two lines.
+q3: b
+
+# q4. Which account was attacked by guessing many passwords, very fast?
+#hint q4: Look at the addresses that don't start with 10.20.5.
+q4: admin
+
+# q5. How many guesses were there on that account?
+#hint q5: Filter on that account.
+q5: 64
+
+# q6. From which address did they come?
+#hint q6: The last column.
+q6: 203.0.113.50
+
+# q7. On Wednesday evening, somebody tried one password on every account. From which address?
+#hint q7: 9 December, after 21:00.
+q7: 198.51.100.23
+
+# q8. Which account did they get into?
+#hint q8: The one line with ok from that address.
+q8: lena
+
+# q9. At what time was that? (Like 21:05:10.)
+#hint q9: The same line.
+q9: 22:18:16 | 22:18:16 | 22:18:16Z
+
+# q10. Why did no alarm go off for that second attack?
+#    a) it was too fast to see   b) the attacker was in the office   c) every account failed only once, and that looks like a typo
+#hint q10: Compare it with somebody who makes a typo in the morning.
+q10: c
+
+# q11. What do you do first about the account in q8?
+#    a) wait and see what happens   b) block it, or reset its password and end its sessions   c) delete the log
+#hint q11: 3k: contain.
+q11: b

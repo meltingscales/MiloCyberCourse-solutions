@@ -1,0 +1,48 @@
+# 7l: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7l
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. Read logins-b.csv. How many logins failed in all?
+#hint c1: 7g: filter on failed, and count.
+c1: 62
+
+# c2. Which account has the most failed logins?
+#hint c2: 7g: count per account.
+c2: root
+
+# c3. From which address did those come?
+#hint c3: 7g: look at the last column.
+c3: 198.51.100.200
+
+# c4. Did that attacker get in? (yes or no)
+#hint c4: 7g: is there a line with ok from that address?
+c4: no
+
+# c5. Another address tried many accounts, once each. Which address?
+#hint c5: 7g: filter on addresses that don't start with 10.20.5.
+c5: 203.0.113.31
+
+# c6. Which account did it get into?
+#hint c6: 7g: the line with ok from that address.
+c6: omar
+
+# c7. At what time? (Like 19:05:30.)
+#hint c7: 7g: the same line.
+c7: 20:21:28 | 20:21:28 | 20:21:28Z
+
+# c8. Read hashes-{letter}.txt. Which file was changed?
+#hint c8: 7e: the same name, with another hash.
+c8: login.html
+
+# c9. Which file is new?
+#hint c9: 7e: it isn't in the first list.
+c9: cache.php
+
+# c10. A link in a message: https://parts-pedals.example.order-status.example/track?site=parts-pedals.example
+#  Which registered name does it really go to?
+#hint c10: 7a: find the host first, then read it from the right.
+c10: order-status.example
+
+# c11. The office is on UTC + 1 hour. Something happened at 09:47:05 office time. What time is that in UTC?
+#hint c11: 7j: take the hour away.
+c11: 08:47:05 | 8:47:05 | 08:47:05Z

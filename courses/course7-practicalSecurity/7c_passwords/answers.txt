@@ -1,0 +1,48 @@
+# 7c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many different passwords of 8 small letters are there? Use the guess command (8 places, 26 possibilities).
+#hint q1: py desk.py guess 8 26
+q1: 208827064576 | 208,827,064,576
+
+# q2. Which of these has more possibilities, if both are random?
+#    a) 12 small letters   b) 8 characters of every kind (95 possibilities each)
+#hint q2: Compare: guess 12 26 and guess 8 95.
+q2: a
+
+# q3. Five random words from a list of 7776 words: how many digits does the number of possibilities have?
+#hint q3: py desk.py guess 5 7776, then count the digits without the commas.
+q3: 20
+
+# q4. "Winter2026!" has 11 characters, with a capital, digits and a sign. Is it strong?
+#    a) yes: it has more than 8 characters   b) no: a season, a year and a sign are among the first things that attackers try   c) yes: it has all four kinds of characters
+#hint q4: The idea, part 2: is it random?
+q4: b
+
+# q5. Read accounts.txt. Which person's password would be guessed first? Write the name.
+#hint q5: Which one is on every list of common passwords (3g)?
+q5: sam
+
+# q6. Which person uses the same password for two accounts?
+#hint q6: Look for the same text twice.
+q6: tom
+
+# q7. Why is that a problem, even with a strong password?
+#    a) it isn't a problem   b) if one website leaks it, the attacker tries it on the other one too   c) the two websites will notice each other
+#hint q7: The idea, part 3.
+q7: b
+
+# q8. Whose password is the strongest? Write the name.
+#hint q8: Long, and chosen by chance.
+q8: mia
+
+# q9. A company makes everybody choose a new password every month. What usually happens?
+#    a) nobody can ever break in   b) people choose weaker ones, like Harbor01, Harbor02, Harbor03   c) passwords get longer every month
+#hint q9: The idea, part 4.
+q9: b
+
+# q10. What helps most when a password has leaked anyway?
+#    a) a second factor (MFA)   b) a longer user name   c) a capital letter
+#hint q10: 3g: something you have.
+q10: a

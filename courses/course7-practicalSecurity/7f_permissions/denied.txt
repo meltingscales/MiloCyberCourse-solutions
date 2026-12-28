@@ -1,0 +1,9 @@
+(Made up for this course: no real people, companies or messages.)
+
+From the logs of the file server and the web shop, 9 December 2026.
+
+n1   09:02:11  tom    login failed: wrong password
+n2   09:14:30  sam    open S:\Salaries\2026.xlsx: access denied
+n3   10:20:05  -      GET /orders            401 Unauthorized
+n4   10:21:40  mia    GET /admin/users       403 Forbidden
+n5   11:05:52  kim    login failed: the code from the phone was not right

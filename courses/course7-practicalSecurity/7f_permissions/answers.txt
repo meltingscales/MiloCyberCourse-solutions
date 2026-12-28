@@ -1,0 +1,53 @@
+# 7f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read permissions.txt. Which folder can everybody change? Write only its last name, like Finance.
+#hint q1: Look for Everyone with a letter that allows changes.
+q1: Templates
+
+# q2. Can tom open the files in S:\Finance? (yes or no)
+#hint q2: Which groups is tom in? Are they on the list of that folder?
+q2: no
+
+# q3. Can ruth change a file in S:\Finance? (yes or no)
+#hint q3: Directors have RX there. What does that allow?
+q3: no
+
+# q4. kim is in Workshop (M) and in Trainees (DENY W). Can kim change a file in S:\Workshop? (yes or no)
+#hint q4: What wins, when one rule allows and another one denies?
+q4: no
+
+# q5. Which person has a right that isn't needed any more?
+#hint q5: Read the notes at the end.
+q5: lena
+
+# q6. What is the best way to fix q1?
+#    a) delete the folder   b) give everybody full control, so that it's fair   c) take the right to change away from Everyone, and give it to a small group that needs it
+#hint q6: 3d: least privilege.
+q6: c
+
+# q7. Read denied.txt. Line n1: which question went wrong?
+#    a) who are you? (authentication)   b) what may you do? (authorization)
+#hint q7: 3e. Did the login work?
+q7: a
+
+# q8. Line n2?
+#    a) who are you? (authentication)   b) what may you do? (authorization)
+#hint q8: Sam is logged in already.
+q8: b
+
+# q9. Line n3: the answer is 401.
+#    a) what may you do? (authorization)   b) who are you? (authentication)
+#hint q9: Is there a name in the line?
+q9: b
+
+# q10. Line n4: the answer is 403.
+#    a) who are you? (authentication)   b) what may you do? (authorization)
+#hint q10: The server knows that it's mia.
+q10: b
+
+# q11. Line n5?
+#    a) who are you? (authentication)   b) what may you do? (authorization)
+#hint q11: Which step of logging in is that code?
+q11: a

@@ -1,0 +1,9 @@
+computer,program,version,reachable from the internet
+PC-MIA,PageReader,11.4,no
+PC-TOM,PageReader,11.10,no
+PC-PIA,PageReader,11.9,no
+WEB01,ShopEngine,4.2.1,yes
+FS01,FileShare Server,8.0,no
+VPN01,GateKeeper VPN,3.1.7,yes
+PC-RUTH,TinyPaint,2.0,no
+PC-SAM,PageReader,11.8,no

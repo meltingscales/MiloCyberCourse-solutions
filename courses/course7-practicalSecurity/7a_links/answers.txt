@@ -1,0 +1,40 @@
+# 7a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read links.txt. Don't visit the links: take them apart. Which registered name owns link 1? (Two parts, like shop.example.)
+#hint q1: The host's last two parts.
+q1: coastbank.example
+
+# q2. Link 2?
+#hint q2: The host ends at the first single slash. Read it from the right.
+q2: account-check.example
+
+# q3. Link 3 has no registered name. To which address does it really go?
+#hint q3: Everything before the @ is only a user name.
+q3: 203.0.113.9
+
+# q4. Link 4: which four characters show that this name has special letters in it?
+#hint q4: Look at the start of the host.
+q4: xn--
+
+# q5. Link 5 opens a page of Harbor Bikes first. To which registered name does that page send you on?
+#hint q5: Look after the ?. The tool turns %3A%2F%2F back into ://
+q5: coastbank-login.example
+
+# q6. Link 6: which registered name owns it?
+#hint q6: Only the host counts, not the words in the path or after the ?.
+q6: coastbank.example
+
+# q7. Which two links are what they seem to be: pages of the real Coastbank? Write two numbers, like 2 and 3.
+#hint q7: Which ones belong to coastbank.example?
+q7: 1 and 6 | 1, 6 | 1,6 | 1 6 | 6 and 1
+
+# q8. Write link 2's host safely, so that nobody can click it by accident: put square brackets around every dot.
+#hint q8: Part 4 of the idea: name[.]example
+q8: coastbank[.]example[.]account-check[.]example | hxxps://coastbank[.]example[.]account-check[.]example | hxxps://coastbank[.]example[.]account-check[.]example/login
+
+# q9. A link starts with https and has a lock. What does that tell you?
+#    a) only that the connection is encrypted, to whoever owns that name   b) that the site is honest   c) that the bank checked it
+#hint q9: 2g: what does the lock prove?
+q9: a

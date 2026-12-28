@@ -1,0 +1,11 @@
+(Made up for this course: no real people, companies or messages.)
+
+Don't open these: take them apart.
+The real bank is coastbank.example, and the shop's own domain is harborbikes.example.
+
+1  https://www.coastbank.example/login
+2  https://coastbank.example.account-check.example/login
+3  https://coastbank.example@203.0.113.9/login
+4  https://xn--costbank-26g.example/login
+5  https://news.harborbikes.example/go?to=https%3A%2F%2Fcoastbank-login.example%2Fstart
+6  https://help.coastbank.example/account-check/login.html?from=coastbank-login.example

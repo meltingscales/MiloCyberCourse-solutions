@@ -1,0 +1,31 @@
+(Made up for this course: no real people, companies or messages.)
+
+The shared folders of Harbor Bikes. HARBOR is the name of the company's network.
+F = full control, M = modify (read, change, delete), RX = read and open, R = read. (DENY) beats everything else.
+
+S:\Finance          HARBOR\Finance:(M)
+                    HARBOR\Directors:(RX)
+                    HARBOR\Admins:(F)
+
+S:\Templates        HARBOR\Everyone:(M)
+                    HARBOR\Admins:(F)
+
+S:\Workshop         HARBOR\Workshop:(M)
+                    HARBOR\Everyone:(RX)
+                    HARBOR\Trainees:(DENY)(W)
+                    HARBOR\Admins:(F)
+
+S:\Salaries         HARBOR\Directors:(M)
+                    HARBOR\lena:(M)
+                    HARBOR\Admins:(F)
+
+Who is in which group
+
+Finance     pia
+Directors   ruth
+Workshop    tom, sam, kim
+Trainees    kim
+Admins      omar
+Everyone    all accounts
+
+Notes: lena did the salaries until June. Since then she works in the shop.

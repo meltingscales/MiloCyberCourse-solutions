@@ -1,0 +1,43 @@
+# 7e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many files are in baseline.txt?
+#hint q1: One line per file.
+q1: 7
+
+# q2. Compare the hashes of the folder website with baseline.txt. Which file was changed?
+#hint q2: The same name, with a different hash.
+q2: pay.html
+
+# q3. Which file is gone?
+#hint q3: It's in baseline.txt, but not in the folder.
+q3: robots.txt
+
+# q4. Which file is new?
+#hint q4: It's in the folder, but not in baseline.txt.
+q4: help.php
+
+# q5. Open the changed file, and compare it with pay-original.txt. Which digit is it now, where it used to be a 3?
+#hint q5: Look at the last group of the account number.
+q5: 8
+
+# q6. Why would an attacker change only that?
+#    a) to annoy the owner   b) customers would pay into the attacker's account, and nobody would notice at first   c) to make the page load faster
+#hint q6: What happens with the next payment?
+q6: b
+
+# q7. The new file is a program that nobody at the shop knows. What do you do FIRST?
+#    a) rename it   b) open it in the browser to see what it does   c) keep a copy as evidence, and report it
+#hint q7: 3k: contain, and don't destroy evidence.
+q7: c
+
+# q8. Where should baseline.txt be kept?
+#    a) nowhere: you can always make a new one   b) on another computer, where somebody who gets into the website can't change it   c) in the same folder as the website
+#hint q8: If the attacker can change the file, can they change the list as well?
+q8: b
+
+# q9. Which part of CIA do you check with this?
+#    a) confidentiality   b) availability   c) integrity
+#hint q9: 3a: is it still right, and not secretly changed?
+q9: c

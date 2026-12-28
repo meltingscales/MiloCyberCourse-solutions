@@ -1,0 +1,39 @@
+(Made up for this course: no real people, companies or messages.)
+
+Today is 8 December 2026. In each case, somebody went to the address in the first line, and this is the certificate that the browser got.
+
+=== Certificate 1 ===
+Address:      https://shop.harborbikes.example
+Issued to:    shop.harborbikes.example
+Also valid for: www.harborbikes.example, harborbikes.example
+Issued by:    Northwind Trust CA 2
+Valid from:   3 October 2026
+Valid until:  1 January 2027
+
+=== Certificate 2 ===
+Address:      https://mail.harborbikes.example
+Issued to:    mail.harborbikes.example
+Issued by:    Northwind Trust CA 2
+Valid from:   5 September 2026
+Valid until:  4 December 2026
+
+=== Certificate 3 ===
+Address:      https://coastbank.example
+Issued to:    *.freewebspace.example
+Issued by:    Northwind Trust CA 2
+Valid from:   20 November 2026
+Valid until:  18 February 2027
+
+=== Certificate 4 ===
+Address:      https://10.20.5.1  (the office router)
+Issued to:    router
+Issued by:    router
+Valid from:   1 January 2024
+Valid until:  1 January 2034
+
+=== Certificate 5 ===
+Address:      https://coastbank-login.example
+Issued to:    coastbank-login.example
+Issued by:    Northwind Trust CA 2
+Valid from:   7 December 2026
+Valid until:  7 March 2027

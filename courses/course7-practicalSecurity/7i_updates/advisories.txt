@@ -1,0 +1,23 @@
+(Made up for this course: no real people, companies or messages.)
+
+Real warnings have a number like CVE-2026-12345. These are made up, so they start with EX.
+
+EX-2026-01   PageReader, all versions before 11.9
+             Opening a prepared PDF lets an attacker run a program.
+             Score 7.8 (high). No attacks known yet. Fixed in 11.9.
+
+EX-2026-02   GateKeeper VPN, all versions before 3.1.9
+             Anybody who can reach the login page can get in, without a password.
+             Score 9.8 (critical). ATTACKERS ARE USING THIS NOW. Fixed in 3.1.9.
+
+EX-2026-03   ShopEngine, versions 5.0 to 5.3
+             A visitor can read other people's orders.
+             Score 8.6 (high). Attackers are using this now. Fixed in 5.4.
+
+EX-2026-04   TinyPaint, all versions before 2.1
+             The program closes when it opens a broken picture.
+             Score 3.3 (low). No attacks known. Fixed in 2.1.
+
+EX-2026-05   FileShare Server, all versions before 8.2
+             Somebody with an account can read files of other people.
+             Score 6.5 (medium). No attacks known. Fixed in 8.2.

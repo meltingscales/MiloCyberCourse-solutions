@@ -1,0 +1,13 @@
+(Made up for this course: no real people, companies or messages.)
+
+Return-Path: <bounce@bulk-sender.example>
+Authentication-Results: mail.harborbikes.example; spf=fail; dkim=none; dmarc=fail
+Date: Mon, 07 Dec 2026 16:48:10 +0000
+From: Ruth Harbor <ruth@harborbikes.example>
+Reply-To: ruth.harbor@quick-post.example
+To: pia@harborbikes.example
+Subject: Payment today, please
+
+Pia, a supplier is waiting for 4,800. Can you pay it before five? Reply to me and I'll send you the account number.
+I'm in meetings all afternoon, so please don't call.
+Ruth

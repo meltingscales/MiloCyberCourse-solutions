@@ -1,0 +1,70 @@
+# 7k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Part 1, mail.txt and certificate.txt. Which registered name does the link really go to?
+#hint q1: 7a: read the host from the right.
+q1: harborbikes-mail.example
+
+# q2. The mail passed spf, dkim and dmarc. Why doesn't that help?
+#    a) the checks were turned off   b) the checks are about harborbikes-mail.example, and that domain belongs to the attacker   c) pass means that it failed
+#hint q2: 7b: which domain was checked?
+q2: b
+
+# q3. How many days old was the certificate, when the mail came?
+#hint q3: 7d: Valid from, compared with the date of the mail.
+q3: 1 | one | 1 day | one day
+
+# q4. Part 2, log.txt. At what time (UTC) did Pia send her password? (Like 09:05:10.)
+#hint q4: 7h: which method sends something?
+q4: 09:52:49 | 9:52:49 | 09:52:49Z
+
+# q5. From which address did the attacker log in as pia?
+#hint q5: 7g: which address isn't from the office?
+q5: 203.0.113.88
+
+# q6. How many minutes and seconds are there between q4 and that login? (Like 3:05.)
+#hint q6: From 09:52:49 to 10:07:31.
+q6: 14:42 | 14 minutes 42 seconds | 14 min 42 s
+
+# q7. Which file could the attacker NOT open? Write only its name.
+#hint q7: Look for access denied.
+q7: 2026.xlsx
+
+# q8. Why not?
+#    a) pia's account has no right to that folder: least privilege worked   b) the password was wrong   c) the file didn't exist
+#hint q8: 7f: is it authentication or authorization?
+q8: a
+
+# q9. Part 3, hashes.txt. Which file was changed?
+#hint q9: 7e: the same name, another hash.
+q9: invoice.docx
+
+# q10. Pia works in Finance. Why could her account change that file?
+#    a) because the attacker knew Tom's password too   b) in S:\Templates, Everyone has the right to change files (7f)   c) because Pia is an administrator
+#hint q10: Look at permissions.txt of 7f again.
+q10: b
+
+# q11. How many invoices went out with the wrong account number?
+#hint q11: Which mails were sent after the change?
+q11: 2 | two
+
+# q12. Part 4. What do you do FIRST?
+#    a) block pia's account and end its sessions, and stop sending invoices   b) make a better template   c) write the report
+#hint q12: 3k: contain. What's still going on?
+q12: a
+
+# q13. Who has to hear about it today, outside the company?
+#    a) nobody: it's embarrassing   b) the two customers, before they pay, on a number that you already have   c) everybody, on social media
+#hint q13: Who can still lose money?
+q13: b
+
+# q14. Which ONE measure would have stopped the attacker, even with Pia's password?
+#    a) a longer invoice   b) MFA   c) a newer certificate for the web shop
+#hint q14: 7c, 3g.
+q14: b
+
+# q15. What did the attacker certainly read, so that you have to look at which personal data was in it?
+#    a) 2026.xlsx   b) customers-unpaid.xlsx   c) letter.docx
+#hint q15: Look for file read.
+q15: b

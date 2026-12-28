@@ -1,0 +1,13 @@
+(Made up for this course: no real people, companies or messages.)
+
+The Network tab of the browser, after opening https://news.example/today (shortened).
+
+status  method  host                       file              size
+200     GET     news.example               today             18 KB
+200     GET     cdn.news.example           style.css          6 KB
+200     GET     cdn.news.example           bridge.jpg       240 KB
+301     GET     news.example               logo.png           0 KB   (moved to cdn.news.example)
+200     GET     cdn.news.example           logo.png           9 KB
+404     GET     news.example               old-banner.gif     1 KB
+200     GET     tracker.ad-market.example  pixel.gif?page=today&visitor=81f3    1 KB
+200     POST    stats.count-it.example     visit              1 KB

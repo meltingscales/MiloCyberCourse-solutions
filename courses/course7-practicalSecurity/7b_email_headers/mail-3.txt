@@ -1,0 +1,13 @@
+(Made up for this course: no real people, companies or messages.)
+
+Return-Path: <hr@harborbikes-staff.example>
+Authentication-Results: mail.harborbikes.example; spf=pass; dkim=pass; dmarc=pass
+Date: Tue, 08 Dec 2026 08:03:27 +0000
+From: Harbor Bikes HR <hr@harborbikes-staff.example>
+Reply-To: hr@harborbikes-staff.example
+To: mia@harborbikes.example
+Subject: New salary table 2027
+Attachment: salary-table-2027.docm
+
+Hi Mia,
+The new salary table is attached. If it looks empty, click "Enable Content" at the top.

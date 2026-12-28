@@ -1,0 +1,17 @@
+(Made up for this course: no real people, companies or messages.)
+
+What happened on 10 December 2026? Three sources, three clocks.
+
+THE MAIL SERVER (writes UTC)
+2026-12-10 08:12:30Z  delivered   to=sam@harborbikes.example  subject="Your parcel could not be delivered"
+2026-12-10 08:31:05Z  delivered   to=omar@harborbikes.example  from=sam  subject="Strange program on my PC"
+
+THE FILE SERVER FS01 (writes local time, which is UTC + 1 hour in December)
+2026-12-10 09:19:40   login ok      user=sam   from=10.20.5.35
+2026-12-10 09:24:15   file read     user=sam   file=S:\Workshop\suppliers.xlsx
+2026-12-10 09:35:50   account off   user=sam   by=omar
+
+THE FIREWALL (writes UTC, but its clock is exactly 4 minutes fast)
+2026-12-10 08:20:10Z  allowed   10.20.5.35 -> 198.51.100.80 port 443   (first time that anybody goes to this address)
+2026-12-10 08:30:25Z  allowed   10.20.5.35 -> 198.51.100.80 port 443   sent 2 MB
+2026-12-10 08:41:30Z  blocked   10.20.5.35 -> 198.51.100.80 port 443   (new rule, made by omar)

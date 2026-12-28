@@ -1,0 +1,42 @@
+# 7j: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7j
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read sources.txt. The file server writes 09:19:40. What time is that in UTC?
+#hint q1: Local time is UTC + 1 hour, so take one hour away.
+q1: 08:19:40 | 8:19:40 | 08:19:40Z
+
+# q2. The firewall writes 08:20:10Z. What was the real time in UTC?
+#hint q2: Its clock is 4 minutes fast, so take 4 minutes away.
+q2: 08:16:10 | 8:16:10 | 08:16:10Z
+
+# q3. And its line of 08:30:25Z?
+#hint q3: The same 4 minutes.
+q3: 08:26:25 | 8:26:25 | 08:26:25Z
+
+# q4. At what time (UTC) was sam's account turned off?
+#hint q4: It's in the file server's log.
+q4: 08:35:50 | 8:35:50 | 08:35:50Z
+
+# q5. Put these in the right order: a = the computer sends 2 MB, b = the mail arrives, c = the file is read, d = Sam tells Omar. Write four letters, like dcba.
+#hint q5: Turn every time into UTC first, then sort.
+q5: bcad
+
+# q6. How many minutes and seconds are there between the mail arriving and the first contact with 198.51.100.80? (Like 3:05.)
+#hint q6: Use the corrected time of the firewall.
+q6: 3:40 | 03:40 | 3 minutes 40 seconds | 3 min 40 s
+
+# q7. Without correcting the clocks, what would you have believed?
+#    a) that the file was read long after the data was sent, so it could not be in it   b) that Omar did it   c) that nothing happened
+#hint q7: Compare 09:24:15 with 08:30:25, as they are written.
+q7: a
+
+# q8. Which sentence belongs in a timeline?
+#    a) around half past eight, Sam steals the suppliers   b) Sam was careless again   c) 08:24:15 UTC: the account sam reads suppliers.xlsx (source: FS01)
+#hint q8: The idea, part 3: only what you know, and how you know it.
+q8: c
+
+# q9. Is it certain that suppliers.xlsx was in the 2 MB?
+#    a) yes: it was read just before   b) no: it fits, but no log says what was in it
+#hint q9: Which source shows the content?
+q9: b

@@ -1,0 +1,13 @@
+(Made up for this course: no real people, companies or messages.)
+
+Return-Path: <orders@parts-pedals.example>
+Authentication-Results: mail.harborbikes.example; spf=pass; dkim=pass; dmarc=pass
+Date: Mon, 07 Dec 2026 09:12:44 +0000
+From: Parts & Pedals <orders@parts-pedals.example>
+Reply-To: orders@parts-pedals.example
+To: tom@harborbikes.example
+Subject: Your order 4471 is on its way
+Attachment: packing-list-4471.pdf
+
+Hello Tom,
+Your order left our warehouse this morning. The packing list is attached.

@@ -1,0 +1,15 @@
+(Made up for this course: no real people, companies or messages.)
+
+The folder S:\Templates
+
+On 1 December (from the backup)
+928ea8e4d4cfafb9745b7173a907946fdc9274673ea2878a69fbcc5b45d0894d  invoice.docx
+2442869c711ab33b197b6fe5abe3f11ca5ce19fba187139ab36ab24da853c58d  label.docx
+02811e2967bebdfc89669a043b714b8b6a582d63fd4993c2802fac6cede8ca22  letter.docx
+84428814315e6a31bcc4e945ae7b5c30c260dd5696e31ede3e599fbbd85df00d  offer.docx
+
+On 15 December
+b93c77de9b5d12d9735f2be2ad00813057074dd8268cb9b31f20eee90dff4e50  invoice.docx
+2442869c711ab33b197b6fe5abe3f11ca5ce19fba187139ab36ab24da853c58d  label.docx
+02811e2967bebdfc89669a043b714b8b6a582d63fd4993c2802fac6cede8ca22  letter.docx
+84428814315e6a31bcc4e945ae7b5c30c260dd5696e31ede3e599fbbd85df00d  offer.docx

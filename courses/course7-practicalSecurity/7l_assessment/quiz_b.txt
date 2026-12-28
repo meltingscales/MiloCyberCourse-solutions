@@ -1,0 +1,88 @@
+# 7l: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7l
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Why do people write hxxps://bad[.]example in a report?
+#    a) so that nobody opens it by accident   b) to make it shorter   c) because the site was moved
+#hint q1: 7a: writing a link safely.
+q1: a
+
+# q2. A link of a real shop ends with ?next=https%3A%2F%2Fother.example. What can happen?
+#    a) the page is translated   b) nothing: the shop owns the link   c) the shop's page sends you on to other.example
+#hint q2: 7a: look after the ?.
+q2: c
+
+# q3. Which attachment is the most suspicious in a mail that you didn't expect?
+#    a) photo.jpg   b) invoice.docm   c) notes.txt
+#hint q3: 7b: which one can contain a program?
+q3: b
+
+# q4. The From line of a mail shows your director's exact address, and dmarc=fail. What is likely?
+#    a) the director is on holiday   b) the mail is only late   c) somebody wrote that address there without being the director
+#hint q4: 7b: what does the check compare?
+q4: c
+
+# q5. Which one takes the longest to guess, if all are random?
+#    a) 10 digits   b) 16 small letters   c) 8 characters of every kind
+#hint q5: 7c: what counts more, length or kinds?
+q5: b
+
+# q6. A shop's site was leaked, and you used the same password for your mail. What do you do first?
+#    a) change the password of the mail, and turn on MFA there   b) delete your shop account and forget it   c) wait for a message from the shop
+#hint q6: 7c: where will they try it next?
+q6: a
+
+# q7. A site with a perfect certificate asks for your bank password. What do you still have to check?
+#    a) whether the lock is green   b) whether the name is really the bank's   c) whether the certificate is old enough
+#hint q7: 7d: what does a certificate prove?
+q7: b
+
+# q8. Your browser warns about every single website since this morning. Where do you look first?
+#    a) at your own computer: is the date right?   b) at your keyboard   c) at the websites: they all broke
+#hint q8: 7d: every site at once.
+q8: a
+
+# q9. How can you tell that a file is new in a folder?
+#    a) its hash is longer   b) it's the biggest one   c) it isn't in the list that you made earlier
+#hint q9: 7e: compare with the baseline.
+q9: c
+
+# q10. "Wrong password" is a problem of ...
+#    a) availability   b) authorization   c) authentication
+#hint q10: 7f: who are you?
+q10: c
+
+# q11. Which right is too much on a folder with templates, for all accounts?
+#    a) read (R)   b) none at all   c) modify (M)
+#hint q11: 7f: what does somebody need who only uses the template?
+q11: c
+
+# q12. Sixty failed logins on one account, two seconds apart, from an address abroad. What is that?
+#    a) somebody with a typo   b) password spraying   c) a brute-force attack
+#hint q12: 7g: two kinds of guessing.
+q12: c
+
+# q13. What is the most important line, after many failed logins?
+#    a) the last logout of the day   b) a login that works from the same address   c) the first failure
+#hint q13: 7g: what happened next?
+q13: b
+
+# q14. One news page makes your browser talk to five other hosts. Is that an attack?
+#    a) yes, if there are more than three   b) no: that's normal, for pictures, statistics and ads   c) yes: always
+#hint q14: 7h: what's in one page?
+q14: b
+
+# q15. Which version is newer?
+#    a) 2.10   b) 2.9   c) 2.1
+#hint q15: 7i: compare the parts as numbers.
+q15: a
+
+# q16. A log says 15:00 local time, and the office is on UTC + 1 hour. What is it in UTC?
+#    a) 14:00   b) 15:00   c) 16:00
+#hint q16: 7j: take the hour away.
+q16: a
+
+# q17. You find a strange program on a server. Why don't you delete it right away?
+#    a) it may be useful later   b) deleting is not possible   c) it's evidence: it can show how they got in
+#hint q17: 3k: contain, look, then clean.
+q17: c

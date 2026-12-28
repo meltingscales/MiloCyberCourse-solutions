@@ -1,0 +1,48 @@
+# 7b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Mail 1: which domain sent it? (From the From line.)
+#hint q1: The part after the @.
+q1: parts-pedals.example
+
+# q2. Mail 1: what do you do with it?
+#    a) nothing special: the domain fits, the checks passed, and Tom had ordered something   b) delete it: attachments are always dangerous   c) report it as phishing
+#hint q2: Compare From, Reply-To and the results. Does it ask for anything strange?
+q2: a
+
+# q3. Mail 2 seems to come from Ruth. To which domain does your answer really go?
+#hint q3: Which line decides where an answer goes?
+q3: quick-post.example
+
+# q4. Mail 2: what is the result of the dmarc check?
+#hint q4: Look at Authentication-Results.
+q4: fail
+
+# q5. What does that result mean here?
+#    a) the message says harborbikes.example, but it wasn't sent by that domain's mail servers   b) the attachment has a virus   c) Ruth typed the wrong password
+#hint q5: The idea, part 2.
+q5: a
+
+# q6. Mail 3 passed all three checks. Which domain did they check?
+#hint q6: The part after the @ in the From line. Is it the company's own domain?
+q6: harborbikes-staff.example
+
+# q7. So is mail 3 safe?
+#    a) yes: it's from HR   b) no: the checks only prove that it really comes from harborbikes-staff.example, and anybody can register that name   c) yes: three times pass
+#hint q7: The idea, part 2: what does pass NOT say?
+q7: b
+
+# q8. Mail 3: what is the extension of the attachment?
+#hint q8: The last part of the file name (0b).
+q8: .docm | docm
+
+# q9. What is special about that kind of file?
+#    a) it can only be opened by HR   b) it's an empty document   c) it's a document that can contain a small program (a macro)
+#hint q9: The idea, part 3: the m at the end.
+q9: c
+
+# q10. Pia gets mail 2. What does she do?
+#    a) she answers, and asks if it's really Ruth   b) she calls Ruth on the number she already has, and reports the mail   c) she pays: Ruth is the director
+#hint q10: 3h: check it in a way that the sender doesn't control.
+q10: b

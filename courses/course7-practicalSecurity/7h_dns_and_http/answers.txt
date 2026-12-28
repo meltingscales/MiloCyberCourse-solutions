@@ -1,0 +1,46 @@
+# 7h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 7h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read page.txt. How many different hosts did the browser talk to, for one page?
+#hint q1: Count the different names in the column host.
+q1: 4
+
+# q2. Which host sends back a picture of 1 KB that's only there to follow you?
+#hint q2: Look for the visitor number in the file name.
+q2: tracker.ad-market.example
+
+# q3. Which file doesn't exist any more?
+#hint q3: 2f: which status code means not found?
+q3: old-banner.gif
+
+# q4. Which method did the browser use to SEND something to stats.count-it.example?
+#hint q4: 2f: GET asks for something.
+q4: POST
+
+# q5. Read names.csv: which names did the office computers ask for, between 10:00 and 10:30? One registered name looks strange, because the part before it is different every time. Which one? (Two parts, like news.example.)
+#hint q5: Sort on the column name, and look for random letters.
+q5: sync-metrics.example
+
+# q6. Which computer asks for it? Write the address.
+#hint q6: The column computer.
+q6: 10.20.5.35
+
+# q7. How many seconds are there between two of those questions?
+#hint q7: Look at the times of two lines after each other.
+q7: 90
+
+# q8. What makes that suspicious?
+#    a) it happens during working hours   b) people don't click in an exact rhythm, but programs do   c) the name is too short
+#hint q8: The idea, part 3.
+q8: b
+
+# q9. Is it proof of malware?
+#    a) yes: turn off the whole network   b) yes: the user is guilty   c) no: it could be a normal program too. It's a good reason to look at that computer
+#hint q9: What do you know for sure, and what do you only think?
+q9: c
+
+# q10. Pages come over HTTPS. What can somebody who sees only the DNS questions still find out?
+#    a) nothing at all   b) your passwords   c) which websites you visit, but not what you read there
+#hint q10: Does the question contain the page, or only the name?
+q10: c
