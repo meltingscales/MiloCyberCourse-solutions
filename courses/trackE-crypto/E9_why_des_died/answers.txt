@@ -1,0 +1,42 @@
+# E9: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E9
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many different keys does a key of 10 bits give?
+#hint q1: Every extra bit doubles it: 2, 4, 8, ... ten times.
+q1: 1024
+
+# q2. Try them all: 11110110 became 00111010. How many keys fit? (Use sdes-break.)
+#hint q2: py by_hand.py sdes-break 11110110 00111010
+q2: 4
+
+# q3. The same key also turned 00000000 into 10111100. Which key fits both pairs?
+#hint q3: Run sdes-break on the second pair too. Which key is in both lists?
+q3: 1001110010 | 10011 10010 | 1 0 0 1 1 1 0 0 1 0
+
+# q4. How many bits does a DES key have?
+#hint q4: The idea, part 2.
+q4: 56
+
+# q5. A key gets ONE bit longer. How much more work is it to try all keys?
+#    a) a little more   b) twice as much   c) ten times as much
+#hint q5: Every key you had, once with a 0 and once with a 1 behind it.
+q5: b
+
+# q6. In which year did a machine find a DES key in less than three days?
+#    a) 1977   b) 1998   c) 2016
+#hint q6: The idea, part 2.
+q6: b
+
+# q7. Which one replaced DES, and is used almost everywhere today?
+#hint q7: The idea, part 3: three letters.
+q7: AES
+
+# q8. What is the smallest key that AES can have, in bits?
+#hint q8: 128, 192 or 256.
+q8: 128
+
+# q9. A company writes: "we use our own secret encryption method, much better than AES". What do you think?
+#    a) great: nobody knows how it works   b) worrying: nobody outside had a chance to find its mistakes
+#hint q9: The idea, part 4.
+q9: b

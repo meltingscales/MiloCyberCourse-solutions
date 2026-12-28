@@ -1,0 +1,40 @@
+# E1: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E1
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. It's 10 o'clock. What does a 12-hour clock show 5 hours later?
+#hint q1: 10 + 5 = 15, and then take 12 away.
+q1: 3 | 3 o'clock
+
+# q2. What is the remainder of 38 on a clock with 7 hours?
+#hint q2: How many whole 7s fit in 38? What's left?
+q2: 3
+
+# q3. What is 100 mod 9?
+#hint q3: "mod" is short for: the remainder on a clock with that many hours.
+q3: 1
+
+# q4. What is 24 mod 6?
+#hint q4: 6 fits in 24 exactly. What's left?
+q4: 0
+
+# q5. What is the biggest remainder you can get on a clock with 11 hours?
+#hint q5: The hours go from 0 to ...?
+q5: 10
+
+# q6. What is 4^3 mod 5? (4 x 4 x 4, on a clock with 5 hours.)
+#hint q6: Multiply by 4 again and again, and take the remainder on the clock of 5 after every step. 3 steps in all.
+q6: 4
+
+# q7. What is 3^8 mod 7? Use small steps, or the spreadsheet.
+#hint q7: Multiply by 3 again and again, and take the remainder on the clock of 7 after every step. 8 steps in all.
+q7: 2
+
+# q8. What is 7^20 mod 13? Use the spreadsheet.
+#hint q8: Multiply by 7 again and again, and take the remainder on the clock of 13 after every step. 20 steps in all.
+q8: 3
+
+# q9. Somebody says: "on a clock with 12 hours, my number is 5". Can you tell which number they started with?
+#    a) yes: 5   b) no: 5, 17, 29 and many others all give 5   c) yes: 17
+#hint q9: The idea, part 4: many numbers end at the same hour.
+q9: b

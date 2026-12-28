@@ -1,0 +1,45 @@
+# E10: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E10
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Run the picture command. How many different blocks does the picture have after each block was encrypted by itself?
+#hint q1: The number is printed next to each picture.
+q1: 2
+
+# q2. And how many after each block was mixed with the one before it?
+#hint q2: The number next to the third picture.
+q2: 168
+
+# q3. Can you still see what the second picture is, without the key?
+#    a) yes   b) no
+#hint q3: Look at the shape.
+q3: a
+
+# q4. Which name belongs to "every block by itself"?
+#    a) ECB   b) CBC   c) AES
+#hint q4: The idea, part 1.
+q4: a
+
+# q5. A form always starts with the same text. With ECB, what does somebody see who has 100 encrypted forms?
+#    a) 100 different starts   b) that they all start the same   c) the text itself
+#hint q5: The same block with the same key gives the same result.
+q5: b
+
+# q6. How many people do you need in a room, before two of them probably share a birthday?
+#    a) 23   b) 183   c) 365
+#hint q6: The idea, part 3.
+q6: a
+
+# q7. In CBC, two encrypted blocks turn out to be the same. What does an attacker learn?
+#    a) nothing   b) the key   c) how the two original blocks differ
+#hint q7: The idea, part 3: a collision.
+q7: c
+
+# q8. 3DES has a long key. Why was it still dropped after 2016?
+#    a) its blocks of 64 bits are too small for so much traffic   b) its key was guessed   c) it was too fast
+#hint q8: The idea, part 3: SWEET32.
+q8: a
+
+# q9. How big is a block in AES, in bits?
+#hint q9: The idea, part 4. It's more than 64.
+q9: 128

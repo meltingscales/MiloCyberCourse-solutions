@@ -1,0 +1,78 @@
+# E11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E11
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which of these can be turned back by anybody, without a key?
+#    a) a hash   b) encryption   c) encoding
+#hint q1: 3f: three things that look alike.
+q1: c
+
+# q2. Why is a shift cipher so easy to break?
+#    a) there are only 25 keys   b) it uses numbers   c) the letters are too short
+#hint q2: E2: how many shifts are there?
+q2: a
+
+# q3. What gives a letter-swapping cipher away, even with a huge number of keys?
+#    a) capital letters   b) the spaces   c) how often each letter appears
+#hint q3: E2: what stays the same after the swap?
+q3: c
+
+# q4. You XOR a message with a key, and then again with the same key. What do you get?
+#    a) only zeros   b) the key   c) the message
+#hint q4: E3: what does XOR twice do?
+q4: c
+
+# q5. Two messages were encrypted by XOR with the same one-time pad. What is the problem?
+#    a) the messages get longer   b) none: it's a one-time pad   c) XOR of the two shows how the messages differ, and the key is no longer safe
+#hint q5: E3: why is it called ONE-time?
+q5: c
+
+# q6. What do two people have after Diffie-Hellman?
+#    a) each other's secret number   b) a shared secret that they never sent   c) proof of who the other is
+#hint q6: E4: what is it for, and what isn't it for?
+q6: b
+
+# q7. Somebody wants to send you a secret with RSA. Which key do they use?
+#    a) your public key   b) your private key   c) their own private key
+#hint q7: E5: the open padlock.
+q7: a
+
+# q8. An attacker finds p and q of your key. What can they do?
+#    a) only change your public key   b) nothing: d is still secret   c) calculate d, and read everything sent to you
+#hint q8: E6: what did you do with p and q?
+q8: c
+
+# q9. In 2015, FREAK broke RSA keys of 512 bits on the web. Why did those still exist?
+#    a) RSA was new   b) longer keys were impossible   c) old rules had asked for weak keys, and nobody had switched them off
+#hint q9: E6: export keys.
+q9: c
+
+# q10. What is a round key?
+#    a) a piece made out of the main key, for one round   b) a second password   c) a key that's used once and thrown away
+#hint q10: E7: where did K1 and K2 come from?
+q10: a
+
+# q11. What do the boxes (S0, S1) add that shuffles and XOR alone don't?
+#    a) a longer block   b) speed   c) a replacement that can't be undone with simple arithmetic
+#hint q11: E8: the idea, part 2.
+q11: c
+
+# q12. Which one is the reason that DES isn't used any more?
+#    a) somebody published how it works   b) its key of 56 bits can be found by trying them all   c) it needs special paper
+#hint q12: E9: how long is the key?
+q12: b
+
+# q13. A key gets 10 bits longer. How much more work is it to try all keys?
+#    a) about 1000 times   b) 10 times   c) 20 times
+#hint q13: E9: double it ten times.
+q13: a
+
+# q14. An encrypted picture still shows the shape of the original. What went wrong?
+#    a) the picture was too big   b) the key was too short   c) every block was encrypted by itself (ECB)
+#hint q14: E10: the padlock.
+q14: c
+
+# q15. You need to protect real customer data. What do you use?
+#    a) a well-known, tested library or program   b) simplified DES, twice   c) your own version of RSA with bigger primes
+#hint q15: E9: never make your own.
+q15: a

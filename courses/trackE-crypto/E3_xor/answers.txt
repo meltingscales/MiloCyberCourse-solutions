@@ -1,0 +1,41 @@
+# E3: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E3
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which number is 00001101 in bits?
+#hint q1: Add the places that have a 1: 8, 4, 2, 1.
+q1: 13
+
+# q2. Write 77 as 8 bits.
+#hint q2: Start with the biggest place that fits: 64. What's left?
+q2: 01001101 | 0100 1101 | 0 1 0 0 1 1 0 1
+
+# q3. Which letter is 01001101? (A is 65, B is 66, and so on.)
+#hint q3: First turn the bits into a number.
+q3: M
+
+# q4. What is 1100 XOR 1010?
+#hint q4: Column by column: 1 where the two bits differ, 0 where they are the same.
+q4: 0110 | 01 10 | 0 1 1 0
+
+# q5. Encrypt 01001011 (the letter K) with the key 01101010.
+#hint q5: XOR each bit with the bit of the key below it.
+q5: 00100001 | 0010 0001 | 0 0 1 0 0 0 0 1
+
+# q6. Decrypt your answer to q5 with the same key. Which letter do you get?
+#hint q6: XOR with the same key twice gives back what you had.
+q6: K
+
+# q7. Two letters were encrypted with the SAME key. They became 11111011 and 11111010.
+#  You happen to know that the first letter is N, so 01001110. What is the key?
+#hint q7: Known letter XOR encrypted letter = key.
+q7: 10110101 | 1011 0101 | 1 0 1 1 0 1 0 1
+
+# q8. Then what is the second letter?
+#hint q8: Use the key from q7 on the second one.
+q8: O
+
+# q9. What makes a one-time pad impossible to break?
+#    a) the key is random, as long as the message, secret, and used only once   b) XOR is a secret method   c) the key is a very good password
+#hint q9: The idea, part 4.
+q9: a

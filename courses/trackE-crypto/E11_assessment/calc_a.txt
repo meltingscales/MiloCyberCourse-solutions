@@ -1,0 +1,63 @@
+# E11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E11
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. What is 95 mod 13?
+#hint c1: E1: the remainder after taking away whole clocks.
+c1: 4
+
+# c2. "vrgtkz" was made by moving every letter 6 places forward. What was the word?
+#hint c2: E2: move every letter back.
+c2: planet
+
+# c3. Diffie-Hellman, clock 19, start number 2. Your secret is 5. What do you send?
+#hint c3: E4: the start number to the power of your secret.
+c3: 13
+
+# c4. The other side sends 9. What is the shared secret?
+#hint c4: E4: their number to the power of your secret.
+c4: 16
+
+# c5. RSA with p = 3, q = 17, e = 3. What is n?
+#hint c5: E5: the recipe, step 2.
+c5: 51
+
+# c6. What is phi?
+#hint c6: E5: the recipe, step 3.
+c6: 32
+
+# c7. What is d?
+#hint c7: E5: the recipe, step 5.
+c7: 11
+
+# c8. Encrypt the number 7 with this public key.
+#hint c8: E6: the message to the power e, on the clock of n.
+c8: 37
+
+# c9. Somebody else's public key is e = 5, n = 91. Break it: what is their phi?
+#hint c9: E6: find the two primes first.
+c9: 72
+
+# c10. And their private key d?
+#hint c10: E6: with phi, it's the recipe from E5 again.
+c10: 29
+
+# c11. Simplified DES. The key is 0011011010. What is the first round key K1? (The tables are in tables.txt.)
+#hint c11: E7: P10, turn each half 1 place, P8.
+c11: 01110101 | 0111 0101 | 0 1 1 1 0 1 0 1
+
+# c12. The block is 11001001 after IP. Round 1: what comes out of EP?
+#hint c12: E8: only the right half goes in.
+c12: 11000011 | 1100 0011 | 1 1 0 0 0 0 1 1
+
+# c13. What is that XOR K1?
+#hint c13: E3: 1 where they differ.
+c13: 10110110 | 1011 0110 | 1 0 1 1 0 1 1 0
+
+# c14. What do the boxes S0 and S1 give? Write the 4 bits next to each other.
+#hint c14: E8: row from bits 1 and 4, column from bits 2 and 3.
+c14: 0111 | 01 11 | 0 1 1 1
+
+# c15. What is the new left half at the end of round 1?
+#hint c15: E8: P4 on the last answer, then XOR with the left half.
+c15: 0010 | 00 10 | 0 0 1 0

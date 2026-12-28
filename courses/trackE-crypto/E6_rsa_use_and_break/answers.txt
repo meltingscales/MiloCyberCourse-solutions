@@ -1,0 +1,45 @@
+# E6: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E6
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Encrypt the number 7 with your public key from E5 (e = 3, n = 55).
+#hint q1: 7^3 mod 55.
+q1: 13
+
+# q2. Somebody sends you 14. Decrypt it with your private key (d = 27, n = 55). Use the spreadsheet or the workbench.
+#hint q2: Multiply by 14 again and again, and take the remainder on the clock of 55 after every step. 27 steps in all.
+q2: 9
+
+# q3. Now you're the attacker. Somebody's public key is e = 7, n = 77. Which two primes make 77? Write the smaller one.
+#hint q3: Try to divide it by 2, 3, 5, 7, 11, ...
+q3: 7
+
+# q4. And the bigger one?
+#hint q4: 77 divided by your answer to q3.
+q4: 11
+
+# q5. So what is their phi?
+#hint q5: The recipe from E5, step 3.
+q5: 60
+
+# q6. And their private key d?
+#hint q6: The recipe from E5, step 5: go through k x phi + 1 until 7 divides it.
+q6: 43
+
+# q7. They received the secret number 37. What was the message?
+#hint q7: 37 to the power d, on their clock of 77.
+q7: 9
+
+# q8. Factor 1000036000099 with the workbench. What is the smaller prime?
+#hint q8: py by_hand.py factor 1000036000099
+q8: 1000003
+
+# q9. What keeps a real RSA key safe?
+#    a) nobody knows the method   b) nobody can factor a number of 617 digits in a useful time   c) the public key is kept secret
+#hint q9: The idea, part 3.
+q9: b
+
+# q10. The message is only "yes" or "no", and it's encrypted with plain RSA, exactly as you did here. Why isn't that secret?
+#    a) short words can't be encrypted   b) anybody can encrypt "yes" and "no" with the public key, and compare
+#hint q10: The idea, part 4.
+q10: b

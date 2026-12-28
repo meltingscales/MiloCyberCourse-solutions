@@ -1,0 +1,70 @@
+# E8: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E8
+# Multiple choice: write just the letter, like  q1: b
+
+# ip. Encrypt the block 11110110 with your round keys from E7: K1 = 10110001 and K2 = 00110011.
+#  Fix the first wrong step first: the ones after it are built on it.
+#  The block after the first shuffle IP (8 bits):
+#hint ip: IP is 2 6 3 1 4 8 5 7.
+ip: 11111001 | 1111 1001 | 1 1 1 1 1 0 0 1
+
+# r1_ep. ROUND 1. The right half (the last 4 bits of ip), stretched to 8 bits with EP:
+#hint r1_ep: EP is 4 1 2 3 2 3 4 1, and it uses only the right half.
+r1_ep: 11000011 | 1100 0011 | 1 1 0 0 0 0 1 1
+
+# r1_xor. r1_ep XOR K1:
+#hint r1_xor: 1 where they differ (E3).
+r1_xor: 01110010 | 0111 0010 | 0 1 1 1 0 0 1 0
+
+# r1_s0. The first 4 bits of r1_xor through the box S0 (2 bits):
+#hint r1_s0: Row: bits 1 and 4. Column: bits 2 and 3.
+r1_s0: 00 | 0 0
+
+# r1_s1. The last 4 bits of r1_xor through the box S1 (2 bits):
+#hint r1_s1: Row: bits 1 and 4 of these four. Column: bits 2 and 3.
+r1_s1: 01 | 0 1
+
+# r1_p4. S0's 2 bits and S1's 2 bits next to each other, shuffled with P4:
+#hint r1_p4: P4 is 2 4 3 1.
+r1_p4: 0100 | 01 00 | 0 1 0 0
+
+# r1_left. The left half (the first 4 bits of ip) XOR r1_p4:
+#hint r1_left: This is the new left half. The right half doesn't change.
+r1_left: 1011 | 10 11 | 1 0 1 1
+
+# swap. The halves trade places. Write all 8 bits: first the old right half, then r1_left:
+#hint swap: The right half of ip goes first now.
+swap: 10011011 | 1001 1011 | 1 0 0 1 1 0 1 1
+
+# r2_ep. ROUND 2. The new right half (the last 4 bits of swap) through EP:
+#hint r2_ep: The new right half is r1_left.
+r2_ep: 11010111 | 1101 0111 | 1 1 0 1 0 1 1 1
+
+# r2_xor. r2_ep XOR K2:
+#hint r2_xor: This round uses K2.
+r2_xor: 11100100 | 1110 0100 | 1 1 1 0 0 1 0 0
+
+# r2_s0. The first 4 bits through S0:
+#hint r2_s0: Row: bits 1 and 4. Column: bits 2 and 3.
+r2_s0: 11 | 1 1
+
+# r2_s1. The last 4 bits through S1:
+#hint r2_s1: Row: bits 1 and 4. Column: bits 2 and 3.
+r2_s1: 10 | 1 0
+
+# r2_p4. S0 and S1 next to each other, through P4:
+#hint r2_p4: P4 is 2 4 3 1.
+r2_p4: 1011 | 10 11 | 1 0 1 1
+
+# r2_left. The left half (the first 4 bits of swap) XOR r2_p4:
+#hint r2_left: The left half of swap is the old right half of ip.
+r2_left: 0010 | 00 10 | 0 0 1 0
+
+# out. No trade this time. r2_left, then the right half of swap, through the last shuffle IP-1:
+#hint out: IP-1 is 4 1 3 5 7 2 8 6.
+out: 00111010 | 0011 1010 | 0 0 1 1 1 0 1 0
+
+# q1. How do you decrypt?
+#    a) with another set of boxes   b) the same steps, but K2 first and then K1   c) you can't
+#hint q1: The idea, part 3.
+q1: b

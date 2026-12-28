@@ -1,0 +1,44 @@
+# E5: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E5
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which of these is a prime number?
+#    a) 21   b) 23   c) 25   d) 27
+#hint q1: Which one can only be divided by 1 and by itself?
+q1: b
+
+# q2. Make your own key pair. Take p = 5 and q = 11. What is n?
+#hint q2: The recipe, step 2: p x q.
+q2: 55
+
+# q3. What is phi?
+#hint q3: The recipe, step 3: (p - 1) x (q - 1).
+q3: 40
+
+# q4. You want e = 2. Does that work?
+#    a) yes   b) no: 2 divides phi too
+#hint q4: The recipe, step 4: e and phi may not share a divisor (except 1).
+q4: b
+
+# q5. Take e = 3. What is d?
+#hint q5: The recipe, step 5: is phi + 1 in the table of 3? If not, try 2 x phi + 1.
+q5: 27
+
+# q6. Check it: what is e x d mod phi?
+#hint q6: If it isn't 1, then d isn't right yet.
+q6: 1
+
+# q7. Which numbers do you give to everybody?
+#    a) n and e   b) n and d   c) p and q
+#hint q7: The public key.
+q7: a
+
+# q8. Which of these must stay secret?
+#    a) only d   b) d, p, q and phi   c) n and e
+#hint q8: What would somebody need to calculate d themselves?
+q8: b
+
+# q9. A website sends you its public key over an open line. Is that a problem for secrecy?
+#    a) yes: now everybody can read your messages   b) no: that key only locks, it doesn't unlock
+#hint q9: The idea, part 1: the open padlock.
+q9: b

@@ -1,0 +1,78 @@
+# E11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E11
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A colleague says: "it's safe, it's in Base64". What do you answer?
+#    a) right, nobody can read that   b) that's encoding: anybody can turn it back   c) only if the text is long
+#hint q1: 3f: which key was used?
+q1: b
+
+# q2. A shift cipher is a clock. How many hours does it have?
+#    a) 25   b) 12   c) 26
+#hint q2: E2: how many letters are there?
+q2: c
+
+# q3. In a long English text where every letter was swapped, the letter q is the most common. What is q, most likely?
+#    a) z   b) q   c) e
+#hint q3: E2: which letter is the most common in English?
+q3: c
+
+# q4. You know a letter, and its encrypted version. It was made by XOR. What can you calculate?
+#    a) the key for that letter   b) the next letter   c) nothing
+#hint q4: E3: known XOR encrypted.
+q4: a
+
+# q5. Which key is right for a one-time pad?
+#    a) a sentence from a famous book   b) a strong password, repeated   c) random, as long as the message, never used before
+#hint q5: E3: the four rules.
+q5: c
+
+# q6. Somebody listened to a whole Diffie-Hellman exchange with real, big numbers. What can they do?
+#    a) calculate the secret in a minute   b) read the messages after a day   c) nothing useful: finding a secret number from what was sent takes far too long
+#hint q6: E4: easy one way, very hard the other way.
+q6: c
+
+# q7. Your public key is on your website. Who can read a message that was encrypted with it?
+#    a) the person who wrote the website   b) everybody who visits the website   c) only you, with your private key
+#hint q7: E5: which key unlocks?
+q7: c
+
+# q8. What is the hard problem behind RSA?
+#    a) finding the two primes, when you only have the product   b) keeping n secret   c) multiplying two big primes
+#hint q8: E6: what did you have to do to break a key?
+q8: a
+
+# q9. Why is a real RSA key at least 2048 bits long today?
+#    a) because shorter numbers have been factored, and computers keep getting faster   b) to look professional   c) because of the size of a page
+#hint q9: E6: the part about real keys.
+q9: a
+
+# q10. You shuffle the bits of a block, without any key. What is it good for?
+#    a) it spreads the bits around, so the next step mixes them better   b) it's a safe encryption by itself   c) nothing at all
+#hint q10: E7: what does a shuffle do, and what doesn't it do?
+q10: a
+
+# q11. In a round, only one half changes. Why does simplified DES need at least two rounds?
+#    a) otherwise one half would leave the machine unencrypted   b) to use up the time   c) because the key has two digits
+#hint q11: E8: which half stayed the same?
+q11: a
+
+# q12. Which machine or method ended DES?
+#    a) a virus   b) a computer from 1998 that simply tried all the keys   c) a stolen key
+#hint q12: E9: Deep Crack.
+q12: b
+
+# q13. Which key is the hardest to guess by trying?
+#    a) 128 bits   b) 64 bits   c) 56 bits
+#hint q13: E9: every bit doubles the work.
+q13: a
+
+# q14. What does CBC do before it encrypts a block?
+#    a) it asks for a new password   b) it mixes the block with the encrypted one before it   c) it throws away every second block
+#hint q14: E10: the chain.
+q14: b
+
+# q15. After a lot of traffic, two blocks of 64 bits come out the same. What is that called?
+#    a) a collision   b) a certificate   c) a round
+#hint q15: E10: the birthday problem.
+q15: a

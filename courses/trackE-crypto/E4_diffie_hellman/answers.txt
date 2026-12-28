@@ -1,0 +1,40 @@
+# E4: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E4
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You and Kim agree in public on a clock with 29 hours and the start number 2.
+#  Your secret number is 5. Which number do you send to Kim?
+#hint q1: Multiply by 2 again and again, and take the remainder on the clock of 29 after every step. 5 steps in all.
+q1: 3
+
+# q2. Kim sends you 24. What is your shared secret?
+#hint q2: Kim's number to the power of YOUR secret, on the same clock.
+q2: 7
+
+# q3. Check it from the other side: Kim's secret is 8. Kim takes your number (q1) to the power 8. What comes out?
+#hint q3: It should be the same number as q2. If not, one of the two went wrong.
+q3: 7
+
+# q4. Somebody listens to everything you two send. Which numbers do they know?
+#    a) the clock, the start number, and the two numbers you sent   b) only the clock   c) the clock, and both secret numbers
+#hint q4: The picture in part 2: what crosses the line in the middle?
+q4: a
+
+# q5. With small numbers, the listener can try every secret. Another pair uses clock 19 and start number 2, and one of them sends 14. What is their secret number?
+#hint q5: Make a list of 2^1, 2^2, 2^3, ... on the clock of 19, until you see it.
+q5: 7
+
+# q6. Why doesn't that work with real numbers?
+#    a) the numbers are written in another language   b) the clock has a number of hundreds of digits, so the list would never end   c) the start number is secret
+#hint q6: The idea, part 3.
+q6: b
+
+# q7. Somebody in the middle answers you and pretends to be Kim. Does Diffie-Hellman notice?
+#    a) yes, always   b) no: it makes a shared secret, but doesn't prove with whom
+#hint q7: 3e: which question isn't answered, "who are you?"
+q7: b
+
+# q8. What does HTTPS use to solve that? (2g)
+#    a) a longer secret number   b) a certificate   c) a firewall
+#hint q8: 2g: what ties a name to a key?
+q8: b

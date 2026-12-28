@@ -1,0 +1,37 @@
+# E7: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E7
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Shuffle the letters of WATER with the table 5 3 1 2 4.
+#hint q1: The first new letter is the 5th old one.
+q1: rtwae
+
+# q2. Your key is 1001110010. What is it after the shuffle P10?
+#hint q2: P10 is 3 5 2 7 4 10 1 9 8 6: the first new bit is the 3rd bit of the key.
+q2: 0100101101 | 01001 01101 | 0 1 0 0 1 0 1 1 0 1
+
+# q3. Cut it into two halves of 5, and turn each half 1 place to the left. Write all 10 bits.
+#hint q3: Turning left: the first bit of each half goes to the end of that half.
+q3: 1001011010 | 10010 11010 | 1 0 0 1 0 1 1 0 1 0
+
+# q4. Use the shuffle P8 on that. What is the first round key, K1? (8 bits.)
+#hint q4: P8 is 6 3 7 4 8 5 10 9. It leaves out places 1 and 2.
+q4: 10110001 | 1011 0001 | 1 0 1 1 0 0 0 1
+
+# q5. Go back to your answer to q3, and turn each half 2 more places to the left. Write all 10 bits.
+#hint q5: Start from q3, not from q4.
+q5: 0101001011 | 01010 01011 | 0 1 0 1 0 0 1 0 1 1
+
+# q6. Use P8 again. What is the second round key, K2?
+#hint q6: P8 on your answer to q5.
+q6: 00110011 | 0011 0011 | 0 0 1 1 0 0 1 1
+
+# q7. Does a shuffle alone hide a message well?
+#    a) yes   b) no: the same bits (or letters) are all still there
+#hint q7: WATER: could a friend guess it from the shuffled letters?
+q7: b
+
+# q8. Why does every round get its own key?
+#    a) so that the rounds don't all do the same thing   b) so that the key becomes longer and harder to guess   c) because computers like it
+#hint q8: How many real, different keys are there still? As many as the first key has.
+q8: a
