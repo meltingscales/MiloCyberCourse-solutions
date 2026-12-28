@@ -1,0 +1,35 @@
+# 6h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6h
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: harbor-4866
+
+# q1. Which command downloads a repository, with its whole history, for the first time?
+#hint q1: The idea, part 1: a copy to work in.
+q1: git clone
+
+# q2. What's the usual name of the place that you cloned from?
+#hint q2: The idea, part 1: git remote -v shows it.
+q2: origin
+
+# q3. Which command only looks what's new on the server, and changes nothing in your files?
+#    a) git pull   b) git push   c) git fetch   d) git merge
+#hint q3: The idea, part 2: pull does two things. Which one is only the first?
+q3: c
+
+# q4. Your push was rejected: "fetch first". Why?
+#    a) your password is wrong   b) the server has commits that you don't have yet   c) the server is full   d) your commit is empty
+#hint q4: The idea, part 3: Git doesn't throw away somebody else's work.
+q4: b
+
+# q5. What do you do about it?
+#    a) git push --force   b) git pull, and then git push   c) delete your clone   d) wait until tomorrow
+#hint q5: The idea, part 3: first bring the other work in.
+q5: b
+
+# q6. The server burns down. Three people have a clone. What's lost?
+#    a) everything   b) all but the last commit   c) at most what somebody pushed and nobody fetched yet
+#hint q6: The idea, part 1: what's in every clone?
+q6: c

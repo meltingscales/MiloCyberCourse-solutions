@@ -1,0 +1,81 @@
+# 6m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Where does Git keep the history of a project?
+#    a) in the hidden folder .git   b) in the Downloads folder   c) only on GitHub   d) in the names of the files
+#hint q1: 6a: inside the project's own folder.
+q1: a
+
+# q2. Which command turns an ordinary folder into a repository?
+#hint q2: 6c: the very first command.
+q2: git init | git init -b main | git init .
+
+# q3. Which command stages only   prices.txt ?
+#hint q3: 6c: name the file.
+q3: git add prices.txt | git stage prices.txt
+
+# q4. Which command shows the history, one line per commit?
+#hint q4: 6c: the short form of the log.
+q4: git log --oneline
+
+# q5. A diff shows   -lock 25   and   +lock 29   What costs a lock now? (only the number)
+#hint q5: 6d: minus was, plus is.
+q5: 29
+
+# q6. Which command shows one commit with its changes? Its id is   a1b2c3d
+#hint q6: 6d: show me this one.
+q6: git show a1b2c3d
+
+# q7. You didn't commit your changes in   notes.txt   and want the last committed version back. Which command?
+#hint q7: 6e: be sure, because this can't be undone.
+q7: git restore notes.txt | git checkout -- notes.txt | git checkout notes.txt
+
+# q8. Which command brings you to the existing branch   main ?
+#hint q8: 6f: switch, without -c.
+q8: git switch main | git checkout main
+
+# q9. The branch   sale   is merged. Which command deletes the branch?
+#hint q9: 6f: -d stands for delete.
+q9: git branch -d sale | git branch --delete sale
+
+# q10. You're stuck in a conflict and want to go back to before the merge. Which command?
+#hint q10: 6g: the emergency exit.
+q10: git merge --abort
+
+# q11. Which command gets new commits from the server AND merges them into your branch? (no arguments)
+#hint q11: 6h: fetch and merge in one.
+q11: git pull
+
+# q12. What does   git push --force   do that's dangerous?
+#    a) it's slow   b) it can throw away commits of others on the server   c) it deletes your own folder
+#hint q12: 6h: Git refuses for a reason.
+q12: b
+
+# q13. What's the difference between origin and upstream in a fork?
+#    a) origin is your copy on GitHub, upstream is the original   b) they're the same   c) origin is on your PC, upstream is a backup
+#hint q13: 6i: who owns which?
+q13: a
+
+# q14. What do you do first when a password was pushed to GitHub?
+#    a) write a .gitignore   b) delete the repository   c) change the password
+#hint q14: 6j: make the leaked one worthless.
+q14: c
+
+# q15. What does   ssh -T git@github.com   do?
+#    a) it deletes a key   b) it tests whether GitHub knows your key   c) it uploads your commits
+#hint q15: 6k: T for test (nearly).
+q15: b
+
+# q16. Which command lists only the commits that touched   pay.txt ?
+#hint q16: 6l: the log of one file.
+q16: git log -- pay.txt | git log pay.txt | git log --oneline -- pay.txt | git log --oneline pay.txt | git log -p -- pay.txt | git log -p pay.txt
+
+# q17. A commit at three in the night, with a harmless message, changes the payment page. What do you do?
+#    a) call the author a thief   b) delete the history   c) look at what changed, and ask the author in another way
+#hint q17: 3h: check a strange message through another channel.
+q17: c
+
+# q18. Git says   'git' is not recognized   Which kind of problem? (setup / folder / typo / permission)
+#hint q18: 0f: the tool isn't found.
+q18: setup

@@ -1,0 +1,43 @@
+# 6d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Before you commit: which setting did Omar stage? (its name, as in the file)
+#hint q1: git diff --staged
+q1: discount
+
+# q2. And which setting is changed, but not staged?
+#hint q2: git diff, without anything after it.
+q2: pay_to
+
+# q3. What should the number of the bank account be? Write the old one.
+#hint q3: The line with - is how it was.
+q3: nl-0417
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: kettle-8633
+
+# q4. In a diff, what does a line with + at the front mean?
+#    a) an important line   b) the line is new in this version   c) the line is right   d) two lines were added up
+#hint q4: The idea, part 1: minus was, plus is.
+q4: b
+
+# q5. You changed one word in a line. What does the diff show?
+#    a) only the word   b) one line with +   c) the old line with -, and the new line with +   d) nothing
+#hint q5: The idea, part 1: a diff works with whole lines.
+q5: c
+
+# q6. You ran   git add   on everything. What does   git diff   show now?
+#    a) all your changes   b) nothing   c) the last commit   d) an error
+#hint q6: The idea, part 2: which two places does it compare?
+q6: b
+
+# q7. Run   git show 98b5206   Which setting did that commit change?
+#hint q7: The lines with - and + are what changed in that commit.
+q7: open_online
+
+# q8. Why do you read git diff --staged before every commit?
+#    a) Git asks for it   b) it's the last look before a mistake or a secret is in the history   c) it makes the commit smaller
+#hint q8: The idea, part 3: the last look.
+q8: b

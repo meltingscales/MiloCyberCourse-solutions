@@ -1,0 +1,56 @@
+# 6l: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6l
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which commit changed the bank account? (the first 7 characters)
+#hint q1: git log --oneline -- pay.txt gives the commits of one file. Then git show each of them.
+q1: 7dd0e49
+
+# q2. What was the right account?
+#hint q2: The line with - in that commit.
+q2: nl-0417
+
+# q3. How many files did that commit touch?
+#hint q3: git show --stat and the id.
+q3: 3 | three
+
+# q4. At what time was it made? (like 14:30)
+#hint q4: git show and the id: the line Date.
+q4: 02:47
+
+# q5. What is wrong with the message of that commit?
+#    a) it has a spelling mistake   b) it tells only the harmless part   c) it's too long
+#hint q5: Compare the message with the list of files.
+q5: b
+
+# q6. The author is "Sam". Which detail doesn't fit Sam's other commits?
+#    a) the email address   b) the name   c) the language
+#hint q6: git log --author=Sam: compare the lines Author, letter by letter.
+q6: a
+
+# q7. Does this prove that Sam did it?
+#    a) yes, the name is there   b) no: everybody can type any name and address in Git's settings   c) no, because Sam was on holiday
+#hint q7: 6c: who decides which name is in a commit?
+q7: b
+
+# q8. Which file from that commit tries to steal something from customers?
+#hint q8: What does it ask them to send?
+q8: help.txt
+
+# q9. Later, Omar edited the payment page too, and didn't notice the false account. On which date? (day and month, like 9 November)
+#hint q9: The last commit in the log of pay.txt.
+q9: 18 november | november 18 | 18 nov | 18-11 | 18/11
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: falcon-2359
+
+# q10. What would have stopped this commit before it was on the website?
+#    a) a longer commit message   b) a pull request that a colleague has to read   c) a faster server
+#hint q10: 6i, part 3.
+q10: b
+
+# q11. The page is repaired. What's still open?
+#    a) nothing   b) customers who paid to the false account, and how somebody could push at all   c) only the spelling on the size page
+#hint q11: 3k: contain and recover. Who was harmed, and how did they get in?
+q11: b

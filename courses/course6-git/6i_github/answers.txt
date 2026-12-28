@@ -1,0 +1,35 @@
+# 6i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6i
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: dragon-2021
+
+# q1. What is a fork?
+#    a) your own copy of somebody else's repository, on GitHub   b) a branch with a mistake   c) a copy on a USB stick   d) a paid account
+#hint q1: The idea, part 1: whose copy, and where?
+q1: a
+
+# q2. In your copy of this course, which name does the ORIGINAL course usually get as a remote? (origin / upstream)
+#hint q2: The idea, part 1: the river flows down to you.
+q2: upstream
+
+# q3. Which command shows what's new in the original, after git fetch upstream, and before you merge?
+#hint q3: The idea, part 2: a log of what's between two points.
+q3: git log --oneline main..upstream/main | git log main..upstream/main | git log --oneline main..upstream/main --
+
+# q4. What is a pull request?
+#    a) a command that downloads files   b) a question to the owner: "here is my change, will you take it?"   c) a complaint   d) a backup
+#hint q4: The idea, part 3: you ask, and somebody else decides.
+q4: b
+
+# q5. Why does a company let a second person read every pull request?
+#    a) to make work slower   b) a second pair of eyes finds mistakes, and one stolen account can't change the program alone   c) GitHub demands it
+#hint q5: The idea, part 3. This is 3d again: layers.
+q5: b
+
+# q6. What runs the grader when you push?
+#    a) your own PC   b) your mentor   c) GitHub Actions, on a computer of GitHub
+#hint q6: The idea, part 4: who watches your push?
+q6: c

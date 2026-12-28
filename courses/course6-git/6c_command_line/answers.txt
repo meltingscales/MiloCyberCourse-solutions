@@ -1,0 +1,41 @@
+# 6c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6c
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: ember-8076
+
+# q1. Which command shows what changed, what's staged, and which branch you're on?
+#hint q1: The idea, part 1: the one that you can always type.
+q1: git status
+
+# q2. Which command puts   plan.txt   in the staging area?
+#hint q2: The idea, part 1: the second command.
+q2: git add plan.txt | git stage plan.txt | git add ./plan.txt
+
+# q3. And which command makes a commit with the message   Add the plan ?
+#hint q3: The idea, part 1: -m stands for message, and the message goes between quotes.
+q3: git commit -m "Add the plan" | git commit -m 'Add the plan'
+
+# q4. Which command shows the history with one line per commit?
+#hint q4: The idea, part 2: the short form of the log.
+q4: git log --oneline
+
+# q5. git status says   Untracked files: budget.txt   What does that mean?
+#    a) the file is damaged   b) Git sees it, but it has never been in a commit   c) the file is hidden   d) somebody deleted it
+#hint q5: The idea, part 2: Git doesn't follow it yet.
+q5: b
+
+# q6. The history fills the window, and the prompt doesn't come back. Which key gets you out?
+#hint q6: The idea, part 2: q for quit.
+q6: q | the q key | q key
+
+# q7. Git says   fatal: not a git repository   Which kind of problem is that? (setup / folder / typo / permission)
+#hint q7: Common mistakes: where is your terminal?
+q7: folder
+
+# q8. Your commits on GitHub are public. Which email address is best for them?
+#    a) your private one   b) your work one   c) the noreply address that GitHub gives you   d) somebody else's
+#hint q8: The idea, part 3: what ends up in every commit?
+q8: c

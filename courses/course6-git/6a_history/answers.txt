@@ -1,0 +1,42 @@
+# 6a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many commits does the handbook have?
+#hint q1: Count the lines in the History tab.
+q1: 7
+
+# q2. Who made the very first commit?
+#hint q2: The oldest one is at the bottom.
+q2: ruth
+
+# q3. What did a lock cost before Mia raised the price? (only the number)
+#hint q3: Click that commit. The red line with - is how it was.
+q3: 25
+
+# q4. Who changed the opening hours, and closes earlier now?
+#hint q4: Look for a message about Saturday, or click until you see hours.txt.
+q4: lena
+
+# q5. On which day in August did Mia add the lights? (only the number of the day)
+#hint q5: The date is next to the name.
+q5: 24
+
+# q6. What's the id of the commit "Check for stolen bikes first"? (the first 7 characters)
+#hint q6: GitHub Desktop shows the id of the commit that you clicked, next to the name of the person.
+q6: 6b33541
+
+# q7. Which question can a folder with   plan.docx, plan_v2.docx, plan_v2_final.docx   NOT answer?
+#    a) which files there are   b) who changed which line, and why   c) how big each file is
+#hint q7: The idea, part 1: what do you miss?
+q7: b
+
+# q8. What is a commit?
+#    a) a backup of the whole PC   b) a copy of the last file you opened   c) a saved step in the history, with who, when and why   d) a comment in a program
+#hint q8: The idea, part 2: what does one step hold?
+q8: c
+
+# q9. Where is the whole history of a repository kept?
+#    a) only on GitHub   b) in the hidden folder .git, inside the project's folder   c) in Windows   d) in the Recycle Bin
+#hint q9: The idea, part 3: a folder that you normally don't see.
+q9: b

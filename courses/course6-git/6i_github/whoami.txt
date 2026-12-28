@@ -1,0 +1,3 @@
+# 6i: write your GitHub username after the colon, in place of the placeholder. Save, and commit this file (that's part of the exercise).
+# It must be the name of the account that your fork is on.
+github_username: meltingscales

@@ -1,0 +1,35 @@
+# 6j: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6j
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Sam removed the login in the last commit. What is the password in it?
+#hint q1: The file is gone, and the history isn't: git log -p -- login.txt
+q1: tandem-bell-58
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: orchid-3022
+
+# q2. A real password was pushed to a public repository a minute ago. What do you do FIRST?
+#    a) delete the file and commit   b) change the password   c) make the repository private   d) hope that nobody saw it
+#hint q2: The idea, part 2: what makes the leaked one worthless?
+q2: b
+
+# q3. Why isn't a commit that deletes the file enough?
+#    a) deleting isn't possible in Git   b) the file comes back by itself   c) every older commit still has it, and so does every clone
+#hint q3: The idea, part 1: what did you just do yourself?
+q3: c
+
+# q4. A file is already in the repository. Then you put its name in .gitignore. What happens?
+#    a) Git deletes it   b) nothing: Git still follows it   c) it's removed from the history
+#hint q4: The idea, part 3: which files does the list work for?
+q4: b
+
+# q5. Which of these belongs in a repository?
+#    a) a password   b) a private key   c) a program that asks for the password when it starts   d) a list of customers
+#hint q5: The idea, part 4: the program can be public, and the secret can't.
+q5: c
+
+# q6. Which line in .gitignore ignores every file that ends in .tmp ?
+#hint q6: The idea, part 3: the star stands for any name.
+q6: *.tmp | **/*.tmp

@@ -1,0 +1,36 @@
+# 6b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6b
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: kettle-6645
+
+# q1. You changed five files, and three of them belong together. How many of the files go in the next commit?
+#    a) one   b) three   c) five, always
+#hint q1: The idea, part 3: one commit is one change that you can explain.
+q1: b
+
+# q2. Which message helps you most, a year from now?
+#    a) changes   b) Update prices.txt   c) asdf   d) Raise the lock price, the supplier did too
+#hint q2: The idea, part 3: the message says why.
+q2: d
+
+# q3. You saved a file in your editor, but you didn't commit it. Can Git bring this version back tomorrow, after you changed it again? (yes or no)
+#hint q3: The idea, part 1: saving and committing are two different things.
+q3: no
+
+# q4. What does the checkbox next to a file in GitHub Desktop decide?
+#    a) whether the file is deleted   b) whether it goes in the next commit   c) whether it's saved on the disk   d) who can read it
+#hint q4: The idea, part 2: the middle place.
+q4: b
+
+# q5. You committed, but you didn't push. Who can see that commit?
+#    a) everybody   b) everybody with a GitHub account   c) only somebody on this PC
+#hint q5: The idea, part 4: a commit stays where you made it.
+q5: c
+
+# q6. What's the danger of Discard changes?
+#    a) it deletes the whole history   b) your work since the last commit is gone   c) it publishes the file
+#hint q6: The idea, part 4: what does Git know about work that was never committed?
+q6: b

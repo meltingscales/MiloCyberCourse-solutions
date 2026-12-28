@@ -1,0 +1,36 @@
+# 6g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. During the merge: between which two lines of signs is YOUR side (main)?
+#    a) <<<<<<< and =======   b) ======= and >>>>>>>
+#hint q1: The idea, part 2: HEAD is where you are.
+q1: a
+
+# q2. Which of the two sides is completely right here?
+#    a) main   b) winter   c) neither: each of them has one right line and one old line
+#hint q2: Compare each side with what Ruth wrote.
+q2: c
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: orchid-1920
+
+# q3. When does Git report a conflict?
+#    a) when two branches exist   b) when two branches change the same place in a file in different ways   c) when a file is too big   d) when two people work on the same day
+#hint q3: The idea, part 1: when can't Git choose by itself?
+q3: b
+
+# q4. You're in the middle of a merge and lost. Which command puts everything back as it was before?
+#hint q4: The idea, part 3: the emergency exit.
+q4: git merge --abort
+
+# q5. You fixed the file and saved it. What comes next?
+#    a) git merge again   b) git add the file, and git commit   c) delete the other branch   d) nothing
+#hint q5: The idea, part 3: tell Git that it's solved.
+q5: b
+
+# q6. A colleague always clicks "Accept Current Change", without reading. What goes wrong?
+#    a) nothing   b) Git stops working   c) the work of the other person silently disappears
+#hint q6: The idea, part 2: what happens to the other half?
+q6: c

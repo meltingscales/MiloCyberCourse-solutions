@@ -1,0 +1,23 @@
+# 6m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6m
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. Before you change anything: how many commits does main have?
+#hint c1: 6c: git log --oneline, and count the lines.
+c1: 5
+
+# c2. Who made the commit on the branch new-route?
+#hint c2: 6f: git log new-route shows the history of that branch.
+c2: omar
+
+# c3. Which commit removed a rule from rules.txt? (the first 7 characters)
+#hint c3: 6l: the log of one file.
+c3: c4bcdbd
+
+# c4. Which file in the folder doesn't Git follow yet?
+#hint c4: 6c: git status.
+c4: phone-numbers.txt
+
+# code. The code that you get when the practice folder is right.
+#hint code: 6g: run the check in the practice folder. The first line without an x says what's missing (6e for the rule, 6g for the merge, 6j for the ignored file).
+code: needle-1329

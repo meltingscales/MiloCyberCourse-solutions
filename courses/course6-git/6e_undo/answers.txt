@@ -1,0 +1,35 @@
+# 6e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6e
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when the practice folder is right.
+#hint code: Run the check in the practice folder. The first line without an x says what's missing.
+code: harbor-8765
+
+# q1. You typed nonsense in   plan.txt   and didn't stage it. Which command brings the last committed version back?
+#hint q1: The idea, part 1: the first row of the table.
+q1: git restore plan.txt | git checkout -- plan.txt | git checkout plan.txt | git restore ./plan.txt
+
+# q2. You staged   secret.txt   by accident. Which command takes it out of the staging area, and leaves the file alone?
+#hint q2: The idea, part 1: the second row of the table.
+q2: git restore --staged secret.txt | git reset secret.txt | git reset head secret.txt | git rm --cached secret.txt | git restore --staged ./secret.txt
+
+# q3. What does   git revert   do?
+#    a) it deletes a commit from the history   b) it makes a new commit that does the opposite of an old one   c) it deletes the repository   d) it goes back one day
+#hint q3: The idea, part 2: the history gets longer, not shorter.
+q3: b
+
+# q4. Which of these can you NOT get back with Git?
+#    a) a file from a commit of last month   b) a commit that was reverted   c) changes that you never committed, after git restore
+#hint q4: The idea, part 3: what did Git never see?
+q4: c
+
+# q5. The commit that you want to undo is already on GitHub, and others have it. What do you use?
+#    a) git revert   b) git reset --hard   c) delete the folder .git
+#hint q5: The idea, part 2: don't change a history that others already have.
+q5: a
+
+# q6. Why is it good for security that a revert leaves the old commit visible?
+#    a) it's faster   b) you can still see what happened, who did it, and when   c) it hides the mistake
+#hint q6: Think of 3k: what do you need after an incident?
+q6: b

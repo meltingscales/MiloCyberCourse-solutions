@@ -1,0 +1,81 @@
+# 6m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does a commit hold?
+#    a) only the names of files   b) the state of the files, with who, when and why   c) the whole PC   d) only the last line that changed
+#hint q1: 6a: one step in the history.
+q1: b
+
+# q2. Which command downloads a full copy of a repository from a server? (just the command, no address)
+#hint q2: 6h: for the first time.
+q2: git clone
+
+# q3. You want ALL your changes in the current folder in the next commit. Which command stages them?
+#hint q3: 6c: a dot stands for "this folder" (1c).
+q3: git add . | git add -A | git add --all | git add *
+
+# q4. Which command makes a commit with the message   hi ?
+#hint q4: 6c: -m stands for message.
+q4: git commit -m "hi" | git commit -m 'hi' | git commit -m hi
+
+# q5. Which command shows changes that you have NOT staged yet? (no arguments)
+#hint q5: 6d: it compares your folder with the staging area.
+q5: git diff
+
+# q6. Which command shows what will be in the next commit, line by line?
+#hint q6: 6d: the last look before you commit.
+q6: git diff --staged | git diff --cached
+
+# q7. Commit   a1b2c3d   was a mistake, and everybody already has it. Which command undoes it?
+#hint q7: 6e: a new commit that does the opposite.
+q7: git revert a1b2c3d | git revert --no-edit a1b2c3d
+
+# q8. Which command makes a branch   feature   and switches to it?
+#hint q8: 6f: make and switch in one.
+q8: git switch -c feature | git checkout -b feature | git switch --create feature
+
+# q9. You're on main and type   git merge sale   Which branch changes?
+#hint q9: 6f: you bring the other branch to where you are.
+q9: main
+
+# q10. In a conflict, what's between   =======   and   >>>>>>> ?
+#    a) your side   b) the side of the branch that you're merging   c) the right answer   d) an old backup
+#hint q10: 6g: HEAD is above the line.
+q10: b
+
+# q11. Which command uploads your commits? (no arguments)
+#hint q11: 6h: up to the server.
+q11: git push
+
+# q12. Your push is rejected because a colleague was first. What do you do?
+#    a) push with --force   b) pull, and push again   c) delete the commit of your colleague
+#hint q12: 6h: first bring the other work in.
+q12: b
+
+# q13. You want your change in a project of somebody else. What do you open on GitHub?
+#    a) an issue with your password   b) a pull request   c) a second account
+#hint q13: 6i: ask the owner to take your change.
+q13: b
+
+# q14. A private key was in a commit, and that commit was pushed. Is it enough to remove the file with a new commit? (yes or no)
+#hint q14: 6j: the history still has it.
+q14: no
+
+# q15. Which file may everybody see: id_ed25519 or id_ed25519.pub ?
+#hint q15: 6k: pub stands for public.
+q15: id_ed25519.pub
+
+# q16. A commit says "Author: Ruth". What does that prove?
+#    a) that Ruth made it   b) that Ruth was logged in to Windows   c) nothing by itself: anybody can set that name
+#hint q16: 6l: who decides which name is in a commit?
+q16: c
+
+# q17. A commit id is a hash. What happens to it if somebody changes one letter in an old commit?
+#    a) it stays the same   b) it becomes a different id   c) it gets longer
+#hint q17: 3f: change a little, and the hash is completely different.
+q17: b
+
+# q18. You're in   C:\work\shop\docs   Which command brings you one folder up?
+#hint q18: 1b: two dots.
+q18: cd ..

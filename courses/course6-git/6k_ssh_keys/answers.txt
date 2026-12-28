@@ -1,0 +1,43 @@
+# 6k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 6k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which command makes a new key pair of the type ed25519?
+#hint q1: The idea, part 2: -t stands for type.
+q1: ssh-keygen -t ed25519
+
+# q2. What's the name of the file that you must NEVER share?
+#hint q2: The idea, part 1: the one without anything behind it.
+q2: id_ed25519 | ~/.ssh/id_ed25519 | .ssh/id_ed25519
+
+# q3. And the name of the file that GitHub gets?
+#hint q3: The idea, part 1: pub stands for public.
+q3: id_ed25519.pub | ~/.ssh/id_ed25519.pub | .ssh/id_ed25519.pub
+
+# q4. Somebody gets a copy of your public key. What do you do?
+#    a) nothing: it's public   b) take the key off GitHub at once, and make a new pair   c) change your GitHub password
+#hint q4: The idea, part 1: what can you do with a lock, without the key?
+q4: a
+
+# q5. Somebody gets a copy of your PRIVATE key. What do you do?
+#    a) nothing: it's public   b) take the key off GitHub at once, and make a new pair   c) change your GitHub password
+#hint q5: The idea, part 1: now they can open everything that has your lock.
+q5: b
+
+# q6. What is the passphrase for?
+#    a) it's your GitHub password   b) it makes the key longer   c) a stolen key file is useless without it
+#hint q6: The idea, part 2: the key file is locked itself.
+q6: c
+
+# q7. The first time, SSH shows a fingerprint and asks if you want to continue. What do you do?
+#    a) type yes without reading   b) compare it with the one on GitHub's own page   c) type no, and stop
+#hint q7: The idea, part 3: who's at the other end?
+q7: b
+
+# q8. Which command tests whether GitHub knows your key?
+#hint q8: Try it, step 5.
+q8: ssh -T git@github.com | ssh git@github.com
+
+# q9. What's the SSH address of the repository   https://github.com/meltingscales/MiloCyberCourse ?
+#hint q9: The idea, part 4: git@github.com, a colon, the owner, a slash, the name.
+q9: git@github.com:meltingscales/MiloCyberCourse.git | git@github.com:meltingscales/MiloCyberCourse | ssh://git@github.com/meltingscales/MiloCyberCourse.git
