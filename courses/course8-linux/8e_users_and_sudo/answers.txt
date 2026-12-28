@@ -1,0 +1,37 @@
+# 8e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8e
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: pepper-2361
+
+# q1. In passwd-copy.txt: which user number (UID) does root have?
+#hint q1: The idea, part 1: the third field.
+q1: 0
+
+# q2. Which account in passwd-copy.txt was made for a job, and has a number below 1000 and the word backup in its name?
+#hint q2: grep backup passwd-copy.txt
+q2: backup-job
+
+# q3. Nobody can log in with that account. Which program is its shell? (the whole path)
+#hint q3: The idea, part 1: the last field.
+q3: /usr/sbin/nologin
+
+# q4. In group-copy.txt: who may use sudo?
+#hint q4: The line of the group sudo.
+q4: omar
+
+# q5. And who is in the group workshop?
+#hint q5: The line of the group workshop.
+q5: lena
+
+# q6. What does sudo do?
+#    a) it logs you in as another person for good   b) it runs one command as root, and writes it in a log   c) it switches off the permissions
+#hint q6: The idea, part 2.
+q6: b
+
+# q7. A website program runs under its own account, www-data, and not as root. Why?
+#    a) it's faster   b) if somebody breaks into the program, they only get what www-data may do   c) root can't run programs
+#hint q7: The idea, part 3. This is 0e again: least privilege.
+q7: b

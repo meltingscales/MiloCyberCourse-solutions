@@ -24,6 +24,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `tools/gen_course3.py` does it for course3-securityFoundations. It needs the course repo's path, because it uses that course's `crypto_lab.py` for the codes and hashes.
 * `tools/gen_course01.py` also writes the assessments of course0 and course1 (0g, 1h), with the practice PC and the two offices.
 * `tools/gen_course6.py` does it for course6-git. It builds the course's practice repositories in a temporary folder and reads the commit ids from there.
+* `tools/gen_course8.py` does it for course8-linux, and counts the answers in the logs that the course's `linux_lab.py` makes.
 * `tools/gen_course7.py` does it for course7-practicalSecurity. It makes the logs too, and counts the answers in them.
 * `tools/gen_trackE.py` does it for trackE-crypto. It needs the course repo's path too: every answer is calculated with that track's `by_hand.py`.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's

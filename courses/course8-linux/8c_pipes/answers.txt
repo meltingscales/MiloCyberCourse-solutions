@@ -1,0 +1,42 @@
+# 8c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many lines does visits.log have?
+#hint q1: wc -l visits.log
+q1: 418
+
+# q2. How many of them have the status 404?
+#hint q2: grep " 404" visits.log | wc -l   (with the space, so a time or an address doesn't count)
+q2: 87
+
+# q3. How many different addresses visited the website?
+#hint q3: cut out the second field, sort, uniq, and count the lines
+q3: 9
+
+# q4. One address tried pages that a visitor never asks for, like /admin.php. Which address?
+#hint q4: Look at the lines with 404, or grep admin.
+q4: 203.0.113.77
+
+# q5. Did it find something? Write the page that it got with status 200, or no.
+#hint q5: grep the address, and then grep " 200" in what's left
+q5: /old/customers.csv
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: ladder-1654
+
+# q6. What does the sign | do?
+#    a) it writes to a file   b) it gives the output of one command to the next one   c) it stops a command   d) it means "or"
+#hint q6: The idea, part 1: a pipe.
+q6: b
+
+# q7. Why does   sort   come before   uniq ?
+#    a) it looks nicer   b) uniq only sees equal lines that stand next to each other   c) uniq can't read files
+#hint q7: The idea, part 2: what does uniq compare?
+q7: b
+
+# q8. What's the danger of   > list.txt   when list.txt exists already?
+#    a) none   b) the old text is gone   c) the new text is added at the end
+#hint q8: The idea, part 3: one > or two.
+q8: b

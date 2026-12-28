@@ -1,0 +1,39 @@
+# 8h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8h
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: needle-5182
+
+# q1. Which command shows the folders in which Linux looks for programs?
+#hint q1: The idea, part 1. The same variable as in 1f.
+q1: echo $PATH | echo "$PATH" | printenv PATH
+
+# q2. You typed   color=green   How do you show the value?
+#hint q2: The idea, part 1: the dollar sign.
+q2: echo $color | echo "$color"
+
+# q3. What does   export   add?
+#    a) the variable is kept forever   b) programs that you start from here can see it too   c) it's sent to another PC
+#hint q3: The idea, part 2: who can see it?
+q3: b
+
+# q4. You close the terminal and open a new one. Is the variable from export still there? (yes or no)
+#hint q4: The idea, part 2: for how long?
+q4: no
+
+# q5. What is the first line   #!/bin/bash   for?
+#    a) it's a comment for people   b) it says which program reads the script   c) it makes the script run as root
+#hint q5: The idea, part 3.
+q5: b
+
+# q6. folder="my notes"   Why does   rm -r $folder   without quotes do something dangerous?
+#    a) it doesn't   b) Linux sees two names, my and notes, and deletes those   c) rm can't delete folders
+#hint q6: The idea, part 3: what does a space do on the command line (1c)?
+q6: b
+
+# q7. A program needs a password. Where is the best place?
+#    a) in the script, so it's never lost   b) in an environment variable or in a file that only this account can read   c) in a comment
+#hint q7: The idea, part 2, and 6j: secrets don't belong in the program.
+q7: b

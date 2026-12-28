@@ -1,0 +1,35 @@
+# 8a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8a
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: bridge-7223
+
+# q1. What is Ubuntu?
+#    a) a program for Windows   b) a distribution: Linux, with programs and settings chosen for you   c) another name for the terminal   d) a virus scanner
+#hint q1: The idea, part 1: Linux itself is only the kernel.
+q1: b
+
+# q2. Which command shows the name of the account that you're using?
+#hint q2: Try it: the first command.
+q2: whoami | id -un
+
+# q3. The prompt is   kim@laptop:~$   Which folder is Kim in?
+#    a) the main folder of the disk   b) Kim's home folder   c) a folder called laptop
+#hint q3: The idea, part 3: what does the ~ stand for?
+q3: b
+
+# q4. You type your password after sudo, and nothing appears on the screen. What's wrong?
+#    a) the keyboard   b) nothing: Linux doesn't show it   c) the password is too short
+#hint q4: The idea, part 3: the last line.
+q4: b
+
+# q5. What is C:\Users\Kim called when you're in WSL?
+#hint q5: The idea, part 2: your Windows disk is under /mnt/c.
+q5: /mnt/c/Users/Kim | /mnt/c/Users/Kim/
+
+# q6. You break your Ubuntu in WSL completely. What happens to your files in Windows, under C:\ ?
+#    a) they're gone too   b) nothing, unless you changed them under /mnt/c   c) they become Linux files
+#hint q6: The idea, part 2: two systems, and one bridge.
+q6: b

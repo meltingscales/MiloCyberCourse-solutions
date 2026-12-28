@@ -1,0 +1,40 @@
+# 8b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What's the name of this server? (It's in a file in etc.)
+#hint q1: cat etc/hostname
+q1: harbor-web
+
+# q2. There's a hidden file in home/omar. What's its name?
+#hint q2: ls -a shows names that start with a dot.
+q2: .reminder
+
+# q3. Lena has two files with nearly the same name. On which day is the meeting, according to notes.txt (small n)?
+#hint q3: Linux sees the difference between N and n.
+q3: friday
+
+# q4. Find the file price-list.txt. In which folder is it? (the path from the folder server, like etc/ssh)
+#hint q4: find . -name price-list.txt
+q4: var/backups/2026-11 | ./var/backups/2026-11 | var/backups/2026-11/ | ./var/backups/2026-11/
+
+# q5. Which order failed on 7 December? (the number)
+#hint q5: Logs are in var/log.
+q5: 5103
+
+# q6. Where do you look first for the settings of a program? (the path of the folder)
+#hint q6: The idea, part 2: the table.
+q6: /etc | /etc/
+
+# q7. And for logs?
+#hint q7: The idea, part 2: the table.
+q7: /var/log | /var/log/
+
+# q8. What is / on Linux?
+#    a) the folder in which everything else is   b) the home folder of root   c) the same as C:\Windows
+#hint q8: The idea, part 1: one tree.
+q8: a
+
+# q9. You're reading a long text in   less   . Which key brings you back?
+#hint q9: The idea, part 3. It's the same key as in git log.
+q9: q | the q key

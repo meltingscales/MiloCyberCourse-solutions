@@ -1,0 +1,23 @@
+# 8o: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8o
+# Multiple choice: write just the letter, like  q1: b
+
+# c1. From which address did somebody get in with a password?
+#hint c1: 8k: grep "Accepted password"
+c1: 203.0.113.31
+
+# c2. With which account?
+#hint c2: 8k: the same line.
+c2: pia
+
+# c3. How many times did that address fail?
+#hint c3: 8c: grep the address, and count only the lines with Failed.
+c3: 44
+
+# c4. Which file in the folder server can everybody change? (the path from server, like etc/hostname)
+#hint c4: 8m: find . -type f -perm -o=w
+c4: srv/finance/accounts.txt | ./srv/finance/accounts.txt
+
+# code. The code that you get when the server is repaired.
+#hint code: 8m: run the check in the practice folder. The first line without an x says what's missing (8j for the task, 8l for the setting, 8d for the file).
+code: kettle-6787

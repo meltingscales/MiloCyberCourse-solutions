@@ -1,0 +1,38 @@
+# 8j: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8j
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: needle-5061
+
+# q1. In server-crontab.txt: at what time does the backup run? (like 14:05)
+#hint q1: The first field is the minute, the second one the hour.
+q1: 02:30 | 2:30
+
+# q2. On which day of the week does the weekly report run?
+#hint q2: The fifth field: 1.
+q2: monday | mon | mondays
+
+# q3. How often does shop-report run?
+#    a) every day   b) every week   c) every month   d) every year
+#hint q3: The third field is the day of the month.
+q3: c
+
+# q4. One line doesn't belong there. From which address does it get something?
+#hint q4: Which line downloads and runs a script (8f)?
+q4: 198.51.100.66
+
+# q5. How many minutes are there between two runs of that line?
+#hint q5: */5 in the first field.
+q5: 5 | five
+
+# q6. Why do attackers like scheduled tasks?
+#    a) they're fast   b) the program comes back by itself, also after you stopped it or restarted the computer   c) nobody can read them
+#hint q6: The idea, part 3.
+q6: b
+
+# q7. What does   0 12 * * 0   mean?
+#    a) every day at 12:00   b) Sunday at 12:00   c) every 12 minutes   d) the 12th of every month
+#hint q7: The idea, part 1: the fifth field, 0 is Sunday.
+q7: b

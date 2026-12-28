@@ -1,0 +1,81 @@
+# 8o: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8o
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. In which folder are the settings of the system?
+#hint q1: 8b: one of the folders directly under /
+q1: /etc | /etc/
+
+# q2. Which command shows ALL files in a folder, also the hidden ones? (without other details)
+#hint q2: 8b: a stands for all.
+q2: ls -a | ls -A | ls --all
+
+# q3. Which command counts the lines of   shop.log ?
+#hint q3: 8c: word count, but with l for lines.
+q3: wc -l shop.log | wc --lines shop.log | wc -l < shop.log
+
+# q4. Which command shows only the lines of   shop.log   with the word   failed ?
+#hint q4: 8c: search in a text.
+q4: grep failed shop.log | grep "failed" shop.log | grep 'failed' shop.log
+
+# q5. Which number is   rw-r--r-- ?
+#hint q5: 8d: r is 4, w is 2, x is 1.
+q5: 644
+
+# q6. Which command makes   go.sh   runnable for its owner?
+#hint q6: 8d: u for the owner, x for run.
+q6: chmod u+x go.sh | chmod 700 go.sh | chmod 755 go.sh | chmod +x go.sh | chmod 744 go.sh
+
+# q7. Which command puts the user   kim   in the group   sales ? (as root)
+#hint q7: 8e: a for add, G for groups.
+q7: sudo usermod -aG sales kim | usermod -aG sales kim | sudo adduser kim sales | adduser kim sales | sudo usermod -a -G sales kim | sudo gpasswd -a kim sales
+
+# q8. What goes wrong with   usermod -G sales kim   , without the a ?
+#    a) nothing   b) kim loses all the other groups   c) the group is deleted
+#hint q8: 8e: common mistakes.
+q8: b
+
+# q9. Which command installs the package   nginx ?
+#hint q9: 8f: apt, and what you want.
+q9: sudo apt install nginx | apt install nginx | sudo apt-get install nginx | sudo apt install -y nginx
+
+# q10. Process 812 doesn't react to a normal kill. Which command ends it at once?
+#hint q10: 8g: the number that can't be refused.
+q10: kill -9 812 | sudo kill -9 812 | kill -KILL 812 | kill -s KILL 812
+
+# q11. What does   $HOME   stand for in a command?
+#    a) the word HOME   b) the value of the variable HOME: your home folder   c) the price of a home
+#hint q11: 8h: the dollar sign.
+q11: b
+
+# q12. A service has to run after every restart. Which word do you use with systemctl? (start / enable / status / reload)
+#hint q12: 8i: now, or after a restart?
+q12: enable
+
+# q13. At what time does   20 4 * * *   run? (hh:mm)
+#hint q13: 8j: minute first.
+q13: 04:20 | 4:20
+
+# q14. Which command shows the messages of the service   nginx ?
+#hint q14: 8k: -u for unit.
+q14: journalctl -u nginx | sudo journalctl -u nginx | journalctl -u nginx.service | sudo journalctl -u nginx.service
+
+# q15. With which setting does an SSH server only accept keys?
+#    a) PermitRootLogin yes   b) PasswordAuthentication no   c) Port 22
+#hint q15: 8l: what do you switch off?
+q15: b
+
+# q16. Which file is the biggest problem?
+#    a) a public web page with r-- for others   b) a script with rwx for others, that root runs every night   c) a private note with nothing for others
+#hint q16: 8m: who can change it, and who runs it?
+q16: b
+
+# q17. After a break-in, you find a second account with the user number 0. What is it?
+#    a) a normal user   b) root, under another name   c) an empty account
+#hint q17: 8n: what does Linux look at, the name or the number?
+q17: b
+
+# q18. Somebody wants to delete the log, "to clean up". What do you say?
+#    a) good idea   b) no: it's the evidence   c) only the lines with errors
+#hint q18: 3k: first secure what you'll need later.
+q18: b

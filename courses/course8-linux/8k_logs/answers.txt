@@ -1,0 +1,44 @@
+# 8k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many lines in auth.log say   Failed password ?
+#hint q1: grep -c "Failed password" auth.log
+q1: 136
+
+# q2. Which address has the most of them?
+#hint q2: The same line of commands as in 8c. In "Try it" is a way to cut out the address.
+q2: 198.51.100.200
+
+# q3. Did that address ever get in? (yes or no)
+#hint q3: grep Accepted auth.log
+q3: no
+
+# q4. One password was accepted. For which account?
+#hint q4: grep "Accepted password" auth.log
+q4: lena
+
+# q5. From which address?
+#hint q5: The same line.
+q5: 203.0.113.50
+
+# q6. At what time, as written in the log? (hh:mm)
+#hint q6: The time is between the T and the seconds.
+q6: 02:14 | 2:14
+
+# q7. The shop's clock is one hour ahead of UTC in winter. What time was it in the shop? (hh:mm)
+#hint q7: +00:00 in the log means UTC. This is 7j again.
+q7: 03:14 | 3:14
+
+# q8. Which file did the attacker read with sudo? (the whole path)
+#hint q8: grep sudo auth.log, and look for COMMAND=
+q8: /etc/shadow
+
+# q9. The other logins of this account say   Accepted publickey   . Why is   Accepted password   at night a reason to call?
+#    a) passwords are always wrong   b) it's different from what's normal for this person   c) a key is slower
+#hint q9: The idea, part 3: know what's normal (3j).
+q9: b
+
+# q10. Which command shows only the messages of the service ssh, on a computer with systemd?
+#hint q10: The idea, part 1: -u, as in 8i.
+q10: journalctl -u ssh | sudo journalctl -u ssh | journalctl -u ssh.service | sudo journalctl -u ssh.service

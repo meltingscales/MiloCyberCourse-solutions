@@ -1,0 +1,82 @@
+# 8o: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8o
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. In which folder are the logs?
+#hint q1: 8b: var, for things that vary.
+q1: /var/log | /var/log/
+
+# q2. Which command looks for a file called   prices.txt   in this folder and everything under it?
+#hint q2: 8b: find, where, and what.
+q2: find . -name prices.txt | find -name prices.txt | find . -name "prices.txt" | find . -name 'prices.txt'
+
+# q3. Which command shows the last 10 lines of   shop.log ?
+#hint q3: 8c: the end of an animal.
+q3: tail shop.log | tail -10 shop.log | tail -n 10 shop.log | tail -n10 shop.log
+
+# q4. sort names.txt | uniq -c   What does it show?
+#    a) every name once, with how often it's there   b) only names that are there once   c) the names backwards
+#hint q4: 8c: c stands for count.
+q4: a
+
+# q5. Which number is   rwx------ ?
+#hint q5: 8d: r is 4, w is 2, x is 1.
+q5: 700
+
+# q6. Which command makes   keys.txt   readable and writable for you, and nothing for the others?
+#hint q6: 8d: three digits: you, the group, the others.
+q6: chmod 600 keys.txt | chmod u=rw,go= keys.txt | chmod 0600 keys.txt
+
+# q7. Which command makes a new user   kim   , with a home folder and a password?
+#hint q7: 8e: the friendly one, not useradd.
+q7: sudo adduser kim | adduser kim
+
+# q8. What's a service account?
+#    a) the account of the help desk   b) an account that a program runs under, and nobody logs in with   c) an account that you pay for
+#hint q8: 8e: www-data is one.
+q8: b
+
+# q9. What do you type before   sudo apt install   to get the newest list of packages?
+#hint q9: 8f: update or upgrade?
+q9: sudo apt update | apt update | sudo apt-get update
+
+# q10. Which command shows all running processes, of all users?
+#hint q10: 8g: three letters after ps.
+q10: ps aux | ps -ef | ps -aux | ps -e | ps ax
+
+# q11. Which line is the first one in a bash script?
+#hint q11: 8h: it names the program that reads the script.
+q11: #!/bin/bash | #!/usr/bin/env bash
+
+# q12. ss -tln shows a database on 0.0.0.0:3306. Only the website on the same computer uses it. What should it be?
+#    a) 127.0.0.1:3306   b) 0.0.0.0:80   c) it's fine
+#hint q12: 8i: who needs to reach it?
+q12: a
+
+# q13. On which day does   0 9 * * 5   run?
+#hint q13: 8j: the fifth field, counted from Sunday = 0.
+q13: friday | fri | fridays
+
+# q14. grep -c "Failed password" auth.log   What do you get?
+#    a) the lines   b) a number: how many lines have that text   c) the passwords
+#hint q14: 8k: c stands for count.
+q14: b
+
+# q15. Your key doesn't work, and the server's log says that ~/.ssh is open for others. Which command repairs it?
+#hint q15: 8l: a folder that's only yours.
+q15: chmod 700 ~/.ssh | chmod go= ~/.ssh | chmod go-rwx ~/.ssh
+
+# q16. Which is the best first question about an open port?
+#    a) which color does it have   b) who needs this   c) how old is it
+#hint q16: 8m: fewer doors.
+q16: b
+
+# q17. You removed the attacker's scheduled task. What do you look for next?
+#    a) nothing   b) other ways back in: accounts, keys, services   c) a new wallpaper
+#hint q17: 8n: one way back is rarely the only one.
+q17: b
+
+# q18. Git, GitHub and SSH: where does a PRIVATE key belong?
+#    a) in the repository   b) on GitHub   c) only on your own computer
+#hint q18: 6k: the one without .pub
+q18: c

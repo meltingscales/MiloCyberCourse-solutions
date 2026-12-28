@@ -1,0 +1,33 @@
+# 8f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8f
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: needle-2206
+
+# q1. Which command gets the newest LIST of packages, and installs nothing?
+#hint q1: The idea, part 2: update or upgrade?
+q1: sudo apt update | apt update | sudo apt-get update | apt-get update
+
+# q2. And which one installs the newer versions?
+#hint q2: The idea, part 2: update or upgrade?
+q2: sudo apt upgrade | apt upgrade | sudo apt-get upgrade | apt-get upgrade | sudo apt full-upgrade
+
+# q3. In upgradable.txt: how many of the packages are security updates?
+#hint q3: grep -c security upgradable.txt
+q3: 2 | two
+
+# q4. One of those is a program to log in from outside. Which package?
+#hint q4: 6k: what's the name of that protocol?
+q4: openssh-server
+
+# q5. How does apt know that nobody changed a package on the way?
+#    a) it asks you   b) the list of packages is signed, and has the hash of every package   c) packages can't be changed
+#hint q5: The idea, part 1: a signature and a hash (3f).
+q5: b
+
+# q6. A website says:   curl http://example.com/install.sh | sudo bash   What does that do?
+#    a) it only downloads a file   b) it runs whatever that website sends, as root, without you having seen it   c) it installs a signed package
+#hint q6: The idea, part 3: read it from the left to the right.
+q6: b

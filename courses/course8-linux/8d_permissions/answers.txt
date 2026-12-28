@@ -1,0 +1,35 @@
+# 8d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8d
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: orchid-2354
+
+# q1. -rw-r-----   What may the group do?
+#    a) read and change   b) only read   c) nothing
+#hint q1: The idea, part 1: the second group of three.
+q1: b
+
+# q2. -rw-r-----   Which number is that?
+#hint q2: The idea, part 2: r is 4, w is 2, x is 1. Add them up, three times.
+q2: 640
+
+# q3. What does 755 look like in letters? (nine signs, like rw-r--r--)
+#hint q3: The idea, part 2: 7 = 4+2+1, 5 = 4+1.
+q3: rwxr-xr-x | -rwxr-xr-x
+
+# q4. A script says   Permission denied   when you type ./report.sh   and you're the owner. What's missing?
+#    a) the r   b) the w   c) the x
+#hint q4: The idea, part 1: the third letter.
+q4: c
+
+# q5. Somebody on the internet writes: "just type chmod 777". Why is that a bad idea?
+#    a) it's too slow   b) then everybody can change the file, also an attacker with any small account   c) 777 doesn't exist
+#hint q5: The idea, part 3.
+q5: b
+
+# q6. On a folder, what does x allow?
+#    a) running the folder   b) going into it   c) deleting it
+#hint q6: The idea, part 3: folders are a little different.
+q6: b

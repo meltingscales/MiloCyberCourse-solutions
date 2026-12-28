@@ -1,0 +1,53 @@
+# 8n: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8n
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. From which address did the attacker get in?
+#hint q1: grep Accepted var/log/auth.log. Which one isn't a key?
+q1: 203.0.113.99
+
+# q2. With which account?
+#hint q2: The same line.
+q2: mia
+
+# q3. How many times did that address fail before?
+#hint q3: grep the address, and count the lines with Failed.
+q3: 52
+
+# q4. What time was it in the shop? (The log is in UTC, and the shop is one hour ahead. hh:mm)
+#hint q4: 8k, and 7j.
+q4: 02:37 | 2:37
+
+# q5. Which account did the attacker make?
+#hint q5: Look what happened in the minutes after the login.
+q5: support
+
+# q6. What makes that account so dangerous?
+#    a) its name   b) it has the user number 0, so for Linux it IS root   c) it has a home folder
+#hint q6: 8e, part 1: the third field.
+q6: b
+
+# q7. What's the name of the file with the attacker's scheduled task?
+#hint q7: ls etc/cron.d, and cat what you don't know.
+q7: logcheck
+
+# q8. From which address does that task get its commands?
+#hint q8: cat the file.
+q8: 198.51.100.66
+
+# q9. Every SSH key ends with a comment. What's the comment of the key that doesn't belong to the shop?
+#hint q9: home/omar/.ssh/authorized_keys
+q9: m4x@vps-4471
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: pepper-7175
+
+# q10. Somebody only changes Mia's password. How many ways back in did the attacker still have? (count the ones that you removed)
+#hint q10: An account, a key and a task.
+q10: 3 | three
+
+# q11. What's the safest thing to do with the real server?
+#    a) nothing, it's clean now   b) install it again, from a backup of before the break-in, and change every password and key   c) give it a new name
+#hint q11: The attacker was root. Can you be sure that you found everything (3k)?
+q11: b

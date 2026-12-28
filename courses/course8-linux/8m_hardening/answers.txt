@@ -1,0 +1,34 @@
+# 8m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. listening.txt: which port is for a very old way to log in, that sends everything readable?
+#hint q1: The program's name starts with telnet.
+q1: 23
+
+# q2. Which program should somebody have switched off long ago? (its name)
+#hint q2: Who needs it?
+q2: old-test-shop
+
+# q3. The database listens on 127.0.0.1. Is that all right? (yes or no)
+#hint q3: 8i, part 3: who can reach that address?
+q3: yes
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: jungle-2516
+
+# q4. Everybody could change opt/backup.sh. Why is that worse than a file that everybody can read?
+#    a) it isn't   b) root runs it every night, so anybody could make root run anything   c) scripts are bigger
+#hint q4: Who runs it? See etc/cron.d/backup.
+q4: b
+
+# q5. In which order?
+#    a) change everything at once, then test   b) make a backup, change one thing, test, go on   c) change it on Friday evening, and go home
+#hint q5: The idea, part 3.
+q5: b
+
+# q6. What does hardening NOT do?
+#    a) close doors that nobody needs   b) make a break-in impossible   c) make a stolen account less useful
+#hint q6: The idea, part 1. This is 3d again.
+q6: b

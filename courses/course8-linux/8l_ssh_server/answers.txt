@@ -1,0 +1,35 @@
+# 8l: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8l
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: orchid-2229
+
+# q1. Which file on the SERVER has the list of public keys that may log in? (the path, starting with ~)
+#hint q1: The idea, part 1.
+q1: ~/.ssh/authorized_keys
+
+# q2. Which command copies your public key to the account   omar   on the server   harbor-web ?
+#hint q2: The idea, part 1: the person, an @, the server.
+q2: ssh-copy-id omar@harbor-web
+
+# q3. You change the settings of the SSH server on a computer far away. What do you do before you close your window?
+#    a) nothing   b) log in from a second window, to see that it still works   c) restart the computer
+#hint q3: The idea, part 3: don't lock yourself out.
+q3: b
+
+# q4. Why switch off passwords, if everybody has a good one?
+#    a) keys are shorter   b) then there's nothing to guess, and nothing to steal with a false login page   c) passwords cost money
+#hint q4: The idea, part 2, and 6k.
+q4: b
+
+# q5. Why may root not log in directly?
+#    a) root has no home folder   b) everybody knows that name, and you couldn't see WHICH person it was   c) root is too slow
+#hint q5: The idea, part 2: what do you lose in the log?
+q5: b
+
+# q6. Which command copies   report.txt   to Omar's home folder on harbor-web?
+#    a) cp report.txt omar   b) scp report.txt omar@harbor-web:   c) ssh report.txt
+#hint q6: The idea, part 1: cp, with an s for secure.
+q6: b

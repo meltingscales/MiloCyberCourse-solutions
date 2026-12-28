@@ -1,0 +1,38 @@
+# 8i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The service doesn't start. Which code does   systemctl status   show, next to status= ? (like 203/EXEC)
+#hint q1: Look for the words code=exited, status=
+q1: 217/USER
+
+# q2. Which setting in bikeshop.service has the mistake? (the word before the =)
+#hint q2: Compare the comment above it with the line.
+q2: user
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: anchor-1320
+
+# q3. Which command shows if the service   ssh   is running?
+#hint q3: The idea, part 1: the first command in the table.
+q3: systemctl status ssh | sudo systemctl status ssh | systemctl status ssh.service | systemctl is-active ssh
+
+# q4. What's the difference between start and enable?
+#    a) none   b) start is now, enable is at every start of the computer   c) enable is for root only
+#hint q4: The idea, part 1: now, or after a restart?
+q4: b
+
+# q5. ss -tln shows   127.0.0.1:8090   Who can reach this service?
+#    a) everybody on the internet   b) everybody in the same network   c) only programs on this computer
+#hint q5: The idea, part 3, and 2b: which address is that?
+q5: c
+
+# q6. And with   0.0.0.0:8090 ?
+#    a) nobody   b) everybody who can reach this computer, if no firewall stops them   c) only root
+#hint q6: The idea, part 3: every address of this computer.
+q6: b
+
+# q7. Where are the messages of the service bikeshop? Write the command that shows them.
+#hint q7: The idea, part 2: -u stands for unit.
+q7: journalctl -u bikeshop | sudo journalctl -u bikeshop | journalctl -u bikeshop.service | sudo journalctl -u bikeshop.service

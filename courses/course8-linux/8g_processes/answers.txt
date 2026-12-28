@@ -1,0 +1,36 @@
+# 8g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 8g
+# Multiple choice: write just the letter, like  q1: b
+
+# code. The code that you get when everything has an x.
+#hint code: Run the check. The first line without an x says what's missing.
+code: bridge-2749
+
+# q1. The false program has a name that looks like a part of Linux. In which folder is it? (just the name of the folder, inside 8g)
+#hint q1: ps aux | grep kworkerd shows the whole path.
+q1: .cache | .cache/
+
+# q2. Which part of that path is a reason to be suspicious?
+#    a) it's long   b) a program that starts from a hidden folder in somebody's home   c) it ends without .exe
+#hint q2: The idea, part 2: where do real parts of Linux live?
+q2: b
+
+# q3. What is a PID?
+#    a) the number of a running process   b) the number of a user   c) a password   d) the size of a program
+#hint q3: The idea, part 1. You know it from 0d.
+q3: a
+
+# q4. What's the difference between   kill 812   and   kill -9 812 ?
+#    a) none   b) the first one asks the program to stop, the second one ends it at once   c) the second one ends 9 programs
+#hint q4: The idea, part 3.
+q4: b
+
+# q5. Why do you try the friendly one first?
+#    a) the program can still save its work and clean up   b) it's shorter   c) -9 needs the internet
+#hint q5: The idea, part 3: what can a program do when it's asked?
+q5: a
+
+# q6. You killed a strange program, and a minute later it's back. What do you think of first?
+#    a) the PC is broken   b) something starts it again: a service, a scheduled task or another process   c) kill doesn't work
+#hint q6: The idea, part 1: every process has a parent.
+q6: b
