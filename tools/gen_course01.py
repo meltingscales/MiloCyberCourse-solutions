@@ -506,7 +506,20 @@ def write(root: Path, rel: str, text: str) -> None:
     path.write_bytes(text.encode("utf-8"))  # exact bytes: no newline translation on Windows
 
 
+# 1d's own answers.txt is mostly about its folders, so its ideas get a quiz of their own.
+QUIZ_1D = [
+    ("q1", "You're in   C:\\work   and type   cp plan.txt backup\\   (backup is a folder). What's the full path of the copy?", "c:\\work\\backup\\plan.txt", "The idea: when the \"to\" is a folder, the file keeps its name."),
+    ("q2", "Type the command that renames   draft.txt   to   final.txt   (both in the current folder).",
+     "mv draft.txt final.txt | mv .\\draft.txt .\\final.txt | mv .\\draft.txt final.txt | move draft.txt final.txt | move-item draft.txt final.txt | ren draft.txt final.txt | rename-item draft.txt final.txt",
+     "The idea: one of the commands in the table does more than its name says."),
+    ("q3", "You type   echo blue > color.txt   and then   echo red > color.txt   . What's in color.txt now?\n  a) blue   b) red   c) both", "b", "The idea: > writes a NEW file. The last row of \"Common mistakes\" says the same."),
+    ("q4", "You typed   rm letter.txt   by mistake, on your own PC. Where do you get the file back from?\n  a) from the Recycle Bin   b) with the command mv   c) only from a copy, if you have one", "c", "Look at the warning below the Demo."),
+]
+
+
 def main() -> None:
+    write(COURSE, f"{C1}/1d_build/quiz.txt", answers_file("1d", QUIZ_1D, reference=False))
+    write(SOL, f"{C1}/1d_build/quiz.txt", answers_file("1d", QUIZ_1D, reference=True))
     for folder, (item, questions) in LESSONS.items():
         write(COURSE, f"{folder}/answers.txt", answers_file(item, questions, reference=False))
         write(SOL, f"{folder}/answers.txt", answers_file(item, questions, reference=True))

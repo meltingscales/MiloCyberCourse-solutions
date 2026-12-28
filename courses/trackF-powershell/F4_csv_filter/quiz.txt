@@ -1,0 +1,19 @@
+# F4: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F4
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A CSV has the prices 20, 100 and 3. You sort them, biggest first, WITHOUT [int]. Which one is on top?
+#hint q1: The idea, part 3: compare only the first characters.
+q1: 3
+
+# q2. You want the computers that have Windows 11 AND less than 20 GB free. What goes between the two conditions?
+#hint q2: The idea, part 2: "both".
+q2: -and | and
+
+# q3. people.csv has the columns name, city and phone. Inside   Where-Object { }   , how do you write the city of the current row?
+#hint q3: The idea, part 1: a column is a property.
+q3: $_.city | $PSItem.city
+
+# q4. Which cmdlet decides which columns are in the new file, and in which order?
+#hint q4: The idea, part 4: it comes before Export-Csv.
+q4: Select-Object | select

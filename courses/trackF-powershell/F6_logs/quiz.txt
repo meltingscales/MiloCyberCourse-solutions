@@ -1,0 +1,20 @@
+# F6: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F6
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The line is   2026-12-04 09:00:00 User=kim Door=lab   and   $line -match "Door=(\S+)"   is true. What is $Matches[1] ?
+#hint q1: The idea, part 3: only the part in the brackets.
+q1: lab
+
+# q2. The line is   2026-12-04 Name=Kim Lee Door=lab   and   $line -match "Name=(\S+)"   is true. What is $Matches[1] ?
+#hint q2: The idea, part 3: where does it stop?
+q2: Kim
+
+# q3. Which one looks like an attack?
+#    a) two failed logons for kim at 9:00, then a good one   b) 60 failed logons for admin between 3:00 and 3:04   c) one failed logon each for three people on Monday morning
+#hint q3: The idea, part 1: how many, and how fast?
+q3: b
+
+# q4. The words kim, lee, kim, kim go into Group-Object. What is .Count of the group kim?
+#hint q4: The idea, part 4: one group for each name.
+q4: 3 | three

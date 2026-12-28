@@ -3,7 +3,7 @@
     python tools/gen_trackF.py ../MiloCyberCourse
 
 The data comes from the course repo's grader/trackf_data.py (seed 0), which the grader also uses for its random variants,
-so the shipped files and the tests can't drift apart. The questions of the assessment (F9) are below: edit them here. The .ps1 skeletons (course repo) and references (here) are written by hand.
+so the shipped files and the tests can't drift apart. The questions of the lessons and of the assessment (F9) are below: edit them here. The .ps1 skeletons (course repo) and references (here) are written by hand.
 """
 import sys
 from pathlib import Path
@@ -15,6 +15,57 @@ import trackf_data as data  # noqa: E402
 from gen_course01 import answers_file, write as write_text  # noqa: E402
 
 T = "courses/trackF-powershell"
+
+LESSON_QUIZ = {
+    "F1_first_script": [
+        ("q1", "You write   $pet = \"cat\"   and then   'I have a $pet'   with SINGLE quotes. What do you get?\n  a) I have a cat   b) I have a $pet   c) an error", "b", "The idea, part 2: which quotes does it name?"),
+        ("q2", "$Name = \"otter\"   Which folder does   New-Item -ItemType Directory -Path \"$Name\\photos\"   make? (a relative path)", "otter\\photos | .\\otter\\photos", "The idea, part 2: put the value where the variable is."),
+        ("q3", "Your script runs a second time, and its folders are there already. Which switch keeps New-Item from complaining?", "-Force | Force", "The idea, part 2: the last sentence below the code."),
+        ("q4", "Your policy is RemoteSigned. You download   tidy.ps1   from a website. It has no signature. What happens when you run it?\n  a) it runs   b) PowerShell refuses   c) it's deleted", "b", "The idea, part 4: follow the arrows for a downloaded script."),
+    ],
+    "F2_pipeline": [
+        ("q1", "Three files: a.txt (100 bytes), b.txt (900) and c.txt (500). What comes out of   Get-ChildItem | Sort-Object Length | Select-Object -First 1 ?\n  a) a.txt   b) b.txt   c) c.txt", "a", "The idea, part 2: is -Descending there?"),
+        ("q2", "Which one puts the file's name into a text?\n  a) \"File: $_.Name\"   b) 'File: $($_.Name)'   c) \"File: $($_.Name)\"", "c", "The idea, part 3: look at the quotes, and at the extra sign with brackets."),
+        ("q3", "You want to know which file was changed last. Which property do you sort by?\n  a) Length   b) LastWriteTime   c) Extension", "b", "The idea, part 1: the list of properties."),
+        ("q4", "Four files of 10 bytes each go into   Measure-Object -Property Length -Sum   . What is .Sum ?", "40", "The idea, part 4: .Count is how many, and .Sum is something else."),
+    ],
+    "F3_tidy_downloads": [
+        ("q1", "$n = 0   Then a loop goes through 4 files, and does   $n = $n + 2   each time. What is $n after the loop?", "8 | eight", "The idea, part 3: go through it file by file."),
+        ("q2", "if ($size -gt 100) { \"big\" } elseif ($size -gt 10) { \"medium\" } else { \"small\" }\nWhat does this print when $size is 500? (big / medium / small)", "big", "The idea, part 2: how many of the branches run?"),
+        ("q3", "And when $size is 10? (big / medium / small)", "small", "The idea, part 2: is 10 greater than 10?"),
+        ("q4", "When is   $folder -ne \"\"   true?\n  a) when $folder is empty   b) when $folder is not empty   c) always", "b", "The idea, part 2: the last sentence below the code says what -ne means."),
+    ],
+    "F4_csv_filter": [
+        ("q1", "A CSV has the prices 20, 100 and 3. You sort them, biggest first, WITHOUT [int]. Which one is on top?", "3", "The idea, part 3: compare only the first characters."),
+        ("q2", "You want the computers that have Windows 11 AND less than 20 GB free. What goes between the two conditions?", "-and | and", "The idea, part 2: \"both\"."),
+        ("q3", "people.csv has the columns name, city and phone. Inside   Where-Object { }   , how do you write the city of the current row?", "$_.city | $PSItem.city", "The idea, part 1: a column is a property."),
+        ("q4", "Which cmdlet decides which columns are in the new file, and in which order?", "Select-Object | select", "The idea, part 4: it comes before Export-Csv."),
+    ],
+    "F5_report": [
+        ("q1", "A CSV has 10 rows: 5 for IT, 2 for HR and 3 for Sales. How many piles does   Group-Object -Property team   make?", "3 | three", "The idea, part 1: one pile for each what?"),
+        ("q2", "Which property of the pile for IT is 5?", "Count | .Count | $_.Count", "The idea, part 1: a pile has three properties."),
+        ("q3", "What gives you the hours of one pile, added up?\n  a) $_.Count   b) $_.hours   c) ($_.Group | Measure-Object -Property hours -Sum).Sum", "c", "The idea, part 2: measure the rows in the pile."),
+        ("q4", "[pscustomobject]@{ city = \"Rome\"; rooms = 4 }   What's the name of the second column?", "rooms", "The idea, part 2: you name the columns, in order."),
+    ],
+    "F6_logs": [
+        ("q1", "The line is   2026-12-04 09:00:00 User=kim Door=lab   and   $line -match \"Door=(\\S+)\"   is true. What is $Matches[1] ?", "lab", "The idea, part 3: only the part in the brackets."),
+        ("q2", "The line is   2026-12-04 Name=Kim Lee Door=lab   and   $line -match \"Name=(\\S+)\"   is true. What is $Matches[1] ?", "Kim", "The idea, part 3: where does it stop?"),
+        ("q3", "Which one looks like an attack?\n  a) two failed logons for kim at 9:00, then a good one   b) 60 failed logons for admin between 3:00 and 3:04   c) one failed logon each for three people on Monday morning", "b", "The idea, part 1: how many, and how fast?"),
+        ("q4", "The words kim, lee, kim, kim go into Group-Object. What is .Count of the group kim?", "3 | three", "The idea, part 4: one group for each name."),
+    ],
+    "F7_docx_to_text": [
+        ("q1", "How can you look inside an .xlsx file without Excel?\n  a) you can't   b) rename a copy to .txt, and open it   c) rename a copy to .zip, and open it", "c", "The idea, part 1: Excel's files work the same way as Word's."),
+        ("q2", "What is the .InnerText of this paragraph?   <w:p><w:r><w:t>Lock </w:t></w:r><w:r><w:t>your screen</w:t></w:r></w:p>", "Lock your screen", "The idea, part 2: it joins the pieces."),
+        ("q3", "Why did Word probably cut that sentence into two pieces?\n  a) it was too long   b) the formatting changes there   c) they're two paragraphs", "b", "The idea, part 2: where does Word split?"),
+        ("q4", "Which cmdlet turns   letter.docx   into its full path, starting at the drive?", "Resolve-Path", "The idea, part 3: the zip reader needs it."),
+    ],
+    "F8_convert_all": [
+        ("q1", "function Get-Double($Number) { $Number * 2 }   What does   Get-Double 21   give?", "42", "The idea, part 1: 21 goes into $Number."),
+        ("q2", "A paragraph has the style Heading2 and the text   Rules   . How does the line look in Markdown?", "## Rules", "The idea, part 3: how many signs are in front?"),
+        ("q3", "The folder has 6 documents. One loop goes through the documents, and calls the function once for each. How many times does the function run?", "6 | six", "The idea, part 1: once per document."),
+        ("q4", "The function reads a file wrongly. In how many places do you have to repair the script from q3?\n  a) in one   b) in six   c) in every line of the loop", "a", "The idea, part 1: where is the code written?"),
+    ],
+}
 
 QUIZ = {
     "a": [
@@ -73,6 +124,8 @@ def write(root: Path) -> int:
     data.f8_inbox(base / "F8_convert_all/inbox")
     for name, make in data.F9_FILES.values():
         make(base / "F9_assessment" / (name if "." in name else f"sample-{name}"), 0)
+    for lesson, questions in LESSON_QUIZ.items():
+        write_text(root, f"{T}/{lesson}/quiz.txt", answers_file(lesson[:2], questions, reference=root == HERE))
     for version, questions in QUIZ.items():
         assert all(hint[2] == ":" for *_, hint in questions)
         write_text(root, f"{T}/F9_assessment/quiz_{version}.txt", answers_file("F9", questions, reference=root == HERE))

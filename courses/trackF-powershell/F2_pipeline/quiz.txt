@@ -1,0 +1,22 @@
+# F2: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F2
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Three files: a.txt (100 bytes), b.txt (900) and c.txt (500). What comes out of   Get-ChildItem | Sort-Object Length | Select-Object -First 1 ?
+#    a) a.txt   b) b.txt   c) c.txt
+#hint q1: The idea, part 2: is -Descending there?
+q1: a
+
+# q2. Which one puts the file's name into a text?
+#    a) "File: $_.Name"   b) 'File: $($_.Name)'   c) "File: $($_.Name)"
+#hint q2: The idea, part 3: look at the quotes, and at the extra sign with brackets.
+q2: c
+
+# q3. You want to know which file was changed last. Which property do you sort by?
+#    a) Length   b) LastWriteTime   c) Extension
+#hint q3: The idea, part 1: the list of properties.
+q3: b
+
+# q4. Four files of 10 bytes each go into   Measure-Object -Property Length -Sum   . What is .Sum ?
+#hint q4: The idea, part 4: .Count is how many, and .Sum is something else.
+q4: 40

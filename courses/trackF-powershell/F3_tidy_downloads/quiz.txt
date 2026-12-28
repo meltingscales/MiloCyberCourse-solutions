@@ -1,0 +1,21 @@
+# F3: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F3
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. $n = 0   Then a loop goes through 4 files, and does   $n = $n + 2   each time. What is $n after the loop?
+#hint q1: The idea, part 3: go through it file by file.
+q1: 8 | eight
+
+# q2. if ($size -gt 100) { "big" } elseif ($size -gt 10) { "medium" } else { "small" }
+#  What does this print when $size is 500? (big / medium / small)
+#hint q2: The idea, part 2: how many of the branches run?
+q2: big
+
+# q3. And when $size is 10? (big / medium / small)
+#hint q3: The idea, part 2: is 10 greater than 10?
+q3: small
+
+# q4. When is   $folder -ne ""   true?
+#    a) when $folder is empty   b) when $folder is not empty   c) always
+#hint q4: The idea, part 2: the last sentence below the code says what -ne means.
+q4: b

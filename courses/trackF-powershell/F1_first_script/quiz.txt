@@ -1,0 +1,21 @@
+# F1: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F1
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You write   $pet = "cat"   and then   'I have a $pet'   with SINGLE quotes. What do you get?
+#    a) I have a cat   b) I have a $pet   c) an error
+#hint q1: The idea, part 2: which quotes does it name?
+q1: b
+
+# q2. $Name = "otter"   Which folder does   New-Item -ItemType Directory -Path "$Name\photos"   make? (a relative path)
+#hint q2: The idea, part 2: put the value where the variable is.
+q2: otter\photos | .\otter\photos
+
+# q3. Your script runs a second time, and its folders are there already. Which switch keeps New-Item from complaining?
+#hint q3: The idea, part 2: the last sentence below the code.
+q3: -Force | Force
+
+# q4. Your policy is RemoteSigned. You download   tidy.ps1   from a website. It has no signature. What happens when you run it?
+#    a) it runs   b) PowerShell refuses   c) it's deleted
+#hint q4: The idea, part 4: follow the arrows for a downloaded script.
+q4: b

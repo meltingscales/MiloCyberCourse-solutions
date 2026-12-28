@@ -1,0 +1,20 @@
+# F8: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F8
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. function Get-Double($Number) { $Number * 2 }   What does   Get-Double 21   give?
+#hint q1: The idea, part 1: 21 goes into $Number.
+q1: 42
+
+# q2. A paragraph has the style Heading2 and the text   Rules   . How does the line look in Markdown?
+#hint q2: The idea, part 3: how many signs are in front?
+q2: ## Rules
+
+# q3. The folder has 6 documents. One loop goes through the documents, and calls the function once for each. How many times does the function run?
+#hint q3: The idea, part 1: once per document.
+q3: 6 | six
+
+# q4. The function reads a file wrongly. In how many places do you have to repair the script from q3?
+#    a) in one   b) in six   c) in every line of the loop
+#hint q4: The idea, part 1: where is the code written?
+q4: a

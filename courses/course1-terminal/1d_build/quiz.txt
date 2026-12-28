@@ -1,0 +1,21 @@
+# 1d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 1d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You're in   C:\work   and type   cp plan.txt backup\   (backup is a folder). What's the full path of the copy?
+#hint q1: The idea: when the "to" is a folder, the file keeps its name.
+q1: c:\work\backup\plan.txt
+
+# q2. Type the command that renames   draft.txt   to   final.txt   (both in the current folder).
+#hint q2: The idea: one of the commands in the table does more than its name says.
+q2: mv draft.txt final.txt | mv .\draft.txt .\final.txt | mv .\draft.txt final.txt | move draft.txt final.txt | move-item draft.txt final.txt | ren draft.txt final.txt | rename-item draft.txt final.txt
+
+# q3. You type   echo blue > color.txt   and then   echo red > color.txt   . What's in color.txt now?
+#    a) blue   b) red   c) both
+#hint q3: The idea: > writes a NEW file. The last row of "Common mistakes" says the same.
+q3: b
+
+# q4. You typed   rm letter.txt   by mistake, on your own PC. Where do you get the file back from?
+#    a) from the Recycle Bin   b) with the command mv   c) only from a copy, if you have one
+#hint q4: Look at the warning below the Demo.
+q4: c
