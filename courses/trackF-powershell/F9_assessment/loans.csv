@@ -1,0 +1,15 @@
+device,borrower,department,days_out,value
+Laptop-100,fay,Sales,47,350
+Tablet-101,jo,Design,31,970
+Tablet-102,eli,Support,59,970
+Laptop-103,hal,Finance,7,1130
+Projector-104,kim,Finance,91,100
+Projector-105,cy,Finance,90,600
+Laptop-106,pat,Sales,83,1280
+Tablet-107,dee,Sales,38,1380
+Laptop-108,ned,Design,138,160
+Laptop-109,lee,Support,73,800
+Camera-110,gus,Finance,30,600
+Laptop-111,ola,Support,50,570
+Tablet-112,ana,Design,28,340
+Projector-113,ivy,Sales,24,820

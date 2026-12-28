@@ -1,0 +1,85 @@
+# F9: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py F9
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which command allows your own scripts to run, with   -Scope CurrentUser RemoteSigned   behind it?
+#hint q1: F1: the name of the setting is in the command.
+q1: Set-ExecutionPolicy
+
+# q2. Why write a name once in a variable at the top, and not five times in the script?
+#    a) it's faster   b) you change it in one place   c) PowerShell demands it
+#hint q2: F1: what if the project gets another name?
+q2: b
+
+# q3. Which cmdlet writes a text into a file, and replaces what was there?
+#hint q3: F1: writing text into a file.
+q3: Set-Content
+
+# q4. What goes through the pipeline from   Get-ChildItem   to the next command?
+#    a) plain text   b) objects with properties   c) copies of the files
+#hint q4: F2: each file is a row, each property a column.
+q4: b
+
+# q5. Which cmdlet adds up numbers, with   -Property Length -Sum ?
+#hint q5: F2: adding up.
+q5: Measure-Object | measure
+
+# q6. Which switch of Sort-Object puts the biggest one first?
+#hint q6: F2: going down.
+q6: -Descending | Descending | -desc
+
+# q7. In   if / elseif / else   : how many of the branches run?
+#    a) all that fit   b) only the first one that fits   c) always two
+#hint q7: F3: a sorting rule at a post office.
+q7: b
+
+# q8. Why do you try a script that moves files on a COPY of the folder?
+#    a) copies are faster   b) if it goes wrong, you still have the original   c) PowerShell can't move originals
+#hint q8: F3: work on a copy.
+q8: b
+
+# q9. Everything in a CSV is text. What do you put in front of   $_.days   to compare it as a number?
+#hint q9: F4: three letters in square brackets.
+q9: [int]
+
+# q10. Which cmdlet keeps only the rows that fit a condition?
+#hint q10: F4: keep the rows you want.
+q10: Where-Object | where | ?
+
+# q11. Which cmdlet makes a web page with a table?
+#hint q11: F5: two outputs from the same rows.
+q11: ConvertTo-Html
+
+# q12. Why the @( ) in   @($rows).Count ?
+#    a) it sorts the rows   b) you also get a right number when there's one row or none   c) it makes a comment
+#hint q12: F5: what if only one row fits?
+q12: b
+
+# q13. $line -match "User=(\S+)"   was true. Where is the name now?
+#hint q13: F6: the part between the brackets is captured.
+q13: $Matches[1] | Matches[1]
+
+# q14. What does   \S+   mean in a pattern?
+#    a) the letter S   b) one or more characters that aren't spaces   c) a number
+#hint q14: F6: all the pattern language that you need there.
+q14: b
+
+# q15. In which file inside a .docx is the text?
+#    a) word/document.xml   b) text.txt   c) [Content_Types].xml
+#hint q15: F7: open the zip, and look in the folder word.
+q15: a
+
+# q16. function Get-Total($Path) { ... }   What is $Path?
+#    a) the result   b) what you give to the function when you call it   c) the name of the script
+#hint q16: F8: the function's input.
+q16: b
+
+# q17. A file is called   invoice.pdf.exe   What is it?
+#    a) a PDF   b) a program   c) a zip file
+#hint q17: 0b: the last extension counts.
+q17: b
+
+# q18. Which path is absolute?
+#    a) reports\may.csv   b) ..\may.csv   c) C:\reports\may.csv
+#hint q18: 1c: it starts at the drive.
+q18: c

@@ -28,7 +28,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `tools/gen_course7.py` does it for course7-practicalSecurity. It makes the logs too, and counts the answers in them.
 * `tools/gen_trackE.py` does it for trackE-crypto. It needs the course repo's path too: every answer is calculated with that track's `by_hand.py`.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's
-  `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). The `.ps1` references here are written by hand.
+  `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). It also holds the questions of the assessment (F9). The `.ps1` references here are written by hand.
 * `tools/gen_trackG.py` generates trackG-sql's query files and `quiz.txt` files into both repos (`python tools/gen_trackG.py ../MiloCyberCourse`).
   The parts of a reference query between `[[ ]]` become the learner's placeholders. The databases themselves come from the course repo's `grader/trackg_data.py`.
 * `tools/gen_course4_data.py` generates course904-pythonExcel's datasets (logs, CSVs) deterministically into both repos

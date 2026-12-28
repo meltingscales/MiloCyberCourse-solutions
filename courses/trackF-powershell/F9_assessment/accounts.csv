@@ -1,0 +1,15 @@
+account,department,days_since_login,is_admin,mailbox_mb
+gus,Design,185,no,167
+eli,Finance,150,yes,653
+fay,Finance,90,no,490
+ned,Support,63,no,331
+max,Finance,75,yes,867
+jo,Sales,333,no,590
+cy,Finance,151,yes,227
+hal,Support,127,no,127
+kim,Design,71,no,731
+ben,Support,158,no,758
+ola,Finance,125,no,716
+dee,Sales,89,yes,871
+lee,Finance,27,no,339
+ana,Support,73,no,523
