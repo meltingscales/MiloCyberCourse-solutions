@@ -1,0 +1,79 @@
+# A2m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A is 1 and B is 1. What does NAND give?
+#hint q1: A2a: AND, turned around.
+q1: 0
+
+# q2. Which gate gives 1 only when the inputs are different?
+#hint q2: A2a: the picture with a second line.
+q2: XOR
+
+# q3. How many rows does a truth table with 5 inputs have?
+#hint q3: A2a: 2 inputs have 4, 3 inputs have 8.
+q3: 32
+
+# q4. You have only NAND gates. What do you connect to both inputs of one gate to get NOT A?
+#hint q4: A2b: the first thing you built.
+q4: A | A and A | A, A
+
+# q5. How do you show that two circuits do the same job?
+#    a) count the gates   b) compare the colors of the wires   c) compare their truth tables
+#hint q5: A2b: whatever is inside.
+q5: c
+
+# q6. What is 0110 + 0011 in binary? (4 bits)
+#hint q6: A2c: column by column, from the right.
+q6: 1001
+
+# q7. Which input does a full adder have that a half adder doesn't? (its name in your circuit)
+#hint q7: A2d: three things to add.
+q7: Cin | carry in
+
+# q8. A 4-bit adder gets 1000 + 1000. What is S?
+#hint q8: A2e: the fifth bit doesn't fit into S.
+q8: 0000 | 0
+
+# q9. What is x2F in decimal?
+#hint q9: A2f: 2 times 16, and F.
+q9: 47
+
+# q10. What is the 4-bit two's complement number 1110 in decimal?
+#hint q10: A2f: look at the wheel, or turn the bits around and add 1.
+q10: -2
+
+# q11. Which register holds the address of the next instruction? (two letters)
+#hint q11: A2g: it isn't one of R0 to R7.
+q11: PC | program counter
+
+# q12. R1 is 4. What is in R1 after   ADD R1, R1, R1   , done twice?
+#hint q12: A2g: do it line by line.
+q12: 16 | sixteen
+
+# q13. LC-3 has no instruction to subtract. Which two instructions make R2 negative? (as: X and Y)
+#hint q13: A2h: turn around, and one more.
+q13: NOT and ADD | ADD and NOT | NOT, ADD | NOT ADD
+
+# q14. After   ADD R3, R3, #-1   R3 is -1. Which of these jumps?
+#    a) BRz   b) BRzp   c) BRn
+#hint q14: A2i: N, Z or P?
+q14: c
+
+# q15. How does PUTS know where the string ends?
+#    a) at a word that is 0   b) at the first space   c) it knows the length
+#hint q15: A2j: what .STRINGZ puts behind the letters.
+q15: a
+
+# q16. R1 is x5000. Which address does   LDR R0, R1, #3   read?
+#hint q16: A2k: address plus the number at the end.
+q16: x5003 | 0x5003 | 5003
+
+# q17. A is 65. Which number is F?
+#hint q17: A2l: the letters are in order.
+q17: 70
+
+# q18. What is the difference between a program and a process?
+#    a) none   b) a process is a program that is running   c) a program is always bigger
+#hint q18: 0d: one is a file, and one is alive.
+q18: b

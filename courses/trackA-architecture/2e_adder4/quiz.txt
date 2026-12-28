@@ -1,0 +1,20 @@
+# A2e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many full adders do you need for two numbers of 8 bits?
+#hint q1: The idea, part 1: one for each column.
+q1: 8 | eight
+
+# q2. A 4-bit adder calculates 1111 + 0001 (Cin is 0). What is S?
+#hint q2: The idea, part 3: S has room for only 4 bits.
+q2: 0000 | 0
+
+# q3. And what is Cout?
+#hint q3: The idea, part 3: where does the fifth bit go?
+q3: 1
+
+# q4. Which full adder has to wait the longest until its result is right?
+#    a) the one for the lowest bits   b) all wait equally long   c) the one for the highest bits
+#hint q4: The idea, part 1: which way does the carry go?
+q4: c

@@ -17,6 +17,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `tools/gen_circuits.py` generates trackA-architecture's Logisim circuits: references here (wired with Tunnels from a netlist)
   and pin-only skeletons in the course repo (`python tools/gen_circuits.py ../MiloCyberCourse`). Gate port offsets
   are documented in the script; check them with `java -jar logisim.jar --tty table file.circ`.
+* `tools/gen_trackA.py` generates trackA-architecture's quizzes and the questions of its assessment (`python tools/gen_trackA.py ../MiloCyberCourse`). The `.asm` references are written by hand.
 * `tools/gen_course01.py` generates course0's and course1's `answers.txt` files (learner copy with placeholders in the course repo,
   reference with answers and `#hint` lines here) and their practice files, into both repos
   (`python tools/gen_course01.py ../MiloCyberCourse`). The questions live in that script. 1d's finished tree exists only here.

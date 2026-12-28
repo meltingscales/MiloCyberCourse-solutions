@@ -1,0 +1,79 @@
+# A2m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A is 0 and B is 0. What does NOR give?
+#hint q1: A2a: OR, turned around.
+q1: 1
+
+# q2. Which gate gives 1 only when both inputs are 1?
+#hint q2: A2a: the picture with the round side.
+q2: AND
+
+# q3. How many rows does a truth table with 6 inputs have?
+#hint q3: A2a: 2 inputs have 4, 3 inputs have 8.
+q3: 64
+
+# q4. You put a NOT behind a NAND gate. Which gate do you have now?
+#hint q4: A2b: turned around twice.
+q4: AND
+
+# q5. All gates of your circuit are NAND gates. What can you build?
+#    a) only NOT and AND   b) everything   c) everything except XOR
+#hint q5: A2b: what does universal mean?
+q5: b
+
+# q6. What is 0101 + 0011 in binary? (4 bits)
+#hint q6: A2c: column by column, from the right.
+q6: 1000
+
+# q7. A full adder gets 1, 1 and 0. What is Cout?
+#hint q7: A2d: how many ones, written in binary?
+q7: 1
+
+# q8. A 4-bit adder gets 1111 + 0010. What is S?
+#hint q8: A2e: the fifth bit doesn't fit into S.
+q8: 0001 | 1
+
+# q9. What is x3A in decimal?
+#hint q9: A2f: 3 times 16, and A.
+q9: 58
+
+# q10. What is the 4-bit two's complement number 1100 in decimal?
+#hint q10: A2f: look at the wheel, or turn the bits around and add 1.
+q10: -4
+
+# q11. How many registers does an LC-3 program calculate with? (R0 to ...)
+#hint q11: A2g: count R0 too.
+q11: 8 | eight
+
+# q12. R1 is 3. What is in R1 after   ADD R1, R1, #5   and then   ADD R1, R1, R1 ?
+#hint q12: A2g: do it line by line.
+q12: 16 | sixteen
+
+# q13. R4 is 6. Which number is in R4 after   NOT R4, R4   and then   ADD R4, R4, #1 ?
+#hint q13: A2h: both steps of making a number negative.
+q13: -6
+
+# q14. After   ADD R3, R3, #-1   R3 is 0. Which of these jumps?
+#    a) BRzp   b) BRp   c) BRn
+#hint q14: A2i: N, Z or P?
+q14: a
+
+# q15. How many words of memory does   .STRINGZ "door"   take?
+#hint q15: A2j: count what's behind the last letter too.
+q15: 5 | five
+
+# q16. You want to know if R1 is bigger than R2. What do you calculate first?
+#    a) R1 + R2   b) R1 AND R2   c) R1 - R2
+#hint q16: A2k: comparing is subtracting.
+q16: c
+
+# q17. a is 97. Which number is h?
+#hint q17: A2l: the letters are in order.
+q17: 104
+
+# q18. Turning letters into numbers with a table that everybody knows: what is that?
+#    a) encryption   b) encoding   c) hashing
+#hint q18: 3f: is there a secret in it?
+q18: b

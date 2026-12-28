@@ -1,0 +1,20 @@
+# A2k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. R1 is x4000. Which address does   LDR R3, R1, #2   read?
+#hint q1: The idea, part 2: the number at the end is added.
+q1: x4002 | 0x4002 | 4002
+
+# q2. You start with best = 0, and all the numbers in the array are negative. What comes out?
+#hint q2: The idea, part 4: is any of them bigger than your best?
+q2: 0 | zero
+
+# q3. A - B is negative. What does that mean?
+#    a) A is smaller than B   b) A is bigger than B   c) A is negative
+#hint q3: The idea, part 3: try it with 3 and 5.
+q3: a
+
+# q4. R1 holds the address of a number in the array. What do you add to R1 to get to the next one?
+#hint q4: The idea, part 1: they're neighbours.
+q4: 1 | one | #1

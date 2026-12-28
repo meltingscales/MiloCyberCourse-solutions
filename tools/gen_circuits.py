@@ -153,12 +153,33 @@ def adder4():
     return c
 
 
+def select():
+    c = Circuit([("A", 1), ("B", 1), ("S", 1)], [("OUT", 1)], "A2m, version A: when S is 0, OUT is A. When S is 1, OUT is B")
+    c.gate("NOT", "ns", "S")
+    c.gate("AND", "x", "A", "ns")
+    c.gate("AND", "y", "B", "S")
+    c.gate("OR", "OUT", "x", "y")
+    return c
+
+
+def alarm():
+    c = Circuit([("ARMED", 1), ("DOOR", 1), ("PANIC", 1)], [("ALARM", 1)],
+                "A2m, version B: when ARMED is 1, ALARM is DOOR. When ARMED is 0, ALARM is PANIC")
+    c.gate("NOT", "off", "ARMED")
+    c.gate("AND", "x", "DOOR", "ARMED")
+    c.gate("AND", "y", "PANIC", "off")
+    c.gate("OR", "ALARM", "x", "y")
+    return c
+
+
 CIRCUITS = {
     "2a_gates/gates.circ": gates_builtin,
     "2b_nand_only/nand_only.circ": nand_only,
     "2c_half_adder/half_adder.circ": half_adder,
     "2d_full_adder/full_adder.circ": full_adder,
     "2e_adder4/adder4.circ": adder4,
+    "2m_assessment/a1_select.circ": select,
+    "2m_assessment/b1_alarm.circ": alarm,
 }
 
 

@@ -1,0 +1,20 @@
+# A2g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. R5 is 10. What is in R2 after   ADD R2, R5, #-3 ?
+#hint q1: The idea, part 3: the first register gets the result.
+q1: 7 | seven
+
+# q2. And what is in R5 after it?
+#hint q2: The idea, part 3: which register is written, and which is only read?
+q2: 10 | ten
+
+# q3. Does the assembler accept   ADD R1, R1, #100 ? (yes or no)
+#hint q3: The idea, part 3: how big can the number after # be?
+q3: no
+
+# q4. You forget HALT at the end of your program. What does the CPU do?
+#    a) it stops at .END   b) it goes on, and runs whatever comes next in memory   c) it starts again
+#hint q4: The idea, part 4: does the circle ever stop by itself?
+q4: b

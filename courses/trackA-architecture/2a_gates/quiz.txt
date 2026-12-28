@@ -1,0 +1,20 @@
+# A2a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A is 1 and B is 0. What does XOR give?
+#hint q1: The idea, part 2: are they different?
+q1: 1
+
+# q2. Which gate gives 0 only when both inputs are 0? (AND / OR / NAND / XOR)
+#hint q2: The idea, part 3: look for a column with a single 0, in the first row.
+q2: OR
+
+# q3. What does the small circle at the output of a gate mean?
+#    a) nothing is connected   b) the output is always 0   c) the result is turned around
+#hint q3: The idea, part 2: compare the pictures of AND and NAND.
+q3: c
+
+# q4. A circuit has 4 inputs. How many rows does its truth table have?
+#hint q4: The idea, part 3: each new input doubles the number of rows.
+q4: 16 | sixteen

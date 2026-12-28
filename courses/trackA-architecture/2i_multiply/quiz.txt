@@ -1,0 +1,20 @@
+# A2i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py A2i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The last register that was written got a 0. Does BRp jump? (yes or no)
+#hint q1: The idea, part 1: is 0 positive?
+q1: no
+
+# q2. R4 is 3. A loop does its work, then   ADD R4, R4, #-1   and   BRp LOOP   . How many times is the work done?
+#hint q2: The idea, part 3: write down R4 after each round.
+q2: 3 | three
+
+# q3. Which register does BRp look at?
+#    a) always R0   b) the one with the name of the label   c) the one that was written last
+#hint q3: The idea, part 1: when are N, Z and P set?
+q3: c
+
+# q4. Type the instruction that sets R5 to 0, whatever was in it.
+#hint q4: The idea, part 3: the first line of the example does it for R0.
+q4: AND R5, R5, #0 | AND R5,R5,#0 | AND R5 R5 #0 | AND R5, R5, 0 | AND R5, R5, x0
