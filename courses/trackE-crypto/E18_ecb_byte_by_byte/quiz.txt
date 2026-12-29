@@ -1,0 +1,24 @@
+# E18: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E18
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You know the first 20 bytes of the secret. How many letters A do you need for the next one?
+#hint q1: The idea, part 3: the filler, the known bytes and one more fill whole blocks.
+q1: 11 | eleven
+
+# q2. The secret has 10 readable letters, and there are 95 readable signs. How many guesses do you need at most?
+#hint q2: The idea, part 3: is it 95 times itself, or a sum?
+q2: 950
+
+# q3. What does this attack need?
+#    a) a part of the key   b) that you choose some of the text, and see the result   c) a very fast computer
+#hint q3: The idea, part 1: what may you do with the printer?
+q3: b
+
+# q4. The printer uses CBC with a random start value. Can you still compare the first blocks? (yes or no)
+#hint q4: The idea, part 4: what happens when you print the same name twice?
+q4: no
+
+# q5. Run your exercise. What is the secret code?
+#hint q5: Your turn: find_secret puts one letter behind the other.
+q5: LIGHTHOUSE-4-crates-of-tea

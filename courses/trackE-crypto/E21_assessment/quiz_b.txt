@@ -1,0 +1,82 @@
+# E21: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E21
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does   bytes([72, 105])   give you as text? (H is 72, h is 104)
+#hint q1: E12: each number is one letter. Count on from the ones you know.
+q1: Hi | b"Hi" | b'Hi'
+
+# q2. Which normal number is the byte   20   in hex?
+#hint q2: E12: the first digit counts 16 times.
+q2: 32
+
+# q3. What is   (77 ^ 25) ^ 25   in Python?
+#hint q3: E13: do the same XOR twice.
+q3: 77
+
+# q4. The key has 3 bytes. Which place of the key belongs to place 11 of the message? (Both start with 0.)
+#hint q4: E13: the remainder.
+q4: 2 | two
+
+# q5. A message is encrypted with one byte. How many keys do you try at most?
+#hint q5: E14: 0 to 255.
+q5: 256
+
+# q6. With the points of E14, which text gets the most?
+#    a) b"XQZ WKJ"   b) b"the late train"   c) bytes with the values 1, 2 and 3
+#hint q6: E14: common small letters and spaces.
+q6: b
+
+# q7. The key has 6 letters. Which slice takes the bytes of its first letter?
+#    a) data[0:6]   b) data[6]   c) data[0::6]
+#hint q7: E15: a column.
+q7: c
+
+# q8. Why do so many places fit when you move the data by the length of the key?
+#    a) equal letters then have the same key letter   b) the data gets shorter   c) the key disappears
+#hint q8: E15: what's needed for two equal bytes?
+q8: a
+
+# q9. A message has 96 bytes. How many blocks of AES is that?
+#hint q9: E16: pieces of 16.
+q9: 6 | six
+
+# q10. Does ECB with a key of 256 bits hide equal blocks? (yes or no)
+#hint q10: E16: the key isn't the problem.
+q10: no
+
+# q11. The last byte after decrypting is 6. How many bytes do you throw away?
+#hint q11: E17: that's what the last byte says.
+q11: 6 | six
+
+# q12. You send the same message twice with CBC and the same key. What makes both look different?
+#    a) the padding   b) the start value   c) the length
+#hint q12: E17: it's new every time.
+q12: b
+
+# q13. You know 5 letters of the secret in E18. How many letters A do you put in front?
+#hint q13: E18: together with one more byte, they fill 16.
+q13: 10 | ten
+
+# q14. Data is encrypted with CBC, and has no seal. An attacker can
+#    a) read it   b) change it without being noticed   c) find the key
+#hint q14: E19: encrypted isn't the same as unchanged.
+q14: b
+
+# q15. When do you check the seal?
+#    a) before decrypting   b) after decrypting   c) only if the text looks strange
+#hint q15: E19: what do you do first?
+q15: a
+
+# q16. A website shows a certificate that it signed itself. What is it called?
+#hint q16: E20: one of the four reasons.
+q16: self-signed | self signed | self-signed certificate | a self-signed certificate
+
+# q17. How often may you use the key of a one-time pad?
+#hint q17: E3: the name says it.
+q17: once | 1 | one | one time | only once | 1 time
+
+# q18. Why should you use AES from a known library, and not your own cipher?
+#    a) your own is always slower   b) many experts have tried to break AES   c) it's the law
+#hint q18: E9: secret methods aren't stronger.
+q18: b

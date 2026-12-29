@@ -1,0 +1,25 @@
+# E14: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E14
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many different keys of one byte are there?
+#hint q1: The idea, part 1: the numbers from 0 to 255.
+q1: 256
+
+# q2. With the points from this lesson, what is   score(b"tea 4") ?
+#hint q2: The idea, part 2: one point for each common sign. The space is one of them.
+q2: 4 | four
+
+# q3. Why does a byte that nobody can type cost so many points?
+#    a) it takes longer to encrypt   b) one of them already shows that the key is wrong   c) it's a rule of Python
+#hint q3: The idea, part 2: how often are they in a real letter?
+q3: b
+
+# q4. The encrypted message has only two letters. Why does this attack fail then?
+#    a) two letters can't be encrypted   b) the key is longer than one byte   c) many keys give two letters that look fine
+#hint q4: The idea, part 3: what does the program need to judge well?
+q4: c
+
+# q5. Run your exercise. Which line of lines.txt is the message? (a number)
+#hint q5: Your turn: find_message gives back two values.
+q5: 23 | line 23

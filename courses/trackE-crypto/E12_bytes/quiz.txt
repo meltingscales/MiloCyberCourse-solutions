@@ -1,0 +1,27 @@
+# E12: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E12
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A word has 10 letters, and two of them are é. How many bytes does it have in UTF-8?
+#hint q1: The idea, part 1: how many bytes does a letter with an accent need?
+q1: 12 | twelve
+
+# q2. data = b"ABC"   What does   data[1]   give you?
+#hint q2: The idea, part 1: one place of bytes is a number, and the first place is 0.
+q2: 66
+
+# q3. Which normal number is the byte   1f   in hex?
+#hint q3: The idea, part 2: the first digit counts 16 times.
+q3: 31
+
+# q4. How many characters does Base64 make from 9 bytes?
+#hint q4: The idea, part 3: how many characters for every 3 bytes?
+q4: 12 | twelve
+
+# q5. A colleague says: "The password in this file is in Base64, so nobody can read it." Is that right? (yes or no)
+#hint q5: The idea, part 3: what do you need to turn it back?
+q5: no
+
+# q6. Run your exercise. In which cabinet are the disks? (a number)
+#hint q6: Your turn: open_base64 opens note.txt.
+q6: 7 | seven | cabinet 7

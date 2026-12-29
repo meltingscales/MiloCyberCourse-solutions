@@ -1,0 +1,29 @@
+# E17: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E17
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A message has 9 bytes. How many bytes of padding does it get?
+#hint q1: The idea, part 1: up to the next 16.
+q1: 7 | seven
+
+# q2. And a message with 48 bytes?
+#hint q2: The idea, part 1: what happens when nothing is missing?
+q2: 16 | sixteen
+
+# q3. A decrypted message ends with the bytes   9, 4, 4   . Is that correct padding? (yes or no)
+#hint q3: The idea, part 1: what does the last byte promise?
+q3: no
+
+# q4. In CBC, what do you XOR the decrypted block 3 with?
+#    a) the encrypted block 2   b) the decrypted block 2   c) the key
+#hint q4: The idea, part 2: follow the arrow in the picture.
+q4: a
+
+# q5. The start value should be
+#    a) secret   b) new and random for every message   c) always the same
+#hint q5: The idea, part 3: what happens to two equal messages?
+q5: b
+
+# q6. Run your exercise. Which badge did the first cleaner have? (a number)
+#hint q6: Your turn: cbc_decrypt opens report.hex.
+q6: 118 | badge 118

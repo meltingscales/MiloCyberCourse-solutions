@@ -1,0 +1,82 @@
+# E21: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E21
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. data = b"BAD"   What does   data[0]   give you?
+#hint q1: E12: one place of bytes is a number. A is 65.
+q1: 66
+
+# q2. Base64 makes how many characters from 30 bytes?
+#hint q2: E12: 4 characters for every 3 bytes.
+q2: 40 | forty
+
+# q3. The key has 4 bytes. Which place of the key belongs to place 10 of the message? (Both start with 0.)
+#hint q3: E13: the remainder.
+q3: 2 | two
+
+# q4. You know the first 6 letters of a message. The key has 5 bytes and repeats. How much of the message can you read?
+#    a) nothing   b) 6 letters   c) all of it
+#hint q4: E13: what do you get from message XOR encrypted?
+q4: c
+
+# q5. How does the program in E14 know which of 256 texts is the right one?
+#    a) it asks you   b) it gives points for common letters   c) it tests the key on a website
+#hint q5: E14: the score.
+q5: b
+
+# q6. Moved by 5: 2 percent are equal. By 6: 3 percent. By 7: 7 percent. By 8: 2 percent. How long is the key?
+#hint q6: E15: which one stands out?
+q6: 7 | seven
+
+# q7. You know that the key has 3 letters. How many separate one-byte puzzles do you solve?
+#hint q7: E15: one for each column.
+q7: 3 | three
+
+# q8. What does   b"0123456789"[2::4]   take?
+#hint q8: E15: start at 2, and jump 4 further each time.
+q8: 26 | b"26" | b'26' | 2 6 | 2, 6
+
+# q9. How many bytes does an AES block have?
+#hint q9: E16: the same as the short key.
+q9: 16 | sixteen
+
+# q10. An encrypted file has 1000 blocks, but only 40 different ones. What does that point to?
+#    a) CBC   b) ECB   c) a one-time pad
+#hint q10: E16: what happens to equal blocks?
+q10: b
+
+# q11. How many bytes of padding does a message of 30 bytes get?
+#hint q11: E17: up to the next multiple of 16.
+q11: 2 | two
+
+# q12. Is it a problem if somebody sees the start value? (yes or no)
+#hint q12: E17: where do you put it when you send the message?
+q12: no
+
+# q13. In E18, you find the secret letter by letter. Why is that so much faster than guessing all of it?
+#    a) the guesses are added up, not multiplied   b) AES gets slower   c) the key gets shorter
+#hint q13: E18: count the guesses for 10 letters.
+q13: a
+
+# q14. In CBC, somebody changes a byte of the start value. What happens to the text?
+#    a) everything becomes garbage   b) one letter in the first block changes   c) nothing
+#hint q14: E19: the start value is only mixed in.
+q14: b
+
+# q15. What do you need to make a correct HMAC?
+#    a) only the message   b) the message and the seal key   c) the certificate
+#hint q15: E19: what's the difference between a hash and an HMAC?
+q15: b
+
+# q16. The certificate is for the right name and valid today, but its signer is unknown to you. Does Python connect with its normal settings? (yes or no)
+#hint q16: E20: the three questions. One "no" is enough.
+q16: no
+
+# q17. Two people make a secret key together, while everybody listens. What is that called?
+#hint q17: E4: the trick with the clock.
+q17: key exchange | a key exchange | diffie-hellman | diffie hellman | diffie–hellman | dh
+
+# q18. Which one can be turned back by anybody, without a key?
+#    a) encoding   b) hashing   c) encryption
+#hint q18: 3f: the table with the three ways.
+q18: a

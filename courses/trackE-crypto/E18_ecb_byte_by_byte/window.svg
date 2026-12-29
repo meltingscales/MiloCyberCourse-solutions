@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t">
+  <title id="t">The secret moves into the first block, one letter at a time</title>
+  <defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#33506b"/></marker><marker id="hot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b3400e"/></marker></defs>
+  <rect width="760" height="330" rx="8" fill="#ffffff"/>
+  <text x="20" y="24" text-anchor="start" fill="#16232f" font-size="14" font-weight="bold">15 letters A: the first letter of the secret falls into the first block</text>
+  <rect x="20" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="35.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="52" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="67.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="84" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="99.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="116" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="131.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="148" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="163.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="180" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="195.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="212" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="227.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="244" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="259.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="276" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="291.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="308" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="323.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="340" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="355.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="372" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="387.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="404" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="419.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="436" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="451.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="468" y="34" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="483.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="500" y="34" width="30" height="32" fill="#eef4fa" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="515.0" y="54.9" text-anchor="middle" fill="#b3400e" font-size="14" font-weight="bold" font-family="Consolas, Menlo, monospace">K</text>
+  <rect x="542" y="34" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="557.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="574" y="34" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="589.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">W</text>
+  <rect x="606" y="34" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="621.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="638" y="34" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="653.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">-</text>
+  <rect x="670" y="34" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="685.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">7</text>
+  <rect x="702" y="34" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="717.0" y="54.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">7</text>
+  <rect x="16" y="30" width="518" height="40" fill="none" stroke="#16232f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="20" y="104" text-anchor="start" fill="#16232f" font-size="14" font-weight="bold">15 letters A, and our guess K: the same first block, so the guess is right</text>
+  <rect x="20" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="35.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="52" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="67.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="84" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="99.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="116" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="131.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="148" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="163.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="180" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="195.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="212" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="227.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="244" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="259.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="276" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="291.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="308" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="323.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="340" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="355.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="372" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="387.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="404" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="419.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="436" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="451.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="468" y="114" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="483.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="500" y="114" width="30" height="32" fill="#eef4fa" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="515.0" y="134.9" text-anchor="middle" fill="#b3400e" font-size="14" font-weight="bold" font-family="Consolas, Menlo, monospace">K</text>
+  <rect x="542" y="114" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="557.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">K</text>
+  <rect x="574" y="114" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="589.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="606" y="114" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="621.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">W</text>
+  <rect x="638" y="114" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="653.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="670" y="114" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="685.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">-</text>
+  <rect x="702" y="114" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="717.0" y="134.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">7</text>
+  <rect x="16" y="110" width="518" height="40" fill="none" stroke="#16232f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="20" y="184" text-anchor="start" fill="#16232f" font-size="14" font-weight="bold">14 letters A: now the second letter is the last one in the block</text>
+  <rect x="20" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="35.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="52" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="67.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="84" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="99.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="116" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="131.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="148" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="163.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="180" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="195.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="212" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="227.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="244" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="259.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="276" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="291.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="308" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="323.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="340" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="355.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="372" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="387.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="404" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="419.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="436" y="194" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="451.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="468" y="194" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="483.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">K</text>
+  <rect x="500" y="194" width="30" height="32" fill="#eef4fa" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="515.0" y="214.9" text-anchor="middle" fill="#b3400e" font-size="14" font-weight="bold" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="542" y="194" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="557.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">W</text>
+  <rect x="574" y="194" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="589.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="606" y="194" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="621.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">-</text>
+  <rect x="638" y="194" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="653.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">7</text>
+  <rect x="670" y="194" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="685.0" y="214.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">7</text>
+  <rect x="16" y="190" width="518" height="40" fill="none" stroke="#16232f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="20" y="264" text-anchor="start" fill="#16232f" font-size="14" font-weight="bold">14 letters A, the K that we know, and our guess I: the same again</text>
+  <rect x="20" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="35.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="52" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="67.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="84" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="99.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="116" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="131.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="148" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="163.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="180" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="195.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="212" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="227.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="244" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="259.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="276" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="291.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="308" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="323.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="340" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="355.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="372" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="387.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="404" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="419.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="436" y="274" width="30" height="32" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="451.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">A</text>
+  <rect x="468" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="483.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">K</text>
+  <rect x="500" y="274" width="30" height="32" fill="#eef4fa" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="515.0" y="294.9" text-anchor="middle" fill="#b3400e" font-size="14" font-weight="bold" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="542" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="557.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">K</text>
+  <rect x="574" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="589.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="606" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="621.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">W</text>
+  <rect x="638" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="653.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">I</text>
+  <rect x="670" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="685.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">-</text>
+  <rect x="702" y="274" width="30" height="32" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="717.0" y="294.9" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">7</text>
+  <rect x="16" y="270" width="518" height="40" fill="none" stroke="#16232f" stroke-width="2" stroke-dasharray="6 4"/>
+</svg>
