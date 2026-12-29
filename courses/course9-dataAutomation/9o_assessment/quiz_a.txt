@@ -1,0 +1,84 @@
+# 9o: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9o
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A CSV has a column size, and the first row has 512 in it. What does   rows[0]["size"] + rows[0]["size"]   give with csv.DictReader?
+#    a) 1024   b) 512512   c) an error
+#hint q1: 9a: which type comes out of a CSV?
+q1: b
+
+# q2. Six servers were down for 1, 2, 2, 4, 5 and 400 minutes. What's the median?
+#hint q2: 9a: with an even number of values, it's between the two in the middle.
+q2: 3 | 3.0 | 3 minutes
+
+# q3. pairs = [("web", 4), ("mail", 9), ("dns", 9)]   Which name is first in   sorted(pairs, key=lambda p: (-p[1], p[0])) ?
+#hint q3: 9b: first the number, then the name.
+q3: dns | "dns"
+
+# q4. Which format fits   07/Mar/2026 ?
+#    a) %d/%m/%Y   b) %d/%b/%Y   c) %m/%d/%Y
+#hint q4: 9c: the month is a word.
+q4: b
+
+# q5. hits = Counter(["a", "b", "a", "c", "a"])   What is   hits["a"] ?
+#hint q5: 9c: a dictionary that counts.
+q5: 3 | three
+
+# q6. An account fails 4 times, gets in, and fails 30 more times later. The rule: at least 10 failures before the login. Alarm? (yes or no)
+#hint q6: 9d: what was known at that moment?
+q6: no
+
+# q7. Which password is the best one against a dictionary attack?
+#    a) Football99!   b) P4ssw0rd2026   c) vu3-Kqe9-xtm7
+#hint q7: 9e: which of them did a person make up?
+q7: c
+
+# q8. Expected shares 0.6 and 0.4, counted 0.5 and 0.5. What's the mean absolute deviation?
+#hint q8: 9f: two distances without a sign, then the average.
+q8: 0.1 | .1 | 0.10
+
+# q9. Which line gives the mean size per country?
+#    a) df.groupby("country")["size"].mean()   b) df["country"].mean("size")   c) df.sort_values("size").mean()
+#hint q9: 9g: split, calculate, put together.
+q9: a
+
+# q10. The number of alarms per week, over a year. Lines or bars fit best?
+#hint q10: 9h: something that changes over time.
+q10: lines | line | line chart | a line chart
+
+# q11. Another program reads your .xlsx with openpyxl, and finds   =SUM(D2:D9)   and no number. Why?
+#    a) the file is broken   b) nobody has opened and saved it in Excel yet   c) SUM is spelled wrong
+#hint q11: 9i: who calculates a formula?
+q11: b
+
+# q12. An age is written as "thirty", and your function can't read it. What does it give back?
+#hint q12: 9j: we don't know.
+q12: None
+
+# q13. An alarm rang 40 times, and 10 of them were real attacks. What's the precision?
+#hint q13: 9l: of everything that was flagged, how much was right?
+q13: 0.25 | .25 | 25% | 25 %
+
+# q14. A log says   2026-12-24T00:20:00+0100   . Which time is that in UTC (like 14:05)?
+#hint q14: 9m: one hour ahead, so UTC is earlier, on the day before.
+q14: 23:20 | 23:20:00
+
+# q15. An alarm rule finds every attack, and also 300 harmless things a day. What's the danger?
+#    a) nobody looks at the alarms any more   b) the log gets too long   c) there is none
+#hint q15: 9n: what do people do after the tenth false alarm?
+q15: a
+
+# q16. A server answers with the status code 404. What does that mean?
+#    a) you aren't allowed   b) the page doesn't exist   c) the server is broken
+#hint q16: 2f: the numbers of a web server.
+q16: b
+
+# q17. Which one belongs to the first steps when an account was taken over?
+#    a) lock the account   b) delete all logs   c) write to the attacker
+#hint q17: 3k: stop it from getting worse, and keep the traces.
+q17: a
+
+# q18. How do you say in cron: every day at 6:30?
+#    a) 6 30 * * *   b) 30 6 * * *   c) * * * 6 30
+#hint q18: 8j: which one comes first, minute or hour?
+q18: b

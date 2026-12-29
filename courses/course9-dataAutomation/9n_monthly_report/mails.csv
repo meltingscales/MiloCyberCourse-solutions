@@ -1,0 +1,15 @@
+day,reported_by,result,clicked
+2026-11-02,Sam,phishing,yes
+2026-11-04,Ben,phishing,no
+2026-11-06,Lea,harmless,no
+2026-11-08,Mia,phishing,no
+2026-11-10,Pia,harmless,yes
+2026-11-12,Tom,advertising,no
+2026-11-14,Sam,phishing,no
+2026-11-16,Ben,advertising,no
+2026-11-18,Lea,harmless,no
+2026-11-20,Mia,phishing,yes
+2026-11-22,Pia,phishing,no
+2026-11-24,Tom,advertising,yes
+2026-11-26,Sam,harmless,no
+2026-11-28,Ben,phishing,no

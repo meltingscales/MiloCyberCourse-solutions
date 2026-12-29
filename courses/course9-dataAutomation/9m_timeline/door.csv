@@ -1,0 +1,12 @@
+time,person,door,direction
+03.12.2026 07:42:10,Omar,side door,in
+03.12.2026 07:58:30,Mia,front door,in
+03.12.2026 08:12:05,Sam,front door,in
+03.12.2026 12:03:44,Sam,front door,out
+03.12.2026 12:10:12,Mia,side door,out
+03.12.2026 12:35:20,Sam,front door,in
+03.12.2026 12:48:09,Mia,side door,in
+03.12.2026 16:32:00,Mia,front door,out
+03.12.2026 16:36:41,Sam,front door,out
+03.12.2026 17:20:55,Omar,side door,out
+03.12.2026,,front door,

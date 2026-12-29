@@ -1,0 +1,26 @@
+# 9d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The word you look for is in the middle of the line. Which one finds it?
+#    a) pattern.match(line)   b) pattern.search(line)
+#hint q1: The idea, part 1: where does each of them look?
+q1: b
+
+# q2. An address fails 2 times, then gets in, then fails 9 times. The rule is: at least 5 failures before the login. Alarm? (yes or no)
+#hint q2: The idea, part 2: what was known at the moment of the login?
+q2: no
+
+# q3. And the same address fails 6 times, and then gets in. Alarm? (yes or no)
+#hint q3: The idea, part 2: count up to the login.
+q3: yes
+
+# q4. a and b are datetimes. What is   b - a ?
+#    a) a datetime   b) a number of seconds   c) a length of time (timedelta)
+#hint q4: The idea, part 3: the first sentence.
+q4: c
+
+# q5. Why does the program build a set for the tried accounts?
+#    a) every name should count once   b) it keeps the order   c) it hides the names
+#hint q5: The idea, part 4: "which accounts", not "how many times".
+q5: a

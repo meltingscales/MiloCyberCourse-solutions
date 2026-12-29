@@ -1,0 +1,31 @@
+# 9g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What is a table called in pandas?
+#hint q1: The idea, part 1: the first sentence.
+q1: DataFrame | a DataFrame | data frame | dataframe
+
+# q2. df["total"] = df["hours"] * df["rate"]   For how many rows is this calculated?
+#    a) for the first one   b) for all of them   c) for none, you need a loop
+#hint q2: The idea, part 1: a whole column at once.
+q2: b
+
+# q3. What does   df[df["hours"] > 8]   give you?
+#    a) a list of True and False   b) the number 8   c) the rows with more than 8 hours
+#hint q3: The idea, part 2: what do the brackets do with True and False?
+q3: c
+
+# q4. Which one counts how often each name is in a column?
+#    a) .value_counts()   b) .head()   c) .mean()
+#hint q4: The idea, part 3: one of the two shortcuts.
+q4: a
+
+# q5. means = df.groupby("team")["hours"].mean()   What does   means.idxmax()   give you?
+#    a) the highest mean   b) the name of the team with the highest mean   c) the number of teams
+#hint q5: The idea, part 3: the other shortcut.
+q5: b
+
+# q6. After a groupby, the names of the groups aren't a normal column. Which method changes that? (reset_...)
+#hint q6: The idea, part 4: the labels at the left edge have a name.
+q6: reset_index | reset_index() | .reset_index() | index

@@ -1,0 +1,11 @@
+# 9n: your own words for the report. Write them after your program shows you the numbers.
+# One line for each, after the colon. Save, and run   py report.py   again.
+
+# What happened this month, in two sentences that the director understands. What's the most important thing?
+summary: In the night of 17 November, a stranger guessed Pia's password and got in. Four other attacks on our logins didn't work, and the rest of the alarms were harmless.
+
+# What should somebody do now? Name a person or a job, and what exactly.
+to_do: Omar gives Pia a new password and turns on a second factor for everybody this week. Then he updates TILL-1, which had its last update in June.
+
+# What can't you know from these files?
+unknown: The login list doesn't show what the stranger did with Pia's account after the login. The logs of the file server would show that.

@@ -1,0 +1,31 @@
+# 9n: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9n
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Every rule for an alarm needs three things: what you count, for how long you count, and ...
+#    a) a color   b) a threshold   c) a password
+#hint q1: The idea, part 1: from which number on?
+q1: b
+
+# q2. An alarm rings, somebody checks it, and it was a program with an old password. What do you call that alarm? (two words)
+#hint q2: The idea, part 2: it rang, and nothing was wrong.
+q2: false alarm | a false alarm | false positive | a false positive
+
+# q3. At a limit of 5 there are 40 alarms, and 38 are false. At 50 there is 1 alarm, and an attack is missed. What do you do?
+#    a) always take the lowest limit   b) always take the highest limit   c) try limits in between, and say what each one costs
+#hint q3: The idea, part 3: the table with one row per limit.
+q3: c
+
+# q4. An account name in a log starts with   =   . What do you do before it goes into a CSV that people open in Excel?
+#    a) put a ' in front of it   b) nothing   c) delete the whole log
+#hint q4: The idea, part 4: what does Excel do with a text like that?
+q4: a
+
+# q5. What comes first in a report for the director?
+#    a) the list of all alarms   b) what happened, and what they should decide   c) how the program works
+#hint q5: The idea, part 5: who reads only the first five lines?
+q5: b
+
+# q6. Should the report say what it can't know? (yes or no)
+#hint q6: The idea, part 5: the last heading of the report.
+q6: yes

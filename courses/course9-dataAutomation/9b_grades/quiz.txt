@@ -1,0 +1,25 @@
+# 9b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You put rows into groups with a dictionary. What has to happen the first time a name comes up?
+#    a) nothing   b) an empty list is made for it   c) the list is sorted
+#hint q1: The idea, part 1: what is the if for?
+q1: b
+
+# q2. Somebody has three of the four grades: 80, 90 and 100. By how many do you divide for the average?
+#hint q2: The idea, part 1: the last sentence.
+q2: 3 | three
+
+# q3. What does   sorted(["pear", "fig", "apple"], key=len)   give as the first word?
+#hint q3: The idea, part 2: what does the key say about each word?
+q3: fig | "fig"
+
+# q4. pairs of a name and a number, sorted with   key=lambda p: (-p[1], p[0])   . Which one comes first?
+#    a) ("Ada", 7)   b) ("Zoe", 9)   c) ("Ben", 9)
+#hint q4: The idea, part 4: first the number, and then?
+q4: c
+
+# q5. Is   lambda n: n + 1   a function? (yes or no)
+#hint q5: The idea, part 3: what is missing compared with def?
+q5: yes

@@ -1,0 +1,30 @@
+# 9e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this give?   any(c.isdigit() for c in "bike")
+#hint q1: The idea, part 1: is it true for at least one character?
+q1: False
+
+# q2. A door code has 1 bit more than another one. How much more work is it to try all of them?
+#    a) one try more   b) twice as much   c) ten times as much
+#hint q2: The idea, part 2: what does one bit count?
+q2: b
+
+# q3. Which one falls first in a dictionary attack?
+#    a) Monkey2025!   b) qz7Lw0vXeb   c) both at the same time
+#hint q3: The idea, part 3: what do people do with a word?
+q3: a
+
+# q4. 4 words, each in 2 ways to begin and with 5 endings. How many guesses?
+#hint q4: The idea, part 3: multiply, like in the picture.
+q4: 40 | forty
+
+# q5. The formula for bits is right only for passwords that ...
+#    a) a machine picked at random   b) have a symbol in them   c) are longer than 8 signs
+#hint q5: The idea, part 3: the last paragraph.
+q5: a
+
+# q6. found = 3, total = 8. What does   f"{found / total:.1%}"   print?
+#hint q6: The idea, part 4: times 100, one digit behind the point, and a sign.
+q6: 37.5%
