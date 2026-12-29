@@ -1,0 +1,27 @@
+# L11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L11
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A cube has 6 sides. How many triangles do you need for the whole cube?
+#hint q1: The idea, part 1: how many triangles make a square?
+q1: 12 | twelve
+
+# q2. Two of the three weights are 0.2 and 0.5. What's the third one?
+#hint q2: The idea, part 3: what do they make together?
+q2: 0.3 | .3 | 0,3
+
+# q3. At a point, the weights are 1.1, 0.1 and -0.2. Is the point inside of the triangle? (yes or no)
+#hint q3: The idea, part 3: what does a weight below 0 say?
+q3: no
+
+# q4. The weights are 0.5, 0.25 and 0.25. The three corners have u = 0, u = 1 and u = 0. What is u at this point?
+#hint q4: The idea, part 4: each corner's u times its weight.
+q4: 0.25 | .25 | 0,25 | 1/4
+
+# q5. How many sides of a cube can you see at the same time, at most?
+#hint q5: The idea, part 5: turn a box in your hand. Which sides look at you?
+q5: 3 | three
+
+# q6. Half way between a corner that's near and one that's far away, on the screen. Which corner is this place closer to, on the real cube? (near or far)
+#hint q6: The idea, part 6: the road in the picture. Where was the middle really?
+q6: near | the near one | the near corner

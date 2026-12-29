@@ -1,0 +1,30 @@
+# L15: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L15
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You paint three things on top of each other: a tree 9 m away, a car 4 m away, a house 20 m away. Which one do you paint first?
+#hint q1: The idea, part 2: what may be covered by the others?
+q1: house | the house
+
+# q2. A wall goes from (0, 0) to (10, 0), and y grows down the map. Is the point (5, 3) in front of it or behind it? (front or behind)
+#hint q2: The idea, part 3: walk from start to end. What's on your right?
+q2: front | in front | in front of it
+
+# q3. The two ends of a wall have the numbers 6 and -2 from `side`. What part of the way from start to end is the cut?
+#    a) 1/4   b) 1/2   c) 3/4
+#hint q3: The idea, part 4: s / (s - e), and minus a minus is plus.
+q3: c
+
+# q4. You build a tree from 5 walls, and one of them gets cut into two on the way. How many walls are in the tree?
+#hint q4: The idea, part 5: every part is in the tree, exactly once.
+q4: 6 | six
+
+# q5. You stand BEHIND the first wall of the tree. What do you paint first?
+#    a) everything in front of that wall   b) the wall   c) everything behind it
+#hint q5: The idea, part 6: on which side are you NOT?
+q5: a
+
+# q6. When is the tree built?
+#    a) for each picture   b) each time you turn   c) once, before the game starts
+#hint q6: The idea, part 5: what changes when you walk, the walls or your eye?
+q6: c
