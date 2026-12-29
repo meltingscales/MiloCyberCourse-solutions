@@ -1,4 +1,4 @@
-"""4d: SSH brute-force detector. Read a Linux server's auth.log and write an incident report.
+"""9d: SSH brute-force detector. Read a Linux server's auth.log and write an incident report.
 
 Every login attempt over SSH (course6-git, 6k!) is logged by sshd, usually to /var/log/auth.log:
 

@@ -1,4 +1,4 @@
-"""4l: phishing triage. Score emails with simple rules, then measure how good your rules are.
+"""9l: phishing triage. Score emails with simple rules, then measure how good your rules are.
 
 Phishing is still the #1 way attackers get in. Mail filters use thousands of signals and machine learning;
 you'll build the "rules" version, the same idea that came first and is still inside every filter.

@@ -1,4 +1,4 @@
-"""4f: catch an expense fraudster with Benford's law.
+"""9f: catch an expense fraudster with Benford's law.
 
 In lots of real-world numbers (prices, populations, river lengths, expense reports...), the FIRST digit
 is 1 about 30% of the time, 2 about 18%, and 9 only about 5%. That's Benford's law:

@@ -1,4 +1,4 @@
-"""4g: pandas, the spreadsheet library. Same answers as 4b, in a fraction of the code.
+"""9g: pandas, the spreadsheet library. Same answers as 9b, in a fraction of the code.
 
 pandas gives you a DataFrame: a table with named columns, like a sheet in Excel.
 It's what data scientists, analysts and a lot of security tools use. Setup: `pip install pandas`
@@ -19,7 +19,7 @@ but the point is to learn to think in whole columns.
 Part 2 is critters.csv: stats from a made-up monster-collecting game (name, type, generation, hp, attack, defense, speed).
 
 Expected output of `python pandas_intro.py`:
-    4b, the pandas way:
+    9b, the pandas way:
       1. Carol 93.00
       2. Eve 89.25
       3. Alice 88.80
@@ -38,13 +38,13 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).parent
-GRADES = HERE.parent / "4b_grades" / "grades.csv"
+GRADES = HERE.parent / "9b_grades" / "grades.csv"
 CRITTERS = HERE / "critters.csv"
 
 
-# ---------------- Part 1: 4b again ----------------
+# ---------------- Part 1: 9b again ----------------
 def rank_students(path) -> list:
-    """Same result as 4b's rank_students(average_by_student(load_grades(path))): [(name, average), ...].
+    """Same result as 9b's rank_students(average_by_student(load_grades(path))): [(name, average), ...].
 
     Average per student rounded to 2 decimals, highest first, ties alphabetical.
     Hint: groupby -> mean -> round(2) -> reset_index() -> sort_values(...) -> then build the list of tuples
@@ -89,7 +89,7 @@ def best_per_generation(df: pd.DataFrame) -> dict:
 
 
 def main():
-    print("4b, the pandas way:")
+    print("9b, the pandas way:")
     for place, (name, avg) in enumerate(rank_students(GRADES), start=1):
         print(f"  {place}. {name} {avg:.2f}")
     df = load_critters(CRITTERS)

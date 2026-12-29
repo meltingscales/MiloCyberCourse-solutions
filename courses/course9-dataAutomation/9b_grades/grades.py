@@ -1,6 +1,6 @@
-"""4b: read student grades over time, average them per student, and rank the students.
+"""9b: read student grades over time, average them per student, and rank the students.
 
-Standard library only (no pandas yet). Look back at 4a_apples/stats.py for how csv.DictReader works.
+Standard library only (no pandas yet). Look back at 9a_apples/stats.py for how csv.DictReader works.
 Note: Eve missed hw3, so she has fewer grades. An average is over the grades a student HAS.
 
 Expected output of `python grades.py`:

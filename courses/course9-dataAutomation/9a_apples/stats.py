@@ -1,4 +1,4 @@
-"""4a: FREEBIE: reading a CSV and computing statistics with only the standard library.
+"""9a: FREEBIE: reading a CSV and computing statistics with only the standard library.
 
 Read every line of this, run it (python stats.py), and change things to see what happens.
 A CSV ("comma-separated values") file is the simplest spreadsheet: one row per line,

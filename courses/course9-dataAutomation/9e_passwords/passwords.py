@@ -1,4 +1,4 @@
-"""4e: what a password breach teaches you. Analyze a (synthetic) leaked password dump.
+"""9e: what a password breach teaches you. Analyze a (synthetic) leaked password dump.
 
 When a website gets breached, its users' passwords often leak, sometimes in plain text. Attackers then try
 those passwords everywhere else ("credential stuffing"), and study them to build better guessing lists.

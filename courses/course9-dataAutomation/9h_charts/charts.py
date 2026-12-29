@@ -1,4 +1,4 @@
-"""4h: charts with matplotlib. Turn 4b's grades and 4c's attack log into pictures.
+"""9h: charts with matplotlib. Turn 9b's grades and 9c's attack log into pictures.
 
 A good chart answers one question at a glance. Here:
   * grades.png: "how did each student's grades change over the term?"  -> a LINE chart (change over time)
@@ -33,8 +33,8 @@ matplotlib.use("Agg")  # draw into files, no window (the grader has no screen)
 import matplotlib.pyplot as plt  # noqa: E402
 
 HERE = Path(__file__).parent
-GRADES = HERE.parent / "4b_grades" / "grades.csv"
-ACCESS_LOG = HERE.parent / "4c_access_log" / "access.log"
+GRADES = HERE.parent / "9b_grades" / "grades.csv"
+ACCESS_LOG = HERE.parent / "9c_access_log" / "access.log"
 
 # Colors that stay distinguishable for colorblind readers. Use them in this order: line 1 gets COLORS[0], ...
 COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"]

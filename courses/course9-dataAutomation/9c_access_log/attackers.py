@@ -1,4 +1,4 @@
-"""4c: "Who's attacking my server?" Analyze a web server access log.
+"""9c: "Who's attacking my server?" Analyze a web server access log.
 
 `access.log` is one day of traffic to a small website, in the Apache/nginx "combined" format
 that almost every web server writes:

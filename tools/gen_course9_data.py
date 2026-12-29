@@ -1,6 +1,6 @@
-"""Generate course904-pythonExcel's datasets (deterministic) into both repos.
+"""Generate course9-dataAutomation's datasets (deterministic) into both repos.
 
-    python tools/gen_course4_data.py ../MiloCyberCourse
+    python tools/gen_course9_data.py ../MiloCyberCourse
 
 All IPs come from the documentation-only ranges (RFC 5737): 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24.
 All people, usernames and passwords are made up.
@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
-C4 = "courses/course904-pythonExcel"
+C9 = "courses/course9-dataAutomation"
 
 AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -229,7 +229,7 @@ def critters(seed=8):
 
 
 def sales_xlsx(seed=9):
-    """4i: one sheet per quarter. Bytes, so the file is fixed apart from zip timestamps."""
+    """9i: one sheet per quarter. Bytes, so the file is fixed apart from zip timestamps."""
     from openpyxl import Workbook
     rng = random.Random(seed)
     reps = {"Avery Chen": "North", "Jordan Patel": "South", "Sam Okafor": "East", "Riley Novak": "West",
@@ -253,7 +253,7 @@ def sales_xlsx(seed=9):
 
 
 def signups_messy(seed=10):
-    """4j: the same kind of person written five different ways."""
+    """9j: the same kind of person written five different ways."""
     rng = random.Random(seed)
     first = ["alex", "sam", "jordan", "taylor", "casey", "riley", "morgan", "jamie", "drew", "quinn", "avery",
              "parker", "reese", "skyler", "rowan", "emery", "finley", "harper", "kai", "logan", "nova", "mary ann"]
@@ -293,7 +293,7 @@ def signups_messy(seed=10):
 
 
 def streaming_json(seed=11):
-    """4k: the shape of Spotify's "Extended streaming history" export, with made-up artists."""
+    """9k: the shape of Spotify's "Extended streaming history" export, with made-up artists."""
     import json
     rng = random.Random(seed)
     artists = {"The Null Pointers": ["Segfault Serenade", "Dangling Heart", "Malloc Me Maybe"],
@@ -325,7 +325,7 @@ def streaming_json(seed=11):
 
 
 def emails(seed=12):
-    """4l: email metadata with labels. Malicious domains use the reserved .example / .test TLDs."""
+    """9l: email metadata with labels. Malicious domains use the reserved .example / .test TLDs."""
     rng = random.Random(seed)
     brands = {"paypal": "paypal.com", "microsoft": "microsoft.com", "netflix": "netflix.com", "amazon": "amazon.com"}
     friends = ["Grandma", "Coach Rivera", "Ms. Alvarez", "Jordan", "Sam", "The Book Club"]
@@ -389,15 +389,15 @@ def emails(seed=12):
 
 
 FILES = {
-    "4c_access_log/access.log": access_log,
-    "4d_auth_log/auth.log": auth_log,
-    "4e_passwords/breach.csv": passwords,
-    "4f_benford/expenses.csv": expenses,
-    "4g_pandas/critters.csv": critters,
-    "4i_excel/sales.xlsx": sales_xlsx,
-    "4j_cleanup/signups_messy.csv": signups_messy,
-    "4k_my_data/sample_streaming_history.json": streaming_json,
-    "4l_phishing/emails.csv": emails,
+    "9c_access_log/access.log": access_log,
+    "9d_auth_log/auth.log": auth_log,
+    "9e_passwords/breach.csv": passwords,
+    "9f_benford/expenses.csv": expenses,
+    "9g_pandas/critters.csv": critters,
+    "9i_excel/sales.xlsx": sales_xlsx,
+    "9j_cleanup/signups_messy.csv": signups_messy,
+    "9k_my_data/sample_streaming_history.json": streaming_json,
+    "9l_phishing/emails.csv": emails,
 }
 
 
@@ -406,7 +406,7 @@ def main():
     for rel, make in FILES.items():
         data = make()
         for root in targets:
-            out = root / C4 / rel
+            out = root / C9 / rel
             out.parent.mkdir(parents=True, exist_ok=True)
             if isinstance(data, bytes):
                 out.write_bytes(data)

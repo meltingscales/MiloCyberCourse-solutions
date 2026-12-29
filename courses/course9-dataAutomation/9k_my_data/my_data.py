@@ -1,4 +1,4 @@
-"""4k: analyze YOUR OWN data. Companies keep a lot about you; the law lets you download it.
+"""9k: analyze YOUR OWN data. Companies keep a lot about you; the law lets you download it.
 
 The grader runs on `sample_streaming_history.json` (made-up artists), which has the exact shape of
 Spotify's "Extended streaming history" export. The bonus is running it on your real data:

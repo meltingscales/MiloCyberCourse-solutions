@@ -1,4 +1,4 @@
-"""4i: real Excel files with openpyxl. Read a multi-sheet workbook, write a formatted report.
+"""9i: real Excel files with openpyxl. Read a multi-sheet workbook, write a formatted report.
 
 CSV is just text. A real .xlsx has several sheets, formulas, fonts, colors, frozen headers...
 openpyxl reads and writes all of that. Setup: `pip install openpyxl` (the bootstrap scripts did it).
