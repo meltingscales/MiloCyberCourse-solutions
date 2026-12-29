@@ -1,0 +1,30 @@
+# 9j: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9j
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. " ".join("  main    office ".split())   What comes out?
+#hint q1: The idea, part 3: the first two rows of the table.
+q1: main office | "main office"
+
+# q2. A temperature in the server room is written as "warm". What does a good cleaning function give back?
+#    a) 0   b) 30   c) None
+#hint q2: The idea, part 2: do you know it?
+q2: c
+
+# q3. Which way to write a date sorts correctly, even as text?
+#    a) 2026-12-03   b) 03.12.2026   c) Dec 3, 2026
+#hint q3: The idea, part 4: what is the most important part, and where does it stand?
+q3: a
+
+# q4. strptime gets a text that doesn't fit the format. Which error does it raise?
+#hint q4: The idea, part 4: what does the except catch?
+q4: ValueError
+
+# q5. When do you look for rows that are there twice?
+#    a) before the cleaning   b) after the cleaning   c) it makes no difference
+#hint q5: The idea, part 5: two ways of writing the same address.
+q5: b
+
+# q6. 210 rows go in, and 190 come out. Should the report say that? (yes or no)
+#hint q6: The idea, part 5: what do you do with the number that you left out?
+q6: yes

@@ -1,0 +1,30 @@
+# 9m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A log says   2026-07-01T09:30:00+0200   . What time is that in UTC?
+#hint q1: The idea, part 1: +0200 means two hours ahead.
+q1: 07:30 | 7:30 | 07:30:00 | 7:30:00
+
+# q2. A camera's clock is 10 minutes slow, and shows 14:05 (UTC). What time was it really?
+#hint q2: The idea, part 2: slow means that the real time is later.
+q2: 14:15
+
+# q3. What does the letter Z at the end of a time mean?
+#hint q3: The idea, part 1: the time of the whole world.
+q3: UTC | utc time
+
+# q4. One datetime has a time zone, and the other one doesn't. What happens with   a < b ?
+#    a) Python stops with a TypeError   b) Python takes your local time   c) it's always False
+#hint q4: The idea, part 1: may you compare them?
+q4: a
+
+# q5. Why does every loader give back events with the same keys?
+#    a) it saves memory   b) so that one function can sort and print all of them   c) Python demands it
+#hint q5: The idea, part 3: many shapes in, one shape out.
+q5: b
+
+# q6. The log says: account sam, READ, prices.xlsx. Which sentence belongs in the timeline?
+#    a) Sam stole the prices   b) somebody with bad intentions was there   c) the account sam read prices.xlsx
+#hint q6: The idea, part 4: what does the source know?
+q6: c

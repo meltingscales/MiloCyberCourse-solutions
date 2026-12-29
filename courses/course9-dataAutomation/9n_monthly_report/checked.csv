@@ -1,0 +1,10 @@
+day,address,result,reason
+2026-11-02,192.0.2.201,harmless,the monthly test of this alarm
+2026-11-05,198.51.100.40,harmless,"Ruth was in a hotel, and called Omar"
+2026-11-08,203.0.113.50,attack,nobody here knows this address
+2026-11-10,192.0.2.200,harmless,the backup still had its old password
+2026-11-11,192.0.2.200,harmless,the backup still had its old password
+2026-11-12,192.0.2.200,harmless,the backup still had its old password
+2026-11-17,198.51.100.23,attack,Pia was asleep at that time
+2026-11-18,192.0.2.19,harmless,Ben had caps lock on
+2026-11-25,192.0.2.18,harmless,Lea came back from her holiday

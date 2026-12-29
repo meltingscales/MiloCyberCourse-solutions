@@ -1,0 +1,27 @@
+# 9i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Your program stops with   PermissionError   when it saves report.xlsx on Windows. What's the usual reason?
+#    a) the file is still open in Excel   b) the file is too big   c) you aren't an administrator
+#hint q1: Common mistakes: the first row, and the end of the Demo.
+q1: a
+
+# q2. Python wrote   =B2*C2   into a cell. Who calculates it?
+#    a) Python, when it saves   b) openpyxl, when it reads   c) Excel, when somebody opens the file
+#hint q2: The idea, part 3: what is a formula for Python?
+q2: c
+
+# q3. The headings are in row 1. In which row is the third person?
+#hint q3: The idea, part 1: count from the row below the headings.
+q3: 4 | row 4 | four
+
+# q4. You read a sheet with   ws.iter_rows(min_row=2, values_only=True)   . What is each row?
+#    a) a tuple with the values   b) a text with commas   c) a dictionary
+#hint q4: The idea, part 2: the paragraph under the code.
+q4: a
+
+# q5. A cell has the number format 0.0, and its value is 3.14159. What is stored in the file?
+#    a) 3.1   b) 3.14159   c) the text "3.1"
+#hint q5: The idea, part 4: do formats change the value?
+q5: b

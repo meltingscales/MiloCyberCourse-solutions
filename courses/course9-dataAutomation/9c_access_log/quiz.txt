@@ -1,0 +1,30 @@
+# 9c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A line doesn't fit the pattern. What does   PATTERN.match(line)   give you?
+#hint q1: The idea, part 1: the if that you should never forget.
+q1: None
+
+# q2. Which sign stands for the minutes in strptime and strftime?
+#    a) %m   b) %M   c) %b
+#hint q2: The idea, part 2: the table. A capital letter or a small one?
+q2: b
+
+# q3. You have a datetime, and want text like 22:05. Which one?
+#    a) strptime   b) strftime
+#hint q3: The idea, part 2: p like parse, f like format.
+q3: b
+
+# q4. seen = Counter(["up", "down", "up"])   What is   seen["left"] ?
+#hint q4: The idea, part 3: what does it say about something it never saw?
+q4: 0 | zero
+
+# q5. Your rule raises 200 alarms a day, and almost all of them are harmless. What do you change first?
+#    a) the threshold goes up   b) the threshold goes down   c) nothing, more alarms are safer
+#hint q5: The idea, part 4: the number that decides, and its two directions.
+q5: a
+
+# q6. An attacker tries 3 passwords an hour, all day long. Does a rule "20 in one minute" find that? (yes or no)
+#hint q6: The idea, part 4: the last paragraph.
+q6: no

@@ -1,0 +1,25 @@
+# 9k: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 9k
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. In a JSON file you see   "battery": null   . What is it in Python after json.load?
+#hint q1: The idea, part 1: the word for nothing.
+q1: None
+
+# q2. The JSON file starts with   {   . What do you get from json.load?
+#    a) a list   b) a dictionary   c) a text
+#hint q2: The idea, part 1: the picture.
+q2: b
+
+# q3. You type   py count.py march   . What is   sys.argv[1] ?
+#hint q3: The idea, part 3: what is at place 0?
+q3: march | "march"
+
+# q4. parts = [1, 2]   and then   parts.extend([3, 4])   . How many entries are in parts?
+#hint q4: The idea, part 2: extend or append?
+q4: 4 | four
+
+# q5. Where does your real export NOT belong?
+#    a) in a folder that .gitignore knows   b) in a commit   c) on your own disk
+#hint q5: The idea, part 4: the first rule.
+q5: b
