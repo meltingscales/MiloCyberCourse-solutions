@@ -4,17 +4,17 @@ The solved version.
 """
 
 # Step 1: how many seats are still free? Use both parameters.
-def seats_left(seats, taken):
+def seats_left(seats: int, taken: int) -> int:
     return seats - taken
 
 
 # Step 2: give back a text like   mail uses port 25
-def port_label(service, port):
+def port_label(service: str, port: int) -> str:
     return f"{service} uses port {port}"
 
 
 # Step 3: an account is locked after 5 failed logins or more. Give back True or False.
-def is_locked(failed):
+def is_locked(failed: int) -> bool:
     if failed >= 5:
         return True
     return False

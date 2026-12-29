@@ -1,19 +1,19 @@
 """Demo for 5m: values go into a function, and one value comes back."""
 
 
-def to_hours(minutes):
+def to_hours(minutes: int) -> str:
     hours = minutes // 60
     rest = minutes % 60
     return f"{hours} h {rest} min"
 
 
-def is_well_known(port):
+def is_well_known(port: int) -> bool:
     if port < 1024:
         return True
     return False
 
 
-def show(text):
+def show(text: str) -> None:
     print("showing:", text)
 
 
