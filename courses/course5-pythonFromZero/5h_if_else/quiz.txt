@@ -1,0 +1,42 @@
+# 5h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      n = 7
+#      if n > 10:
+#          print("big")
+#      elif n > 5:
+#          print("medium")
+#      elif n > 3:
+#          print("small")
+#hint q1: The idea, part 2: how many branches run?
+q1: medium
+
+# q2. What does this print?
+#      x = 2
+#      if x > 5:
+#          print("A")
+#      print("B")
+#hint q2: The idea, part 1: which line belongs to the if?
+q2: B
+
+# q3. What does this print?
+#      hour = 7
+#      print(hour < 6 or hour > 20)
+#hint q3: The idea, part 3: is at least one of them true?
+q3: False
+
+# q4. if n >= 3:   prints A, and   elif n >= 10:   below it prints B. When do you see B?
+#    a) from 10 on   b) never   c) always
+#hint q4: The idea, part 2: what happens with 12 at the first question?
+q4: b
+
+# q5. Which character stands at the end of the line with the if? (its name)
+#hint q5: The idea, part 1: look at the end of the first line.
+q5: colon | : | a colon
+
+# q6. What about   if day == "Sat" or "Sun":   ?
+#    a) it does what you think   b) it's always true   c) Python stops with an error
+#hint q6: The idea, part 3: the point about whole questions.
+q6: b

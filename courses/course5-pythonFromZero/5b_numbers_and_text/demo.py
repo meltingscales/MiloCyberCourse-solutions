@@ -1,0 +1,6 @@
+print(20 + 22)
+print("20" + "22")
+print(9 / 2)
+print("=" * 20)
+print("Badge " + "0042")
+print(len("0042"))
