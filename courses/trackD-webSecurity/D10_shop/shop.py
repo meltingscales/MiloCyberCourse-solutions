@@ -1,0 +1,190 @@
+"""D10: a small shop for bicycle parts, with seven holes. It's your target: don't repair this file, but shop_fixed.py.
+
+Start it in the folder trackD-webSecurity:  py web_lab.py D10 shop --show
+Your account: kim, password tulip-7      Another customer: ada      The shop's own account: vera (staff)
+"""
+import html
+from pathlib import Path
+
+from web_lab import answer, error, log_in, log_out, open_database, query, redirect
+
+MANUALS = Path(__file__).resolve().parent / "shop_files" / "manuals"
+USERS = {
+    "vera": {"password": "9-owls-on-a-roof", "role": "staff"},
+    "ada": {"password": "ada-and-the-sea", "role": "customer"},
+    "kim": {"password": "tulip-7", "role": "customer"},
+}
+DB = open_database("""
+CREATE TABLE products (id INTEGER, name TEXT, price INTEGER, hidden INTEGER);
+INSERT INTO products VALUES (1, 'Bell', 8, 0), (2, 'Lock', 25, 0), (3, 'Light for the front', 19, 0), (4, 'Light for the back', 15, 0),
+                            (5, 'Electric bike, comes in March', 1200, 1);
+""")
+ORDERS = {
+    "501": {"customer": "ada", "product": "Lock", "total": 25, "address": "Mill Lane 4", "state": "paid"},
+    "502": {"customer": "kim", "product": "Bell", "total": 8, "address": "Station Road 11", "state": "paid"},
+}
+REVIEWS = [{"product": "1", "name": "ada", "text": "Loud and clear."}]
+
+
+def page(body):
+    return answer(body)
+
+
+def user_of(request):
+    """The name of the visitor who is logged in, or None."""
+    return request["session"].get("user")
+
+
+def product_list(rows):
+    body = "<ul>\n"
+    for row in rows:
+        body += f'<li><a href="/product?id={row["id"]}">{row["name"]}</a>, {row["price"]} euros</li>\n'
+    return body + "</ul>\n"
+
+
+# ---------- the pages
+
+def home(request):
+    name = user_of(request)
+    body = "<h1>Bicycle parts</h1>\n"
+    if name is None:
+        body += '<p><a href="/login">Log in</a></p>\n'
+    else:
+        body += f"<p>Hello, {name}</p>\n<ul>\n"
+        for number in ORDERS:
+            if ORDERS[number]["customer"] == name:
+                body += f'<li><a href="/order?id={number}">Your order {number}</a></li>\n'
+        body += '</ul>\n<form method="post" action="/logout"><button>Log out</button></form>\n'
+    body += '<form action="/search"><p>Search: <input name="text"> <button>Go</button></p></form>\n'
+    return page(body + product_list(query(DB, "SELECT id, name, price FROM products WHERE hidden = 0 ORDER BY id")))
+
+
+def login_form(request):
+    return page("""<h1>Log in</h1>
+<form method="post" action="/login">
+<p>Name: <input name="name"> Password: <input name="password" type="password"> <button>Log in</button></p>
+</form>
+""")
+
+
+def login(request):
+    name = request["form"].get("name", "")
+    if name not in USERS or USERS[name]["password"] != request["form"].get("password", ""):
+        return error(401, "Wrong name or password")
+    return log_in(name, cookie="session", flags="HttpOnly; SameSite=Lax")
+
+
+def search(request):
+    text = request["query"].get("text", "")
+    sql = f"SELECT id, name, price FROM products WHERE hidden = 0 AND name LIKE '%{text}%' ORDER BY id"
+    rows = query(DB, sql)
+    return page(f"<h1>{len(rows)} found for {html.escape(text)}</h1>\n" + product_list(rows))
+
+
+def product(request):
+    number = request["query"].get("id", "")
+    rows = query(DB, "SELECT id, name, price FROM products WHERE hidden = 0 AND id = ?", [number])
+    if rows == []:
+        return error(404, "No such product")
+    found = rows[0]
+    body = f"""<h1>{found['name']}</h1>
+<form method="post" action="/buy">
+<p>{found['price']} euros
+<input type="hidden" name="id" value="{found['id']}">
+<input type="hidden" name="price" value="{found['price']}">
+Address: <input name="address"> <button>Buy</button></p>
+</form>
+<p><a href="/manual?file=bell.txt">A manual, as an example</a></p>
+<h2>Reviews</h2>
+"""
+    for review in REVIEWS:
+        if review["product"] == str(found["id"]):
+            body += f"<p><b>{html.escape(review['name'])}</b>: {review['text']}</p>\n"
+    return page(body + f"""<form method="post" action="/review">
+<p><input type="hidden" name="id" value="{found['id']}"><input name="text" size="50"> <button>Write a review</button></p>
+</form>
+""")
+
+
+def write_review(request):
+    name = user_of(request)
+    if name is None:
+        return error(401, "Log in first")
+    number = request["form"].get("id", "")
+    if query(DB, "SELECT id FROM products WHERE hidden = 0 AND id = ?", [number]) == []:
+        return error(404, "No such product")
+    REVIEWS.append({"product": number, "name": name, "text": request["form"].get("text", "")})
+    return redirect(f"/product?id={number}")
+
+
+def buy(request):
+    name = user_of(request)
+    if name is None:
+        return error(401, "Log in first")
+    rows = query(DB, "SELECT name, price FROM products WHERE hidden = 0 AND id = ?", [request["form"].get("id", "")])
+    if rows == []:
+        return error(404, "No such product")
+    number = str(501 + len(ORDERS))
+    ORDERS[number] = {"customer": name, "product": rows[0]["name"], "total": int(request["form"]["price"]),
+                      "address": request["form"].get("address", ""), "state": "paid"}
+    return redirect(f"/order?id={number}")
+
+
+def order(request):
+    if user_of(request) is None:
+        return error(401, "Log in first")
+    found = ORDERS.get(request["query"].get("id", ""))
+    if found is None:
+        return error(404, "No such order")
+    return page(f"""<h1>Order</h1>
+<p>{found['product']}, {found['total']} euros, {found['state']}</p>
+<p>For {found['customer']}, {html.escape(found['address'])}</p>
+<p><a href="/cancel?id={request['query']['id']}">Cancel this order</a></p>
+""")
+
+
+def cancel(request):
+    name = user_of(request)
+    if name is None:
+        return error(401, "Log in first")
+    found = ORDERS.get(request["query"].get("id", ""))
+    if found is None:
+        return error(404, "No such order")
+    if found["customer"] != name:
+        return error(403, "This isn't your order")
+    found["state"] = "cancelled"
+    return redirect("/")
+
+
+def manual(request):
+    path = MANUALS / request["query"].get("file", "")
+    if not path.is_file():
+        return error(404, "No such manual")
+    return answer(path.read_text(encoding="utf-8"), headers={"Content-Type": "text/plain; charset=utf-8"})
+
+
+def staff(request):
+    """All orders, for the people of the shop."""
+    if request["cookies"].get("role") != "staff":
+        return error(403, "Only for staff")
+    body = "<h1>All orders</h1>\n<ul>\n"
+    for number in ORDERS:
+        found = ORDERS[number]
+        body += f"<li>{number}: {found['customer']}, {found['product']}, {html.escape(found['address'])}</li>\n"
+    return page(body + "</ul>\n")
+
+
+ROUTES = {
+    "GET /": home,
+    "GET /login": login_form,
+    "POST /login": login,
+    "POST /logout": log_out,
+    "GET /search": search,
+    "GET /product": product,
+    "POST /review": write_review,
+    "POST /buy": buy,
+    "GET /order": order,
+    "GET /cancel": cancel,
+    "GET /manual": manual,
+    "GET /staff": staff,
+}

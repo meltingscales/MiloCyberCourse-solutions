@@ -1,0 +1,26 @@
+# D1: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D1
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Somebody opens   http://localhost:8080/book?title=dune   . Which key of ROUTES does the app look for? (like   GET /something)
+#hint q1: The idea, part 1: the method and the path, without what comes after the ?
+q1: GET /book
+
+# q2. And what does   request["query"].get("title", "")   give there?
+#hint q2: The idea, part 2: name and value.
+q2: dune
+
+# q3. Now somebody opens   /book   , without a title. What does   request["query"].get("title", "")   give?
+#    a) an error   b) an empty text   c) the text title
+#hint q3: The idea, part 2: what is the second value of .get() for?
+q3: b
+
+# q4. The address asks for a book that isn't there. Which status code fits?
+#    a) 200   b) 404   c) 500
+#hint q4: The idea, part 3: the table with the numbers.
+q4: b
+
+# q5. Where does your Python function run?
+#    a) in the visitor's browser   b) on the server   c) on both
+#hint q5: The idea, part 1: follow the arrows of the picture.
+q5: b
