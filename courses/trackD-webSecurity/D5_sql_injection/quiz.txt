@@ -1,0 +1,32 @@
+# D5: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D5
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The app makes   ... WHERE city = '{city}'   . Which single character in the input ends the text too early?
+#hint q1: The idea, part 1: where does the text end for the database?
+q1: ' | a single quote | single quote | quote | a quote
+
+# q2. What does   --   do in SQL?
+#    a) it subtracts   b) the rest of the line is a comment   c) it ends the text
+#hint q2: The idea, part 2: what happens to the rest of the command?
+q2: b
+
+# q3. query(DB, "SELECT * FROM trips WHERE city = ?", [city])   Somebody types   ' OR 'x' = 'x   . What does the database do?
+#    a) it shows all trips   b) it gives an error   c) it looks for a city with that strange name
+#hint q3: The idea, part 3: is the text ever a part of the command?
+q3: c
+
+# q4. A programmer removes the word OR from every input. Why isn't that enough?
+#    a) there are many other ways to write it   b) SQL doesn't know OR   c) it's too slow
+#hint q4: The idea, part 4: lists of what's forbidden.
+q4: a
+
+# q5. You look for a word anywhere in a title, with   title LIKE ?   . Which value do you give for the word   sun   ?
+#    a) sun   b) %sun%   c) '%sun%'
+#hint q5: The idea, part 3: the % belongs to the text. And who takes care of quotes?
+q5: b
+
+# q6. A visitor chooses the column to sort by. A ? can't stand for the name of a column. What do you do?
+#    a) glue it in anyway   b) compare it with a list of columns that you allow   c) put quotes around it
+#hint q6: The idea, part 4: the last paragraph.
+q6: b

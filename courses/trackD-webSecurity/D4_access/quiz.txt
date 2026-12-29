@@ -1,0 +1,26 @@
+# D4: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D4
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Your app knows for sure that Zoe is logged in. Does that mean she may open every page? (yes or no)
+#hint q1: The idea, part 1: two different questions.
+q1: no
+
+# q2. You open   /invoice?id=77   , which is yours. Then you type 78, and see the invoice of a stranger. What did the app forget to ask?
+#    a) who are you?   b) is this one yours?   c) does it exist?
+#hint q2: The idea, part 2: the second lock.
+q2: b
+
+# q3. Where should the app read a visitor's role from?
+#    a) a hidden field   b) a cookie called role   c) its own data, by the name in the session
+#hint q3: The idea, part 4: which of them can the visitor change?
+q3: c
+
+# q4. Only administrators see the button Delete. Somebody else sends the POST request by hand. What must happen?
+#    a) the server checks the role again and refuses   b) nothing, they can't know the address   c) the button must be hidden better
+#hint q4: The idea, part 3: a page without a link is still a page.
+q4: a
+
+# q5. Somebody is logged in, but may not see this page. Which status code?
+#hint q5: The idea, part 1: compare 401 and the other one.
+q5: 403

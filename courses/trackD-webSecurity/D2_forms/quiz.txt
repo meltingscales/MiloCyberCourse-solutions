@@ -1,0 +1,27 @@
+# D2: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D2
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A form has   <input type="number" min="1" max="10">   . Which number can reach the server?
+#    a) only 1 to 10   b) any number, but always a number   c) anything, also text
+#hint q1: The idea, part 2: who checks min and max?
+q1: c
+
+# q2. A form with method="post" has   <input name="city">   . In which dictionary of the request is the text? (request["..."])
+#hint q2: The idea, part 1: the table with GET and POST.
+q2: form | request["form"] | "form"
+
+# q3. Who can change a field with type="hidden"?
+#    a) nobody   b) the visitor   c) only the owner of the website
+#hint q3: The idea, part 2: hidden from the eyes, but where is it?
+q3: b
+
+# q4. An online shop calculates the price again on the server. The browser already showed the total. Why does the server do it?
+#    a) the browser is too slow   b) the visitor can change what the browser sends   c) to save it in the log
+#hint q4: The idea, part 3: what may the server believe?
+q4: b
+
+# q5. A visitor may choose S, M or L. Which check is best?
+#    a) if size in ("S", "M", "L")   b) if size != "XL"   c) if size != ""
+#hint q5: The idea, part 3: name what's allowed.
+q5: a

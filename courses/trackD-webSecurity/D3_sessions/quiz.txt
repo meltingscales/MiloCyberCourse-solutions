@@ -1,0 +1,30 @@
+# D3: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D3
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which header does the SERVER use to give a cookie to the browser?
+#hint q1: The idea, part 1: the first answer in the picture.
+q1: Set-Cookie
+
+# q2. What is in a good session cookie?
+#    a) the name and the role   b) the password   c) a long random id
+#hint q2: The idea, part 2: what does the wristband say?
+q2: c
+
+# q3. Which module of Python makes ids that nobody can guess? (random or secrets)
+#hint q3: The idea, part 3: one of the two is only good for games.
+q3: secrets
+
+# q4. Somebody copied your session cookie. Then you log out. When does the copy stop working?
+#    a) as soon as your browser forgets the cookie   b) when the server forgets the session   c) never
+#hint q4: The idea, part 4: who decides if an id is valid?
+q4: b
+
+# q5. Which word in a cookie keeps scripts of the page away from it?
+#hint q5: The idea, part 4: the table.
+q5: HttpOnly
+
+# q6. An id from   secrets.token_hex(16)   has 32 characters, and each one is one of 16. How many different ids are there?
+#    a) 16 x 32   b) 32 to the power of 16   c) 16 to the power of 32
+#hint q6: The idea, part 3: with 2 characters it would be 16 x 16.
+q6: c

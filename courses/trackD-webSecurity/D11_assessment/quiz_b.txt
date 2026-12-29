@@ -1,0 +1,94 @@
+# D11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D11
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Somebody opens   http://localhost:8080/menu?day=friday   . What is the path?
+#hint q1: D1: without the name of the computer, and without the query.
+q1: /menu
+
+# q2. ROUTES has   "GET /news"   , and somebody asks for   /old   . Which status code comes back?
+#hint q2: D1: there's no function for it.
+q2: 404
+
+# q3. Why does a shop still use max="5" in its form, if anybody can get around it?
+#    a) it helps honest visitors   b) it protects the server   c) the law wants it
+#hint q3: D2: for whom is that check?
+q3: a
+
+# q4. A form has   <input type="hidden" name="price" value="40">   . What should the server do with the price that arrives?
+#    a) use it, it's hidden   b) check that it's a number   c) ignore it, and look the price up
+#hint q4: D2: whose number is it?
+q4: c
+
+# q5. Where are the name and the rights of a visitor kept, when the app uses sessions?
+#    a) in the cookie   b) on the server   c) in the address
+#hint q5: D3: the wristband only has a number.
+q5: b
+
+# q6. Which one makes a good session id?
+#    a) random.randint(1, 1000000)   b) the time in seconds   c) secrets.token_hex(16)
+#hint q6: D3: which one can't be calculated?
+q6: c
+
+# q7. "Who are you?" is authentication. What is the word for "May you do this?"
+#hint q7: D4: the two questions.
+q7: authorization | authorisation
+
+# q8. Kim adds the cookie   role=admin   by hand. When does that help Kim?
+#    a) always   b) if the app reads the role from the cookie   c) never
+#hint q8: D4: which data can a visitor change?
+q8: b
+
+# q9. The app glues the name into the command:   name = '{name}' AND pin = '{pin}'   . Somebody logs in as   zoe' --   . Which check disappears?
+#    a) the name   b) the pin   c) both
+#hint q9: D5: what stands behind the -- ?
+q9: b
+
+# q10. Why does   WHERE name = ?   also work for the name   O'Brien   ?
+#    a) the database ignores quotes   b) the name is never a part of the command   c) Python removes the quote
+#hint q10: D5: two things travel separately.
+q10: b
+
+# q11. What does the visitor see, if the page has   &amp;lt;   in it by mistake, because somebody escaped twice?
+#    a) <   b) &lt;   c) nothing
+#hint q11: D6: turn it back once, and only once.
+q11: b
+
+# q12. Which one can start a script without the word script?
+#    a) <img src=x onerror=...>   b) <b>...</b>   c) <p>...</p>
+#hint q12: D6: why removing words isn't enough.
+q12: a
+
+# q13. /account/close   closes your account, with a GET request. What can an attacker do?
+#    a) nothing without your password   b) put the address into a link or a picture   c) read your account
+#hint q13: D7: what may GET never do?
+q13: b
+
+# q14. An app uses the same token for all its visitors. Why is that a problem?
+#    a) an attacker gets it by logging in as themselves   b) it's too short   c) it isn't a problem
+#hint q14: D7: to whom does the token belong?
+q14: a
+
+# q15. The folder is   /srv/docs   . An app allows every path that starts with this text. Which one gets through, but isn't in the folder?
+#    a) /srv/docs/a.txt   b) /srv/docs-old/a.txt   c) /etc/a.txt
+#hint q15: D8: a text that starts the same isn't a folder.
+q15: b
+
+# q16. Somebody uploads   ../index.html   as a picture. What protects the app best?
+#    a) a new name, made by the app   b) a message that asks people to be nice   c) a bigger disk
+#hint q16: D8: the visitor's name isn't needed at all.
+q16: a
+
+# q17. Where does a secret code belong?
+#    a) in the program, as a constant   b) in a comment   c) outside the program, for example in an environment variable
+#hint q17: D9: who can read the program?
+q17: c
+
+# q18. One guess takes 0.0005 milliseconds with SHA-256, and 50 milliseconds with a slow hash. How many times longer does an attacker need?
+#hint q18: D9: divide the two times.
+q18: 100000 | 100,000 | 100 000
+
+# q19. You found a hole in a real website by accident. What do you do?
+#    a) look what else you can get   b) stop, and tell the owner   c) post it, so that everybody knows
+#hint q19: 3l: responsible disclosure.
+q19: b

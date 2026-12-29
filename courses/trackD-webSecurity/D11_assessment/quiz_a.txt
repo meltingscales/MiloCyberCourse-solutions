@@ -1,0 +1,92 @@
+# D11: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D11
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Somebody opens   /film?id=8&lang=en   . What does   request["query"].get("lang", "")   give?
+#hint q1: D1: name and value, with & between the pairs.
+q1: en
+
+# q2. Which status code says: something in the server's own program went wrong?
+#    a) 404   b) 303   c) 500
+#hint q2: D1: the table with the numbers.
+q2: c
+
+# q3. A form lets you choose from 1 to 4 tickets, with max="4". A request with 400 tickets arrives. How?
+#    a) that's impossible   b) somebody sent it without the form   c) the browser made a mistake
+#hint q3: D2: who checks max?
+q3: b
+
+# q4. Which of these must the server work out by itself, and never take from the form?
+#    a) the visitor's address   b) the message   c) the discount
+#hint q4: D2: which one would you like to change, as a buyer?
+q4: c
+
+# q5. HTTP forgets you after every answer. What does the browser send along each time, so that the server knows you?
+#hint q5: D3: the wristband.
+q5: cookie | the cookie | a cookie | cookies | session cookie | the session cookie
+
+# q6. Session ids are 5001, 5002, 5003. What can an attacker do?
+#    a) nothing, they don't know the password   b) write another number into their own cookie   c) only see how many people are logged in
+#hint q6: D3: what's wrong with counting?
+q6: b
+
+# q7. /medical?id=12   shows your letter. You type 13. Which answer is right, if 13 belongs to somebody else and you're logged in?
+#    a) 200 and the letter   b) 401   c) 403
+#hint q7: D4: they know who you are.
+q7: c
+
+# q8. A page for managers has no link anywhere. Is that enough? (yes or no)
+#hint q8: D4: hidden isn't locked.
+q8: no
+
+# q9. SELECT * FROM cats WHERE name = '{name}'   Somebody types   ' OR 'a' = 'a   . Which cats does the app show?
+#    a) none   b) all   c) the cat called a
+#hint q9: D5: write the whole command on paper, with the text in it.
+q9: b
+
+# q10. What takes the place of the text in a safe SQL command?
+#hint q10: D5: the text travels separately.
+q10: ? | a ? | question mark | a question mark
+
+# q11. Which text stands in the page, so that the visitor sees   <   ?
+#hint q11: D6: the table of html.escape().
+q11: &lt;
+
+# q12. A comment has a script in it, and the app doesn't escape. Who gets into trouble?
+#    a) everybody who opens the page   b) only the one who wrote it   c) the database
+#hint q12: D6: where does the script run?
+q12: a
+
+# q13. Which attack makes YOUR browser send a request that you didn't want, to a site where you're logged in?
+#    a) SQL injection   b) CSRF   c) path traversal
+#hint q13: D7: a click you didn't mean.
+q13: b
+
+# q14. What does a form need, so that the server knows that it comes from its own page?
+#    a) a token that belongs to the session   b) the name of the visitor   c) method="get"
+#hint q14: D7: what can the other website not know?
+q14: a
+
+# q15. uploads/../config.txt   Which folder is config.txt in?
+#    a) in uploads   b) in the folder above uploads   c) in a folder called ..
+#hint q15: D8: .. goes one up.
+q15: b
+
+# q16. Which two checks tell more about a picture than its name does?
+#    a) its size, and its first bytes   b) its date and its color   c) its folder and its owner
+#hint q16: D8: the table with the checks.
+q16: a
+
+# q17. An error page shows the lines of the program. For whom is that useful, besides the programmer?
+#    a) for nobody   b) for an attacker   c) for the search engine
+#hint q17: D9: what does it tell?
+q17: b
+
+# q18. Passwords are stored as a hash. What makes the same password look different for each person?
+#hint q18: D9: random, and new for each one.
+q18: salt | the salt | a salt
+
+# q19. A friend's website looks as if it had one of these holes. You want to try. What do you need first?
+#    a) a good tool   b) the friend's permission, in writing   c) nothing, it's a friend
+#hint q19: 3l: whose computer is it?
+q19: b

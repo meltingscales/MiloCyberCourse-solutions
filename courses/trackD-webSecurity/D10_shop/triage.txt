@@ -1,0 +1,39 @@
+# D10: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D10
+# Multiple choice: write just the letter, like  q1: b
+
+# home. home(), the page   / . Which letter?
+#hint home: Which of the texts on this page come from a visitor? And whose orders does it show?
+home: h
+
+# login. login(), the page   POST /login . Which letter?
+#hint login: Follow the name and the password: do they get into a command, or into a page?
+login: h
+
+# search. search(), the page   /search . Which letter?
+#hint search: D5: look at the line with sql. How does the text get into it?
+search: c
+
+# product. product(), the page   /product   . Look at what it shows. Which letter?
+#hint product: D6: which of the texts in the loop goes into the page as it is?
+product: d
+
+# buy. buy(), the page   POST /buy   . What does a customer pay? Which letter?
+#hint buy: D2: where does the total come from?
+buy: a
+
+# order. order(), the page   /order . Which letter?
+#hint order: D4: which question is asked in cancel(), but not here?
+order: b
+
+# cancel. cancel(), the page   /cancel . Which letter?
+#hint cancel: D7: how does the request get there, in ROUTES? And what does it change?
+cancel: e
+
+# manual. manual(), the page   /manual . Which letter?
+#hint manual: D8: where can the file name lead?
+manual: f
+
+# staff. staff(), the page   /staff . Which letter?
+#hint staff: D4: who decides here what somebody's role is?
+staff: g

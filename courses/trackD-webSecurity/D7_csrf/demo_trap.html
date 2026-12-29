@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Demo for D7: a page of "somebody else". It only sends something to the practice app on this computer (localhost). -->
+<html>
+<head><title>Cute cats</title></head>
+<body>
+<h1>Cute cats</h1>
+<p>One moment, the pictures are loading...</p>
+<form method="post" action="http://localhost:8080/lamp">
+  <input type="hidden" name="state" value="on">
+</form>
+<script>
+  setTimeout(function () { document.forms[0].submit(); }, 2000);
+</script>
+</body>
+</html>

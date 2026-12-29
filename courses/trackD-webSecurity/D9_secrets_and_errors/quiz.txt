@@ -1,0 +1,31 @@
+# D9: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py D9
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Your app crashes for a visitor. Where do the details go?
+#    a) on the page   b) into the log   c) nowhere
+#hint q1: The idea, part 1: who should read them?
+q1: b
+
+# q2. A password for the database stood in the program, and the program is on GitHub. You delete the line and push. Is the password safe again? (yes or no)
+#hint q2: The idea, part 2: what does Git keep?
+q2: no
+
+# q3. Two members have the same password. Their stored hashes are different. What makes the difference?
+#hint q3: The idea, part 3: what is new for every person?
+q3: salt | the salt | their salts | the salts | a salt
+
+# q4. Why is scrypt better for passwords than SHA-256?
+#    a) its hashes are longer   b) it can be turned back   c) each guess costs an attacker much more time
+#hint q4: The idea, part 3: slow on purpose.
+q4: c
+
+# q5. Which of these belongs in a log?
+#    a) login failed: 'ada'   b) login failed: 'ada' with password 'sunshine'   c) password of 'ada' changed to 'moonlight'
+#hint q5: The idea, part 4: what must never be in there?
+q5: a
+
+# q6. Which answer to a failed login tells an attacker the least?
+#    a) No such member   b) Wrong password   c) Wrong name or password
+#hint q6: The idea, part 4: what does each one give away?
+q6: c

