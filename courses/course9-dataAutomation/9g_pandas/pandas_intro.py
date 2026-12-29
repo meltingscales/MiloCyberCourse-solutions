@@ -43,7 +43,7 @@ CRITTERS = HERE / "critters.csv"
 
 
 # ---------------- Part 1: 9b again ----------------
-def rank_students(path) -> list:
+def rank_students(path: Path) -> list[tuple[str, float]]:
     """Same result as 9b's rank_students(average_by_student(load_grades(path))): [(name, average), ...].
 
     Average per student rounded to 2 decimals, highest first, ties alphabetical.
@@ -57,14 +57,14 @@ def rank_students(path) -> list:
 
 
 # ---------------- Part 2: critters ----------------
-def load_critters(path) -> pd.DataFrame:
+def load_critters(path: Path) -> pd.DataFrame:
     """Read the CSV and add a "total" column = hp + attack + defense + speed. Return the DataFrame."""
     df = pd.read_csv(path)
     df["total"] = df["hp"] + df["attack"] + df["defense"] + df["speed"]
     return df
 
 
-def type_counts(df: pd.DataFrame) -> dict:
+def type_counts(df: pd.DataFrame) -> dict[str, int]:
     """{type: how many critters have it}. Hint: df["type"].value_counts().to_dict()"""
     return df["type"].value_counts().to_dict()
 
@@ -74,12 +74,12 @@ def strongest_type(df: pd.DataFrame) -> str:
     return df.groupby("type")["total"].mean().idxmax()
 
 
-def fastest(df: pd.DataFrame, n: int = 3) -> list:
+def fastest(df: pd.DataFrame, n: int = 3) -> list[str]:
     """Names of the n fastest critters, fastest first; ties alphabetical by name."""
     return list(df.sort_values(["speed", "name"], ascending=[False, True])["name"].head(n))
 
 
-def best_per_generation(df: pd.DataFrame) -> dict:
+def best_per_generation(df: pd.DataFrame) -> dict[int, str]:
     """{generation (int): name of the critter with the highest total in it}; ties: alphabetically first name.
 
     Hint: sort by total (desc) and name (asc), then .groupby("generation").first()
@@ -88,7 +88,7 @@ def best_per_generation(df: pd.DataFrame) -> dict:
     return {int(gen): name for gen, name in best["name"].items()}
 
 
-def main():
+def main() -> None:
     print("9b, the pandas way:")
     for place, (name, avg) in enumerate(rank_students(GRADES), start=1):
         print(f"  {place}. {name} {avg:.2f}")

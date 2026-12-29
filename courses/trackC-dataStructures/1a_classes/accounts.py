@@ -15,14 +15,14 @@ Try it:  py accounts.py
 class Account:
     """One user account. Its four values: name, limit, failed (wrong passwords in a row) and locked (True or False)."""
 
-    def __init__(self, name, limit=3):
+    def __init__(self, name: str, limit: int = 3) -> None:
         """A new account has no wrong passwords, and it isn't locked."""
         self.name = name
         self.limit = limit
         self.failed = 0
         self.locked = False
 
-    def wrong_password(self):
+    def wrong_password(self) -> None:
         """Count one wrong password. When failed reaches the limit, lock the account.
         A locked account stays as it is: nothing is counted any more."""
         if self.locked:
@@ -31,14 +31,14 @@ class Account:
         if self.failed >= self.limit:
             self.locked = True
 
-    def right_password(self):
+    def right_password(self) -> bool:
         """Not locked: start counting from 0 again, and return True. Locked: change nothing, and return False."""
         if self.locked:
             return False
         self.failed = 0
         return True
 
-    def unlock(self):
+    def unlock(self) -> None:
         """The help desk opens the account again: not locked, and no wrong passwords."""
         self.locked = False
         self.failed = 0
@@ -47,24 +47,24 @@ class Account:
 class AccountList:
     """Many accounts, in the order in which they were added."""
 
-    def __init__(self):
+    def __init__(self) -> None:
         self.accounts = []
 
-    def add(self, account):
+    def add(self, account: Account) -> None:
         self.accounts.append(account)
 
-    def __len__(self):
+    def __len__(self) -> int:
         """How many accounts? This makes len(...) work."""
         return len(self.accounts)
 
-    def find(self, name):
+    def find(self, name: str) -> Account | None:
         """Return the Account with this name (the object itself), or None if there is none."""
         for account in self.accounts:
             if account.name == name:
                 return account
         return None
 
-    def locked_names(self):
+    def locked_names(self) -> list[str]:
         """Return a list with the names of all locked accounts, in the order in which they were added."""
         return [account.name for account in self.accounts if account.locked]
 

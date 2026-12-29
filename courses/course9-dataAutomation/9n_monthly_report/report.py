@@ -42,16 +42,17 @@ LIMIT = 10                          # this many failed logins from one address o
 LIMITS = [5, 10, 20, 50]            # for the comparison in the report
 TODAY = datetime(2026, 12, 1)
 OLD = 30                            # a computer without an update for more than this many days is on the list
+Table = list[dict[str, str]]         # what read_table gives you: one dictionary per row, and every value is text
 
 
 # ---------------- ready to use ----------------
-def read_table(path):
+def read_table(path: Path) -> Table:
     """A CSV as a list of dictionaries (9a)."""
     with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
-def read_words(path):
+def read_words(path: Path) -> dict[str, str]:
     """words.txt as a dictionary: {"summary": "...", "to_do": "...", "unknown": "..."}"""
     words = {}
     for line in path.read_text(encoding="utf-8").splitlines():
@@ -61,14 +62,14 @@ def read_words(path):
     return words
 
 
-def md_table(header, rows):
+def md_table(header: list[str], rows: list[list] | list[tuple]) -> str:
     """A Markdown table as text: md_table(["Name", "Age"], [["Ada", 36], ["Ben", 41]])"""
     lines = [header, ["---"] * len(header)] + rows
     return "\n".join("| " + " | ".join(str(cell) for cell in line) + " |" for line in lines)
 
 
 # ---------------- first sitting: the rule ----------------
-def login_alarms(logins, limit):
+def login_alarms(logins: Table, limit: int) -> list[dict]:
     """One alarm for each address and day with at least `limit` failed logins. Sorted by day, then by address.
 
     {"day": "2026-11-17", "address": "198.51.100.23", "failed": 66, "accounts": ["pia"], "got_in": ["pia"]}
@@ -93,7 +94,7 @@ def login_alarms(logins, limit):
             for key in sorted(accounts) if failed[key] >= limit]
 
 
-def judge(alarm, checked):
+def judge(alarm: dict, checked: Table) -> tuple[str, str]:
     """A pair (level, reason) for one alarm.
 
     Look for the row of `checked` with the same day and address.
@@ -114,7 +115,7 @@ def judge(alarm, checked):
 
 
 # ---------------- second sitting: the numbers ----------------
-def compare_limits(logins, checked, limits):
+def compare_limits(logins: Table, checked: Table, limits: list[int]) -> list[tuple[int, int, int]]:
     """What does each limit cost? [(limit, number of alarms, how many of them are false alarms), ...]"""
     out = []
     for limit in limits:
@@ -124,7 +125,7 @@ def compare_limits(logins, checked, limits):
     return out
 
 
-def old_computers(computers, today, days):
+def old_computers(computers: Table, today: datetime, days: int) -> list[tuple[int, str, str]]:
     """[(days since the last update, computer, owner), ...] for all with MORE than `days` days. The longest time first, ties from A to Z."""
     out = []
     for row in computers:
@@ -134,21 +135,21 @@ def old_computers(computers, today, days):
     return sorted(out, key=lambda x: (-x[0], x[1]))
 
 
-def mail_numbers(mails):
+def mail_numbers(mails: Table) -> dict[str, int]:
     """{"reported": all rows, "phishing": how many were phishing, "clicked": how many of the PHISHING mails were clicked}"""
     phishing = [row for row in mails if row["result"] == "phishing"]
     return {"reported": len(mails), "phishing": len(phishing), "clicked": len([row for row in phishing if row["clicked"] == "yes"])}
 
 
 # ---------------- third sitting: the two files ----------------
-def safe_cell(text):
+def safe_cell(text: str) -> str:
     """Excel takes a text that starts with = + - or @ for a formula. Put a ' in front of such a text. All others stay as they are."""
     if text[:1] in ("=", "+", "-", "@"):
         return "'" + text
     return text
 
 
-def write_alarms(alarms, checked, path):
+def write_alarms(alarms: list[dict], checked: Table, path: Path) -> None:
     """Write the alarms into a CSV with the columns day, address, failed, accounts, got_in, level, reason.
 
     accounts and got_in: the names with a space between them, as one text. All texts go through safe_cell.
@@ -163,7 +164,7 @@ def write_alarms(alarms, checked, path):
                              "level": level, "reason": safe_cell(reason)})
 
 
-def build_report(logins, checked, computers, mails, words):
+def build_report(logins: Table, checked: Table, computers: Table, mails: Table, words: dict[str, str]) -> str:
     """The text of report.md. Exactly these headings, in this order; what stands under them is written the way you like it:
 
     # Security report: November 2026
@@ -198,7 +199,7 @@ def build_report(logins, checked, computers, mails, words):
     return "\n\n".join(parts) + "\n"
 
 
-def main():
+def main() -> None:
     logins, checked = read_table(HERE / "logins.csv"), read_table(HERE / "checked.csv")
     computers, mails = read_table(HERE / "computers.csv"), read_table(HERE / "mails.csv")
     alarms = login_alarms(logins, LIMIT)

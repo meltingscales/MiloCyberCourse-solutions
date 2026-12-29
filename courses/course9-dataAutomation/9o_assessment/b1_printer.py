@@ -20,13 +20,13 @@ from pathlib import Path
 HERE = Path(__file__).parent
 
 
-def load(path):
+def load(path: Path) -> list[dict]:
     """A list with one dictionary per row: {"person": str, "printer": str, "pages": int, "state": str}"""
     with open(path, newline="", encoding="utf-8") as f:
         return [{"person": r["person"], "printer": r["printer"], "pages": int(r["pages"]), "state": r["state"]} for r in csv.DictReader(f)]
 
 
-def pages_by_person(rows):
+def pages_by_person(rows: list[dict]) -> list[tuple[str, int]]:
     """[(person, all their pages together), ...]: the most first, and equal numbers sorted by the name. Only rows with "done" count."""
     pages = {}
     for r in rows:
@@ -35,7 +35,7 @@ def pages_by_person(rows):
     return sorted(pages.items(), key=lambda p: (-p[1], p[0]))
 
 
-def wanderers(rows, limit):
+def wanderers(rows: list[dict], limit: int) -> list[str]:
     """The people who used `limit` or more DIFFERENT printers, sorted. Here failed rows count too."""
     printers = {}
     for r in rows:
@@ -43,7 +43,7 @@ def wanderers(rows, limit):
     return sorted(person for person, seen in printers.items() if len(seen) >= limit)
 
 
-def main():
+def main() -> None:
     rows = load(HERE / "b1_printer.csv")
     print(len(rows), "rows")
     for person, pages in pages_by_person(rows):

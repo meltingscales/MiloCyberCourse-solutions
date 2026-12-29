@@ -1,25 +1,26 @@
 """Demo for C6d: metro stations that know their neighbours on both sides."""
+from collections.abc import Iterator
 
 
 class Station:
-    def __init__(self, name):
+    def __init__(self, name: str) -> None:
         self.name = name
-        self.prev = None
-        self.next = None
+        self.prev: "Station | None" = None
+        self.next: "Station | None" = None
 
 
-def connect(left, right):
+def connect(left: Station, right: Station) -> None:
     left.next = right
     right.prev = left
 
 
-def ride(station):
+def ride(station: Station | None) -> Iterator[str]:
     while station is not None:
         yield station.name
         station = station.next
 
 
-def ride_back(station):
+def ride_back(station: Station | None) -> Iterator[str]:
     while station is not None:
         yield station.name
         station = station.prev

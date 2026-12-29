@@ -1,13 +1,14 @@
 """Demo for C6c: a train. Each wagon knows only the next one."""
+from collections.abc import Iterator
 
 
 class Wagon:
-    def __init__(self, load, next=None):
+    def __init__(self, load: str, next: "Wagon | None" = None) -> None:
         self.load = load
         self.next = next
 
 
-def show(first):
+def show(first: Wagon | None) -> None:
     wagon = first
     while wagon is not None:
         print(f"[{wagon.load}]", end=" -> ")
@@ -15,7 +16,7 @@ def show(first):
     print("None")
 
 
-def count_down(n):
+def count_down(n: int) -> Iterator[int]:
     while n > 0:
         yield n
         n -= 1

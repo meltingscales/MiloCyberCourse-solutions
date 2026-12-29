@@ -23,21 +23,21 @@ Recursion makes trees much easier: a tree is a node plus two smaller trees.
 class Node:
     """GIVEN, don't edit (the grader swaps in a version that counts .left/.right reads)."""
 
-    def __init__(self, key):
+    def __init__(self, key: int) -> None:
         self.key = key
-        self.left = None
-        self.right = None
+        self.left: "Node | None" = None
+        self.right: "Node | None" = None
 
 
 class BST:
-    def __init__(self):
-        self.root = None
+    def __init__(self) -> None:
+        self.root: Node | None = None
         self._size = 0
 
     def __len__(self) -> int:
         return self._size
 
-    def insert(self, key) -> bool:
+    def insert(self, key: int) -> bool:
         if self.root is None:
             self.root = Node(key)
             self._size = 1
@@ -54,7 +54,7 @@ class BST:
                 return True
             node = child
 
-    def contains(self, key) -> bool:
+    def contains(self, key: int) -> bool:
         node = self.root
         while node is not None:
             if key == node.key:
@@ -62,7 +62,7 @@ class BST:
             node = node.left if key < node.key else node.right
         return False
 
-    def min(self):
+    def min(self) -> int:
         """Smallest key. ValueError if empty."""
         if self.root is None:
             raise ValueError("min() of empty BST")
@@ -71,7 +71,7 @@ class BST:
             node = node.left
         return node.key
 
-    def max(self):
+    def max(self) -> int:
         if self.root is None:
             raise ValueError("max() of empty BST")
         node = self.root
@@ -79,11 +79,11 @@ class BST:
             node = node.right
         return node.key
 
-    def inorder(self) -> list:
+    def inorder(self) -> list[int]:
         """All keys in sorted order (left subtree, node, right subtree)."""
         out = []
 
-        def walk(node):
+        def walk(node: Node | None) -> None:
             if node is not None:
                 walk(node.left)
                 out.append(node.key)
@@ -93,14 +93,14 @@ class BST:
         return out
 
     def height(self) -> int:
-        def h(node):
+        def h(node: Node | None) -> int:
             return 0 if node is None else 1 + max(h(node.left), h(node.right))
 
         return h(self.root)
 
-    def remove(self, key) -> bool:
+    def remove(self, key: int) -> bool:
         """Remove key if present; return True if it was removed. Cases: leaf, one child, two children."""
-        def delete(node, key):
+        def delete(node: Node | None, key: int) -> tuple[Node | None, bool]:
             if node is None:
                 return None, False
             if key < node.key:

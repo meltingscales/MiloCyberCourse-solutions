@@ -5,6 +5,7 @@ A line of this log looks like this:
 """
 import re
 from collections import Counter
+from collections.abc import Callable
 from datetime import datetime
 
 LINES = [
@@ -18,7 +19,7 @@ LINES = [
 PATTERN = re.compile(r"(?P<time>\S+ \S+) \| badge (?P<badge>\d+) \| (?P<result>\w+)")
 
 
-def parse(line):
+def parse(line: str) -> dict | None:
     """{"time": datetime, "badge": "0412", "result": "refused"}, or None if the line doesn't fit PATTERN.
 
     The time looks like "%Y-%m-%d %H:%M:%S". The badge stays text, or its 0 at the start would be lost.
@@ -29,24 +30,24 @@ def parse(line):
     return {"time": datetime.strptime(m["time"], "%Y-%m-%d %H:%M:%S"), "badge": m["badge"], "result": m["result"]}
 
 
-def load(lines):
+def load(lines: list[str]) -> list[dict]:
     """parse() every line, and keep only what isn't None."""
     entries = [parse(line) for line in lines]
     return [e for e in entries if e is not None]
 
 
-def refused_per_badge(entries):
+def refused_per_badge(entries: list[dict]) -> Counter[str]:
     """A Counter: how often was each badge refused?"""
     return Counter(e["badge"] for e in entries if e["result"] == "refused")
 
 
-def alarms(counts, limit):
+def alarms(counts: Counter[str], limit: int) -> list[str]:
     """The badges that were refused at least `limit` times, sorted."""
     return sorted(badge for badge, count in counts.items() if count >= limit)
 
 
 # ---------------- the checks: nothing to change below this line ----------------
-def check(name, call, expected):
+def check(name: str, call: Callable, expected: object) -> None:
     try:
         got = call()
     except NotImplementedError:

@@ -66,13 +66,13 @@ def parse_line(line: str) -> dict | None:
     }
 
 
-def load_log(path) -> list:
+def load_log(path: Path) -> list[dict]:
     """parse_line() every line of the file; keep only the lines that parsed (not None)."""
     with open(path, encoding="utf-8", errors="replace") as f:
         return [e for e in map(parse_line, f) if e is not None]
 
 
-def top(entries: list, field: str, n: int = 5) -> list:
+def top(entries: list[dict], field: str, n: int = 5) -> list[tuple[str | int, int]]:
     """The n most common values of entries[...][field], as [(value, count), ...].
 
     Most common first; ties broken alphabetically by value. top(entries, "ip") = the busiest visitors.
@@ -82,7 +82,7 @@ def top(entries: list, field: str, n: int = 5) -> list:
     return sorted(counts.items(), key=lambda pair: (-pair[1], pair[0]))[:n]
 
 
-def scanners(entries: list, min_404s: int = 50) -> list:
+def scanners(entries: list[dict], min_404s: int = 50) -> list[str]:
     """IPs that got at least `min_404s` "404 not found" responses, sorted.
 
     A normal visitor hits a broken link now and then. Hundreds of 404s means someone is guessing URLs
@@ -92,7 +92,7 @@ def scanners(entries: list, min_404s: int = 50) -> list:
     return sorted(ip for ip, count in counts.items() if count >= min_404s)
 
 
-def per_minute(entries: list) -> Counter:
+def per_minute(entries: list[dict]) -> Counter[str]:
     """How many requests arrived in each minute: Counter({"2026-12-16 03:14": 61, ...}).
 
     The key is entry["time"].strftime("%Y-%m-%d %H:%M").
@@ -100,7 +100,7 @@ def per_minute(entries: list) -> Counter:
     return Counter(e["time"].strftime("%Y-%m-%d %H:%M") for e in entries)
 
 
-def brute_forcers(entries: list, limit: int = 20) -> list:
+def brute_forcers(entries: list[dict], limit: int = 20) -> list[str]:
     """IPs that made at least `limit` FAILED logins (POST to /wp-login.php with status 401) within one minute. Sorted.
 
     Count failures per (ip, minute) using the same minute key as per_minute().
@@ -115,7 +115,7 @@ def brute_forcers(entries: list, limit: int = 20) -> list:
     return sorted({ip for (ip, _), count in counts.items() if count >= limit})
 
 
-def main():
+def main() -> None:
     entries = load_log(HERE / "access.log")
     print(f"{len(entries)} requests")
     print("top IPs:")

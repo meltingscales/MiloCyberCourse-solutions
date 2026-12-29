@@ -5,35 +5,35 @@ from rps_bot import BEATS, COUNTER, MOVES, Bot, play
 
 
 class Rock:
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         return "R"
 
 
 class Cycler:
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         return "RPS"[len(my_history) % 3]
 
 
 class Copycat:
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         return their_history[-1] if their_history else "R"
 
 
 class BeatLast:
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         return COUNTER[their_history[-1]] if their_history else "P"
 
 
 class Frequency:
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         return COUNTER[max(MOVES, key=their_history.count)] if their_history else "S"
 
 
 class Pattern:
-    def __init__(self):
+    def __init__(self) -> None:
         self.rng = random.Random(99)
 
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         if len(their_history) < 3:
             return self.rng.choice(MOVES)
         last_two, counts = their_history[-2:], {move: 0 for move in MOVES}

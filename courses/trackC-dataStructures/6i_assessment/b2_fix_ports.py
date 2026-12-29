@@ -16,32 +16,32 @@ The four are in four different methods. You don't need to change a line that has
 class FixedArray:
     """GIVEN, and right. (The grader swaps in a version that counts the writes.)"""
 
-    def __init__(self, capacity):
-        self._slots = [None] * capacity
+    def __init__(self, capacity: int) -> None:
+        self._slots: list[int | None] = [None] * capacity
 
-    def __len__(self):
+    def __len__(self) -> int:
         return len(self._slots)
 
-    def __getitem__(self, index):
+    def __getitem__(self, index: int) -> int | None:
         if not 0 <= index < len(self._slots):
             raise IndexError(index)
         return self._slots[index]
 
-    def __setitem__(self, index, value):
+    def __setitem__(self, index: int, value: int) -> None:
         if not 0 <= index < len(self._slots):
             raise IndexError(index)
         self._slots[index] = value
 
 
 class SortedPorts:
-    def __init__(self):
+    def __init__(self) -> None:
         self._data = FixedArray(1)
         self._size = 0
 
-    def __len__(self):
+    def __len__(self) -> int:
         return self._size
 
-    def _make_room(self):
+    def _make_room(self) -> None:
         """When the array is full, move everything into a bigger one."""
         if self._size < len(self._data):
             return
@@ -50,7 +50,7 @@ class SortedPorts:
             bigger[i] = self._data[i]
         self._data = bigger
 
-    def add(self, port):
+    def add(self, port: int) -> bool:
         place = 0
         while place < self._size and self._data[place] < port:
             place += 1
@@ -63,7 +63,7 @@ class SortedPorts:
         self._size += 1
         return True
 
-    def contains(self, port):
+    def contains(self, port: int) -> bool:
         low, high = 0, self._size - 1
         while low <= high:
             middle = (low + high) // 2
@@ -75,13 +75,13 @@ class SortedPorts:
                 high = middle - 1
         return False
 
-    def ports(self):
+    def ports(self) -> list[int]:
         found = []
         for i in range(self._size):
             found.append(self._data[i])
         return found
 
-    def biggest(self):
+    def biggest(self) -> int | None:
         if self._size == 0:
             return None
         return self._data[self._size - 1]

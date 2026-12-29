@@ -1,7 +1,7 @@
 """Demo for C1c: watch a function call itself, on the way down and on the way back."""
 
 
-def add_up(n, level=0):
+def add_up(n: int, level: int = 0) -> int:
     """n + (n - 1) + ... + 1"""
     space = "    " * level
     print(f"{space}add_up({n}) starts")
@@ -13,7 +13,7 @@ def add_up(n, level=0):
     return result
 
 
-def count_words(thing):
+def count_words(thing: str | list) -> int:
     """How many words are in a list that can hold lists?"""
     if not isinstance(thing, list):
         return 1

@@ -17,21 +17,21 @@ The four are in four different methods. You don't need to change a line that has
 class Node:
     """GIVEN, and right. (The grader swaps in a version that counts .left and .right.)"""
 
-    def __init__(self, name):
+    def __init__(self, name: str) -> None:
         self.name = name
-        self.left = None
-        self.right = None
+        self.left: "Node | None" = None
+        self.right: "Node | None" = None
 
 
 class NameTree:
-    def __init__(self):
-        self.root = None
+    def __init__(self) -> None:
+        self.root: Node | None = None
         self._size = 0
 
-    def __len__(self):
+    def __len__(self) -> int:
         return self._size
 
-    def insert(self, name):
+    def insert(self, name: str) -> bool:
         if self.root is None:
             self.root = Node(name)
             self._size += 1
@@ -53,10 +53,10 @@ class NameTree:
                     return True
                 node = node.right
 
-    def contains(self, name):
+    def contains(self, name: str) -> bool:
         return self._contains(self.root, name)
 
-    def _contains(self, node, name):
+    def _contains(self, node: Node | None, name: str) -> bool:
         if node is None:
             return False
         if name == node.name:
@@ -65,26 +65,26 @@ class NameTree:
             return self._contains(node.left, name)
         return self._contains(node.right, name)
 
-    def names(self):
+    def names(self) -> list[str]:
         found = []
         self._collect(self.root, found)
         return found
 
-    def _collect(self, node, found):
+    def _collect(self, node: Node | None, found: list[str]) -> None:
         if node is not None:
             self._collect(node.left, found)
             found.append(node.name)
             self._collect(node.right, found)
 
-    def height(self):
+    def height(self) -> int:
         return self._height(self.root)
 
-    def _height(self, node):
+    def _height(self, node: Node | None) -> int:
         if node is None:
             return 0
         return 1 + max(self._height(node.left), self._height(node.right))
 
-    def first(self):
+    def first(self) -> str | None:
         node = self.root
         if node is None:
             return None

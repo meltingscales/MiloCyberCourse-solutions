@@ -22,19 +22,19 @@ Try it:  py b1_playlist.py
 class Node:
     """GIVEN, don't edit (the grader swaps in a version that counts .next and .prev)."""
 
-    def __init__(self, value):
+    def __init__(self, value: str) -> None:
         self.value = value
-        self.prev = None
-        self.next = None
+        self.prev: "Node | None" = None
+        self.next: "Node | None" = None
 
 
 class Playlist:
-    def __init__(self):
+    def __init__(self) -> None:
         self.first = None
         self.last = None
         self.here = None
 
-    def add(self, song):
+    def add(self, song: str) -> None:
         """Put a song at the end. The first song of an empty playlist becomes the current one."""
         node = Node(song)
         if self.last is None:
@@ -44,23 +44,23 @@ class Playlist:
             node.prev = self.last
         self.last = node
 
-    def current(self):
+    def current(self) -> str | None:
         """The current song, or None when the playlist is empty."""
         return None if self.here is None else self.here.value
 
-    def next(self):
+    def next(self) -> str | None:
         """Go one song on, and return the song that's current now. At the last song (or when it's empty) nothing moves."""
         if self.here is not None and self.here.next is not None:
             self.here = self.here.next
         return self.current()
 
-    def previous(self):
+    def previous(self) -> str | None:
         """Go one song back, and return the song that's current now. At the first song (or when it's empty) nothing moves."""
         if self.here is not None and self.here.prev is not None:
             self.here = self.here.prev
         return self.current()
 
-    def remove_current(self):
+    def remove_current(self) -> str | None:
         """Take the current song out, and return it (None when the playlist is empty).
         Then the song after it is the current one. Was it the last song? Then the one before it."""
         node = self.here
@@ -77,7 +77,7 @@ class Playlist:
         self.here = node.next if node.next is not None else node.prev
         return node.value
 
-    def songs(self):
+    def songs(self) -> list[str]:
         """A list of all songs, from the first to the last."""
         found, node = [], self.first
         while node is not None:

@@ -43,7 +43,7 @@ COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"]
 FAILED_LOGIN = re.compile(r':(?P<hour>\d\d):\d\d:\d\d [^\]]*\] "POST /wp-login\.php [^"]*" 401 ')
 
 
-def grades_over_time(path) -> dict:
+def grades_over_time(path: Path) -> dict[str, list[tuple[str, float]]]:
     """{student: [(date, grade), ...]} with date a "YYYY-MM-DD" string, grade a float, each list sorted by date."""
     series = {}
     with open(path, newline="", encoding="utf-8") as f:
@@ -52,7 +52,7 @@ def grades_over_time(path) -> dict:
     return {name: sorted(points) for name, points in series.items()}
 
 
-def failed_logins_per_hour(path) -> list:
+def failed_logins_per_hour(path: Path) -> list[int]:
     """A list of 24 ints: element h = how many lines in the log match FAILED_LOGIN with hour h."""
     counts = [0] * 24
     with open(path, encoding="utf-8", errors="replace") as f:
@@ -63,7 +63,7 @@ def failed_logins_per_hour(path) -> list:
     return counts
 
 
-def plot_grades(series: dict, out_path):
+def plot_grades(series: dict[str, list[tuple[str, float]]], out_path: Path) -> plt.Figure:
     """One line per student (students in alphabetical order, line i in COLORS[i]), x = dates, y = grades,
     each line labeled with the student's name. Title, axis labels and a legend. Save to out_path; return the figure.
 
@@ -86,7 +86,7 @@ def plot_grades(series: dict, out_path):
     return fig
 
 
-def plot_attacks(counts: list, out_path):
+def plot_attacks(counts: list[int], out_path: Path) -> plt.Figure:
     """A bar chart: x = hours 0..23, bar height = counts[hour]. Title and axis labels (no legend: one series).
     Save to out_path; return the figure. Tip: ax.set_xticks(range(0, 24, 3)) keeps the hour labels readable.
     """
@@ -103,7 +103,7 @@ def plot_attacks(counts: list, out_path):
     return fig
 
 
-def main():
+def main() -> None:
     series = grades_over_time(GRADES)
     plot_grades(series, HERE / "grades.png")
     print(f"wrote grades.png: {len(series)} students, {sum(map(len, series.values()))} grades")

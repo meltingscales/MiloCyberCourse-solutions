@@ -24,20 +24,20 @@ Duplicates: inserting an existing key does nothing.
 class BTreeNode:
     """GIVEN. Plain Python lists are fine inside a node (in a real database each node is one disk block)."""
 
-    def __init__(self, leaf: bool = True):
-        self.keys = []
-        self.children = []
+    def __init__(self, leaf: bool = True) -> None:
+        self.keys: list[int] = []
+        self.children: "list[BTreeNode]" = []
         self.leaf = leaf
 
 
 class BTree:
-    def __init__(self, t: int = 2):
+    def __init__(self, t: int = 2) -> None:
         if t < 2:
             raise ValueError("minimum degree t must be >= 2")
         self.t = t
         self.root = BTreeNode(leaf=True)
 
-    def contains(self, key) -> bool:
+    def contains(self, key: int) -> bool:
         node = self.root
         while True:
             i = 0
@@ -49,11 +49,11 @@ class BTree:
                 return False
             node = node.children[i]
 
-    def keys(self) -> list:
+    def keys(self) -> list[int]:
         """All keys in sorted order."""
         out = []
 
-        def walk(node):
+        def walk(node: BTreeNode) -> None:
             for i, key in enumerate(node.keys):
                 if not node.leaf:
                     walk(node.children[i])
@@ -72,7 +72,7 @@ class BTree:
             levels += 1
         return levels
 
-    def _split_child(self, parent: BTreeNode, i: int):
+    def _split_child(self, parent: BTreeNode, i: int) -> None:
         """parent.children[i] is full (2t-1 keys). Split it in two and move its middle key up into parent."""
         t = self.t
         full = parent.children[i]
@@ -86,7 +86,7 @@ class BTree:
         parent.keys.insert(i, middle)
         parent.children.insert(i + 1, right)
 
-    def insert(self, key):
+    def insert(self, key: int) -> None:
         if self.contains(key):
             return
         if len(self.root.keys) == 2 * self.t - 1:

@@ -3,7 +3,7 @@
 lunches = ["soup", "pizza", "salad", "soup", "pizza", "soup", "pizza", "salad", "salad", "soup"]
 
 
-def followers(history):
+def followers(history: list[str]) -> dict[str, dict[str, int]]:
     """{a lunch: {what came the day after: how often}}"""
     table = {}
     for i in range(len(history) - 1):

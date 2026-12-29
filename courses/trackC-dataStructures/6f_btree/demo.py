@@ -2,7 +2,7 @@
 from bisect import bisect_left
 
 
-def split(block):
+def split(block: list[str]) -> tuple[list[str], str, list[str]]:
     """The middle one goes up, the others become two blocks."""
     middle = len(block) // 2
     return block[:middle], block[middle], block[middle + 1:]

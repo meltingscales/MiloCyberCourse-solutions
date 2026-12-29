@@ -25,7 +25,7 @@ for word in ["right", "right", "up"]:
 print("the robot is at", (x, y))
 
 
-def throw(seed):
+def throw(seed: int) -> list[int]:
     dice = random.Random(seed)
     throws = []
     for _ in range(6):
