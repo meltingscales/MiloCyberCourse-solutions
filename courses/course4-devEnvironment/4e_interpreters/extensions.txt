@@ -1,0 +1,27 @@
+Four extensions, as the Extensions view might show them. (A is real. B, C and D are made up for this exercise.)
+
+
+A   Python
+    Identifier:   ms-python.python
+    Publisher:    Microsoft, with a blue check mark (microsoft.com)
+    Installs:     more than 100 million
+    About:        run, debug and check Python programs
+
+B   Python
+    Identifier:   ms-pyhton.python
+    Publisher:    Microsft, no check mark
+    Installs:     1,904
+    About:        run, debug and check Python programs. First published 5 days ago
+
+C   Quiet Harbor Colors
+    Identifier:   quiet-harbor.colors
+    Publisher:    quiet-harbor, with a blue check mark (quiet-harbor.example.com)
+    Installs:     62,000
+    About:        dark colors for your editor
+    Newest note:  "Now downloads a helper program from files.example.net, and starts it."
+
+D   Spell Friend
+    Identifier:   wordsmith.spell-friend
+    Publisher:    wordsmith, no check mark
+    Installs:     3.1 million, for 6 years
+    About:        underlines spelling mistakes in text files. The source code is public, and questions get answers

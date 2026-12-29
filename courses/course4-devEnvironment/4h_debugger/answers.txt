@@ -1,0 +1,32 @@
+# 4h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Put a breakpoint on line 5 of parcel.py (total = total + 16), and press F5. What is total while it's paused there?
+#hint q1: The idea, part 1: paused means: this line isn't done yet.
+q1: 84
+
+# q2. Press F10 once (step over). What is total now?
+#hint q2: The idea, part 2: now line 5 is done.
+q2: 100
+
+# q3. Go on with F10 until line 9 (total = 0) is the marked one. What is boxes?
+#hint q3: The idea, part 3: the list of variables on the left.
+q3: 5
+
+# q4. And weight, at the same moment?
+#hint q4: The idea, part 3: the value has a point in it.
+q4: 15.5
+
+# q5. When the program is over, how could you see that total was once more than 0?
+#    a) not at all, unless you pause it earlier   b) in the last line of the output   c) in the file parcel.py
+#hint q5: The idea, part 1: a normal run doesn't stop to show you anything.
+q5: a
+
+# q6. invoice.py: which value is the first one that isn't like on paper? (work / discount / after / tax / total)
+#hint q6: The idea, part 4: compare after every F10. The later ones are only wrong because of this one.
+q6: after
+
+# q7. A yellow mark is on line 7. Is line 7 done already? (yes or no)
+#hint q7: The idea, part 1: the marked line is the next one.
+q7: no

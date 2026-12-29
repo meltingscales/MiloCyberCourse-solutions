@@ -1,0 +1,38 @@
+# 4f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. setup-ana.txt: which tool does Ana have to install?
+#hint q1: The idea, part 1: look for the mark FIX, and not for skip.
+q1: pytest | pytest (the grader)
+
+# q2. Does Ana have to do something about the line with skip? (yes or no)
+#hint q2: The idea, part 1: the table with the three marks.
+q2: no
+
+# q3. setup-ben.txt: what kind of problem does Ben have? (setup / folder / typo / permission)
+#hint q3: The idea, part 1: compare the line with FIX with his prompt.
+q3: folder
+
+# q4. setup-cleo.txt has two times FIX. Which one does Cleo repair first? (one word)
+#hint q4: The idea, part 1: in which order?
+q4: python | python 3.12 | python 3.12 or newer
+
+# q5. Cleo installed the new Python. In the same terminal, the check still finds the old one. What does she try first?
+#    a) install it again   b) open a new terminal   c) delete the course folder
+#hint q5: The idea, part 1: the next step says it, in capitals. It's 1f again.
+q5: b
+
+# q6. Now Python is fine, but pytest is still missing, although Cleo installed it last year. Why?
+#    a) packages get too old after a year   b) it was installed for the old Python, and the new one has its own packages   c) Git deleted it
+#hint q6: The idea, part 3: for which Python does pip install?
+q6: b
+
+# q7. What does the line   pytest>=8   ask for?
+#    a) exactly version 8   b) version 8 or newer   c) eight copies of pytest
+#hint q7: The idea, part 2: the shopping list.
+q7: b
+
+# q8. Run the check on your own PC, and repair what it finds. When everything is right, which two words begin its last line?
+#hint q8: Your turn, step 1. If something doesn't get right, ask your mentor: it's a setup problem, not you.
+q8: all set | all set.

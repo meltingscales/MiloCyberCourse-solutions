@@ -1,0 +1,2 @@
+Lobby: works
+Workshop: out of toner

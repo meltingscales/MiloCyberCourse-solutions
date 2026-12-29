@@ -1,0 +1,46 @@
+# 4e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Run version_check.py. What is the code word?
+#hint q1: Try it: py version_check.py, from this lesson's folder. No code word? Then see The idea, part 2.
+q1: BLUE-HERON | blue heron
+
+# q2. Look at pythons.txt. How many Pythons are on Ben's PC?
+#hint q2: The idea, part 2: py -0 shows one per line.
+q2: 3 | three
+
+# q3. Ben types   py order.py   . Which version runs it? (two numbers, like 3.10)
+#hint q3: The idea, part 2: what does the star mean?
+q3: 3.13 | 3.13.5 | python 3.13
+
+# q4. Ben presses the Run button. Which version runs it now?
+#hint q4: The idea, part 2: the Run button takes the one that VS Code shows.
+q4: 3.9 | 3.9.13 | python 3.9
+
+# q5. Which command of the Command Palette repairs that?
+#    a) Python: Select Interpreter   b) File: Save All   c) View: Zoom In
+#hint q5: The idea, part 2: the two steps below the table.
+q5: a
+
+# q6. Look at extensions.txt. Which one would you install to run Python? (the letter)
+#hint q6: The idea, part 4: read the identifier and the publisher, letter by letter.
+q6: a
+
+# q7. Which one pretends to be another one? (the letter)
+#hint q7: The idea, part 4: compare the identifiers. This is 0b and 0d again.
+q7: b
+
+# q8. Which one has a check mark, and now does something that its job doesn't need? (the letter)
+#hint q8: The idea, part 4: why would colors need that?
+q8: c
+
+# q9. What does the blue check mark prove?
+#    a) Microsoft tested the extension   b) the publisher owns that domain name   c) the extension is safe
+#hint q9: The idea, part 4: what the check mark says, and what not.
+q9: b
+
+# q10. An extension runs inside VS Code. What may it do with your files?
+#    a) nothing   b) only read .py files   c) whatever you may do
+#hint q10: The idea, part 3: with whose rights does it run?
+q10: c

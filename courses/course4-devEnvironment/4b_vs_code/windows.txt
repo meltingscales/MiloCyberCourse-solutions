@@ -1,0 +1,27 @@
+Four colleagues ask why  py check.py 4b  doesn't work for them. This is what their VS Code windows show.
+(Made up, but these are the real messages. The course folder is called MiloCyberCourse.)
+
+
+ANA
+  at the top of the explorer:   You have not yet opened a folder.
+  open tab:                     check.py
+  terminal:                     PS C:\Users\ana> py check.py 4b
+                                python.exe: can't open file 'C:\\Users\\ana\\check.py': [Errno 2] No such file or directory
+
+BEN
+  at the top of the explorer:   COURSES
+  below it:                     course0-computerFoundations, course1-terminal, course2-networks, ...
+  terminal:                     PS C:\Users\ben\Documents\GitHub\MiloCyberCourse\courses> py check.py 4b
+                                python.exe: can't open file 'C:\\Users\\ben\\Documents\\GitHub\\MiloCyberCourse\\courses\\check.py': [Errno 2] No such file or directory
+
+CLEO
+  at the top of the explorer:   MILOCYBERCOURSE
+  below it:                     courses, docs, grader, guide, ..., check.py, README.md
+  terminal:                     PS C:\Users\cleo\Documents\GitHub\MiloCyberCourse> py chekc.py 4b
+                                python.exe: can't open file 'C:\\Users\\cleo\\Documents\\GitHub\\MiloCyberCourse\\chekc.py': [Errno 2] No such file or directory
+
+DAN
+  at the top of the explorer:   GITHUB
+  below it:                     MiloCyberCourse, MiloCyberCourse-solutions
+  terminal:                     PS C:\Users\dan\Documents\GitHub> py check.py 4b
+                                python.exe: can't open file 'C:\\Users\\dan\\Documents\\GitHub\\check.py': [Errno 2] No such file or directory

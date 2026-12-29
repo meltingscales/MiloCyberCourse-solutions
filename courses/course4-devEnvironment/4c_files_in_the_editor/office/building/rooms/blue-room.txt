@@ -1,0 +1,3 @@
+Seats: 8
+Screen: yes
+Coffee machine: yes

@@ -1,0 +1,43 @@
+# 4c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Find the file loans.txt by its name. In which folder is it?
+#hint q1: The idea, part 3: Ctrl+P. The folder is behind the name, in grey.
+q1: laptops | it/laptops | office/it/laptops
+
+# q2. Which file in the office folder knows where the projector is?
+#hint q2: The idea, part 3: you know a word from inside the file, and not its name.
+q2: green-room.txt | green-room | office/building/rooms/green-room.txt | building/rooms/green-room.txt | rooms/green-room.txt
+
+# q3. How many files in the office folder mention Rosa Lindt?
+#hint q3: The idea, part 3: right-click the office folder, Find in Folder. The line under the box counts the files.
+q3: 4 | four
+
+# q4. One invoice isn't paid yet. What's its number?
+#hint q4: The idea, part 3: every invoice has a line that starts with Paid: . Search for all of it.
+q4: 2205
+
+# q5. Open finance\travel.txt. On which line is the trip to Bergen? (the line number)
+#hint q5: The idea, part 3: Ctrl+F. The numbers on the left count the empty line too.
+q5: 6
+
+# q6. The tab of your file has a dot where the x should be. What does that mean?
+#    a) the file has an error   b) your last changes aren't on the disk yet   c) the file is open twice
+#hint q6: The idea, part 1: the picture.
+q6: b
+
+# q7. You changed a file and forgot to save it. You run the grader. Which version does it see?
+#    a) the one on your screen   b) the last one you saved   c) neither
+#hint q7: The idea, part 1: programs read the disk.
+q7: b
+
+# q8. A new program has no colors, and its full name is report.py.txt. What do you do?
+#    a) rename it, so that it ends in .py   b) install it   c) type the colors
+#hint q8: The idea, part 2: which ending counts?
+q8: a
+
+# q9. You saved something wrong over a good file, and closed the tab. Where does VS Code keep the earlier version?
+#    a) in the Recycle Bin   b) in the Problems tab   c) in the Timeline
+#hint q9: The idea, part 4.
+q9: c

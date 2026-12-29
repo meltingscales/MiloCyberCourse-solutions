@@ -1,0 +1,33 @@
+# 4d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The terminal is in the main course folder, and you press the Run button on order.py. The program stops. What is the name of the error, in the last line?
+#hint q1: The idea, part 2: the program looks for customer.txt in the terminal's folder.
+q1: filenotfounderror
+
+# q2. Which kind of problem is that? (setup / folder / typo / permission)
+#hint q2: The idea, part 2: the file is there, but not where the program looks.
+q2: folder
+
+# q3. You go to the lesson's folder with cd, and run order.py from there, before you change anything. What is the total?
+#hint q3: The idea, part 1: from inside the folder, type py and the name of the file. If you've changed the boxes already: put 30 back for a moment.
+q3: 360
+
+# q4. Run slow_backup.py, and stop it when nothing happens any more. What was the last line it printed before it hung?
+#hint q4: The idea, part 3: the line above the ^C and the traceback.
+q4: Waiting for a reply from the backup server...
+
+# q5. And what is the name of the error, after you stopped it?
+#hint q5: The idea, part 3: read the last line. It isn't a mistake in the program.
+q5: keyboardinterrupt
+
+# q6. You change order.py, don't save it, and type   py order.py   in the terminal. What runs?
+#    a) the new version   b) the old version   c) nothing
+#hint q6: The idea, part 1: what does Python read, your screen or the disk?
+q6: b
+
+# q7. You ran a program with   > out\list.txt   at the end. Nothing shows in the terminal. Why?
+#    a) the program is broken   b) the output went into the file   c) the terminal is full
+#hint q7: The idea, part 4: what does > do?
+q7: b

@@ -1,0 +1,3 @@
+Front door: opens at 8:00, closes at 18:30.
+Back door: always locked. Rosa Lindt has the key.
+Garage: ask at the front desk.

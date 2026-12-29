@@ -1,0 +1,41 @@
+# 4a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Read this program from top to bottom:
+#       city = "Oslo"
+#       # city = "Rome"
+#       print("First:", city)
+#       city = "Lima"
+#       print("Then:", city)
+#  What does the first print show? Write the whole line.
+#hint q1: The idea, part 2: which value does city have when that line is done? One line starts with #.
+q1: First: Oslo
+
+# q2. And what does the second print show?
+#hint q2: The idea, part 2: a later line can give the name a new value.
+q2: Then: Lima
+
+# q3. Which of these is a plain text file?
+#    a) notepad.exe   b) photo.jpg   c) card.py
+#hint q3: The idea, part 1: which one could you read in Notepad?
+q3: c
+
+# q4. Who reads a line that starts with # ?
+#    a) only people   b) only Python   c) both
+#hint q4: The idea, part 2: the comment.
+q4: a
+
+# q5. You open a program in Notepad. The colors are gone. What happened to the file?
+#    a) it's damaged   b) nothing: the editor makes the colors, they aren't in the file   c) Notepad deleted them
+#hint q5: The idea, part 3: who makes the colors?
+q5: b
+
+# q6. Everything below line 8 suddenly has the color of a text in quotes. What is the likely reason?
+#    a) a quote is missing at the end of a text   b) the file is too long   c) line 8 is a comment
+#hint q6: The idea, part 3: the color goes on until the text ends.
+q6: a
+
+# q7. A colleague writes a program in Word and saves it as plan.docx. Can Python run it? (yes or no)
+#hint q7: The idea, part 4: what else is in a .docx?
+q7: no

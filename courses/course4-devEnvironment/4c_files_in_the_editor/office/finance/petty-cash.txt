@@ -1,0 +1,3 @@
+Coffee       18.40
+Stamps        9.60
+Light bulbs  12.00

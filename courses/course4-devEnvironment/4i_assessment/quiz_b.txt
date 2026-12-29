@@ -1,0 +1,95 @@
+# 4i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Why can you read tidy.py in Notepad, but not tidy.exe?
+#    a) tidy.py is plain text   b) tidy.py is smaller   c) Notepad only opens Python files
+#hint q1: 4a: what is a program that you write yourself?
+q1: a
+
+# q2. Read this program:
+#       seats = 4
+#       print("Seats:", seats)
+#       seats = 6
+#  What does it print? Write the whole line.
+#hint q2: 4a: which value does seats have when print's turn comes?
+q2: Seats: 4
+
+# q3. At the top of the explorer you read GRADER. Which folder is open?
+#    a) the main course folder   b) a folder inside the course folder   c) the folder that contains the course
+#hint q3: 4b: what should be at the top?
+q3: b
+
+# q4. A red number appears at the Problems tab, before you ran anything. Where does it come from?
+#    a) the editor read your text and found something   b) the program failed   c) the internet is gone
+#hint q4: 4b: three tabs, three jobs.
+q4: a
+
+# q5. You know that a file is called something with backup. Which keys find it fastest?
+#    a) Ctrl+P   b) Ctrl+F   c) Ctrl+Z
+#hint q5: 4c: by name, or by the text inside?
+q5: a
+
+# q6. You make a new file, and its name should be plan.py. What happens if you call it plan.txt?
+#    a) nothing: the ending is only decoration   b) VS Code treats it as text, and you can't use the Run button   c) Python deletes it
+#hint q6: 4c: the ending says what it is.
+q6: b
+
+# q7. The Run button types a command into the terminal for you. Does it also change the terminal's folder? (yes or no)
+#hint q7: 4d: which folder does the terminal stay in?
+q7: no
+
+# q8. How do you keep the output of report.py in the file result.txt?
+#    a) py report.py > result.txt   b) py result.txt report.py   c) Ctrl+C
+#hint q8: 4d: the arrow.
+q8: a
+
+# q9. Which command shows the version of the Python that py starts?
+#hint q9: 4e: two words, and the second one starts with two dashes.
+q9: py --version | py -v | python --version | python3 --version
+
+# q10. It works in the terminal, but not with the Run button. What do you compare first?
+#    a) the two Python versions   b) the two keyboards   c) the size of the window
+#hint q10: 4e: who chooses the interpreter in each case?
+q10: a
+
+# q11. An extension has a blue check mark. Can it still do harm? (yes or no)
+#hint q11: 4e: what does the check mark prove?
+q11: yes
+
+# q12. The setup check says   skip   next to a tool. What does that mean?
+#    a) you have to install it now   b) it's missing, but it isn't needed for the check to pass   c) it's broken
+#hint q12: 4f: the three marks.
+q12: b
+
+# q13. Which program installs Python packages?
+#hint q13: 4f: a short word.
+q13: pip | pip3 | py -m pip
+
+# q14. Here is an error:
+#       Traceback (most recent call last):
+#         File "C:\work\plan.py", line 5, in <module>
+#           tasks = open("task.txt").read()
+#                   ~~~~^^^^^^^^^^^^
+#       FileNotFoundError: [Errno 2] No such file or directory: 'task.txt'
+#  The file next to it is called tasks.txt. What do you do?
+#    a) repair the name in line 5   b) install task.txt   c) run it as administrator
+#hint q14: 4g: the row for FileNotFoundError.
+q14: a
+
+# q15. Which part of a long error message do you read first? (the first line or the last line)
+#hint q15: 4g: from the bottom.
+q15: the last line | last line | last | the last
+
+# q16. You want to see a value just before line 12 changes it. What do you put on line 12?
+#hint q16: 4h: the red dot.
+q16: breakpoint | a breakpoint | red dot | a red dot | the breakpoint
+
+# q17. A program ends without an error, but the result is wrong. Which tool shows you every value, line by line?
+#hint q17: 4h: a tool that pauses.
+q17: debugger | the debugger | a debugger | vs code debugger
+
+# q18. You type   py plan.py   and py isn't recognized, right after installing Python. What do you try first?
+#    a) buy a new PC   b) open a new terminal   c) rename plan.py
+#hint q18: 1f: when does a terminal read PATH?
+q18: b

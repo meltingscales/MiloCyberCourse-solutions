@@ -1,0 +1,3 @@
+Seats: 14
+Screen: no
+Projector: in the cupboard on the left

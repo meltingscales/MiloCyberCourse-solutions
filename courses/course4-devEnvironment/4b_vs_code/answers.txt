@@ -1,0 +1,40 @@
+# 4b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Look at windows.txt. Who opened no folder at all, only a single file?
+#hint q1: The idea, part 2: what does the explorer say when no folder is open?
+q1: ana
+
+# q2. Who opened a folder that's too high: the one that contains the course folder?
+#hint q2: The idea, part 2: compare the top of the explorer with the picture.
+q2: dan
+
+# q3. And who opened a folder that's too low, inside the course folder?
+#hint q3: The idea, part 2: which name is at the top of the explorer?
+q3: ben
+
+# q4. One colleague opened the right folder, and has another problem. Which kind is it? (setup / folder / typo / permission)
+#hint q4: The idea, part 2: find the window that's right, then read its command letter by letter.
+q4: typo
+
+# q5. Which menu entry do Ana, Ben and Dan need?
+#    a) File > Open File...   b) File > Open Folder...   c) File > New File...
+#hint q5: The idea, part 2: the first sentence.
+q5: b
+
+# q6. Open stock-list.txt and go to line 118 (Ctrl+G). What does that line say?
+#hint q6: Try it, step 3: Ctrl+G, then the number.
+q6: coat rack, Workshop
+
+# q7. Which tab of the panel shows mistakes that the editor sees in your text, before you run it? (Terminal / Problems / Output)
+#hint q7: The idea, part 3: the table with the three tabs.
+q7: problems
+
+# q8. Your program prints a line. In which tab do you see it? (Terminal / Problems / Output)
+#hint q8: The idea, part 3: the name of one of the tabs is misleading.
+q8: terminal
+
+# q9. You forgot the shortcut for zooming in. Which keys open the list with every command?
+#hint q9: The idea, part 4.
+q9: ctrl+shift+p | ctrl shift p | ctrl + shift + p | ctrl-shift-p | f1 | cmd+shift+p

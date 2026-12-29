@@ -1,0 +1,32 @@
+Cleo. She has had this PC for years. pytest worked on it once, for another project.
+(Made up, but it's the real check.)
+
+
+PS C:\Users\cleo\Documents\GitHub\MiloCyberCourse> py scripts\check_setup.py
+Milo Cyber Course: setup check
+
+[ FIX  ] Python 3.12 or newer: you have 3.10.11
+         what it's for: runs your programs and the grader
+         next step: run the setup script again (guide/SETUP.md, step 4), then open a NEW terminal
+
+[  OK  ] Terminal is in the main course folder: C:\Users\cleo\Documents\GitHub\MiloCyberCourse
+         what it's for: the grader and the lessons' commands expect to start here
+
+[  OK  ] Git: git version 2.47.1.windows.1
+         what it's for: GitHub Desktop and the grader use it to track your work
+
+[  OK  ] Your own copy (fork) of the course: https://github.com/CLEOS-USERNAME/MiloCyberCourse.git
+         what it's for: pushing to your fork is how GitHub grades your work and backs it up
+
+[ FIX  ] pytest (the grader): not installed
+         what it's for: checks your answers and prints the results table
+         next step: py -m pip install -r requirements.txt
+
+[  OK  ] Reference solutions, next to the course: C:\Users\cleo\Documents\GitHub\MiloCyberCourse-solutions
+         what it's for: the grader compares your results with them (don't open them!)
+
+[  OK  ] VS Code: C:\Users\cleo\AppData\Local\Programs\Microsoft VS Code\bin\code.CMD
+         what it's for: where you read lessons, edit files and run code
+
+2 thing(s) to fix above. Fix them in order, top first, then run this check again.
+Stuck? This is a setup problem, not you: ask your mentor (guide/WHEN-YOU-ARE-STUCK.md, part 1).

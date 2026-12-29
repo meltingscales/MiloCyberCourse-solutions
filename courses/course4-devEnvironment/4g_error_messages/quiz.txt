@@ -1,0 +1,40 @@
+# 4g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 4g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Here is an error:
+#       Traceback (most recent call last):
+#         File "C:\work\guests.py", line 12, in <module>
+#           print("Coming:", comming)
+#                            ^^^^^^^
+#       NameError: name 'comming' is not defined
+#  In which line of the program did it happen? (the number)
+#hint q1: The idea, part 1: the line that starts with File.
+q1: 12
+
+# q2. What do you do about that error?
+#    a) install comming with pip   b) compare the spelling with the line where the name got its value   c) move the file
+#hint q2: The idea, part 3: the row for NameError.
+q2: b
+
+# q3. A program has a SyntaxError in line 20. How many of its lines run?
+#    a) none   b) 19   c) all but line 20
+#hint q3: The idea, part 2: when does Python check the whole text?
+q3: a
+
+# q4. A program has a NameError in line 20. Do the lines before it run? (yes or no)
+#hint q4: The idea, part 2: when does Python find this one?
+q4: yes
+
+# q5. Which error do you get for   "Rooms: " + 5   ?
+#hint q5: The idea, part 3: a text and a number don't fit together with a plus.
+q5: typeerror
+
+# q6. ModuleNotFoundError: No module named 'pandas'. The name is spelled right. What do you do?
+#    a) pip: install the packages of the course   b) write pandas in quotes   c) make a file with that name
+#hint q6: The idea, part 3: the row for ModuleNotFoundError. It's 4f again.
+q6: a
+
+# q7. You repaired one mistake, and now there's a different error, further down. Is that progress? (yes or no)
+#hint q7: The idea, part 4: Python shows one at a time.
+q7: yes

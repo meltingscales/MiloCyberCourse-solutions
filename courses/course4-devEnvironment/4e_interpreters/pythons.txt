@@ -1,0 +1,16 @@
+Ben's PC. In the terminal, everything works. With the Run button, the same program stops with an error.
+(Made up. On your own PC, the list can look a little different.)
+
+
+In the terminal:
+
+  PS C:\Users\ben\Documents\GitHub\MiloCyberCourse> py --version
+  Python 3.13.5
+  PS C:\Users\ben\Documents\GitHub\MiloCyberCourse> py -0
+   -V:3.13 *        Python 3.13 (64-bit)
+   -V:3.12          Python 3.12 (64-bit)
+   -V:3.9           Python 3.9 (64-bit)
+
+At the bottom right of his VS Code window, with a .py file open:
+
+  Python   3.9.13

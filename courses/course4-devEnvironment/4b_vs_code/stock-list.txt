@@ -1,0 +1,150 @@
+coat rack, Room 2.07
+wall clock, Canteen
+power strip, Room 1.02
+label printer, Cellar
+step ladder, Room 1.01
+keyboard, Workshop
+door mat, Lobby
+office chair, Room 2.07
+whiteboard, Canteen
+headset, Room 1.02
+monitor, Cellar
+paper tray, Room 1.01
+desk lamp, Workshop
+coat rack, Lobby
+wall clock, Room 2.07
+power strip, Canteen
+label printer, Room 1.02
+step ladder, Cellar
+keyboard, Room 1.01
+door mat, Workshop
+office chair, Lobby
+whiteboard, Room 2.07
+headset, Canteen
+monitor, Room 1.02
+paper tray, Cellar
+desk lamp, Room 1.01
+coat rack, Workshop
+wall clock, Lobby
+power strip, Room 2.07
+label printer, Canteen
+step ladder, Room 1.02
+keyboard, Cellar
+door mat, Room 1.01
+office chair, Workshop
+whiteboard, Lobby
+headset, Room 2.07
+monitor, Canteen
+paper tray, Room 1.02
+desk lamp, Cellar
+coat rack, Room 1.01
+wall clock, Workshop
+power strip, Lobby
+label printer, Room 2.07
+step ladder, Canteen
+keyboard, Room 1.02
+door mat, Cellar
+office chair, Room 1.01
+whiteboard, Workshop
+headset, Lobby
+monitor, Room 2.07
+paper tray, Canteen
+desk lamp, Room 1.02
+coat rack, Cellar
+wall clock, Room 1.01
+power strip, Workshop
+label printer, Lobby
+step ladder, Room 2.07
+keyboard, Canteen
+door mat, Room 1.02
+office chair, Cellar
+whiteboard, Room 1.01
+headset, Workshop
+monitor, Lobby
+paper tray, Room 2.07
+desk lamp, Canteen
+coat rack, Room 1.02
+wall clock, Cellar
+power strip, Room 1.01
+label printer, Workshop
+step ladder, Lobby
+keyboard, Room 2.07
+door mat, Canteen
+office chair, Room 1.02
+whiteboard, Cellar
+headset, Room 1.01
+monitor, Workshop
+paper tray, Lobby
+desk lamp, Room 2.07
+coat rack, Canteen
+wall clock, Room 1.02
+power strip, Cellar
+label printer, Room 1.01
+step ladder, Workshop
+keyboard, Lobby
+door mat, Room 2.07
+office chair, Canteen
+whiteboard, Room 1.02
+headset, Cellar
+monitor, Room 1.01
+paper tray, Workshop
+desk lamp, Lobby
+coat rack, Room 2.07
+wall clock, Canteen
+power strip, Room 1.02
+label printer, Cellar
+step ladder, Room 1.01
+keyboard, Workshop
+door mat, Lobby
+office chair, Room 2.07
+whiteboard, Canteen
+headset, Room 1.02
+monitor, Cellar
+paper tray, Room 1.01
+desk lamp, Workshop
+coat rack, Lobby
+wall clock, Room 2.07
+power strip, Canteen
+label printer, Room 1.02
+step ladder, Cellar
+keyboard, Room 1.01
+door mat, Workshop
+office chair, Lobby
+whiteboard, Room 2.07
+headset, Canteen
+monitor, Room 1.02
+paper tray, Cellar
+desk lamp, Room 1.01
+coat rack, Workshop
+wall clock, Lobby
+power strip, Room 2.07
+label printer, Canteen
+step ladder, Room 1.02
+keyboard, Cellar
+door mat, Room 1.01
+office chair, Workshop
+whiteboard, Lobby
+headset, Room 2.07
+monitor, Canteen
+paper tray, Room 1.02
+desk lamp, Cellar
+coat rack, Room 1.01
+wall clock, Workshop
+power strip, Lobby
+label printer, Room 2.07
+step ladder, Canteen
+keyboard, Room 1.02
+door mat, Cellar
+office chair, Room 1.01
+whiteboard, Workshop
+headset, Lobby
+monitor, Room 2.07
+paper tray, Canteen
+desk lamp, Room 1.02
+coat rack, Cellar
+wall clock, Room 1.01
+power strip, Workshop
+label printer, Lobby
+step ladder, Room 2.07
+keyboard, Canteen
+door mat, Room 1.02

@@ -1,0 +1,10 @@
+Somebody typed the shopping list practice-requirements.txt by hand, and pip refused it. The first message was:
+
+  ERROR: Invalid requirement: 'matplotlib=>3.8': Expected semicolon (after name with no version specifier) or end
+      matplotlib=>3.8
+                ^ (from line 6 of practice-requirements.txt)
+
+They repaired that line. Then came the second one:
+
+  ERROR: Could not find a version that satisfies the requirement pytset>=8 (from versions: none)
+  ERROR: No matching distribution found for pytset>=8

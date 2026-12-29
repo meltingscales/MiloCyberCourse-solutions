@@ -1,0 +1,3 @@
+Seats: 4
+Screen: no
+Mind your head.
