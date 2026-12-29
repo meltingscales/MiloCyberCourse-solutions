@@ -1,0 +1,37 @@
+# 5q: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5q
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      from datetime import date
+#      a = date.fromisoformat("2026-06-10")
+#      b = date.fromisoformat("2026-06-01")
+#      print((a - b).days)
+#hint q1: The idea, part 1: one date minus another one.
+q1: 9
+
+# q2. What does this program print?
+#      import random
+#      a = random.Random(5)
+#      b = random.Random(5)
+#      print(a.randint(1, 100) == b.randint(1, 100))
+#hint q2: The idea, part 2: what do two generators with the same seed do?
+q2: True
+
+# q3. greet.py has one line:   print("hello")   . Another program says   import greet   . What happens?
+#    a) nothing   b) it prints hello   c) an error, because there's no function in greet.py
+#hint q3: The idea, part 3: what does import do with the lines of the file?
+q3: b
+
+# q4. Which word is missing?   if __name__ == "____":   (the lines below it only run when you start the file yourself)
+#hint q4: The idea, part 3: look at the last lines of office.py.
+q4: __main__ | main
+
+# q5. You call your own file random.py, and in it   import random   . Then random.choice doesn't work. Why?
+#    a) Python takes your file, because it looks in the folder of the program first   b) random needs a password   c) a file can't use import
+#hint q5: The idea, part 1: where does Python look for a module?
+q5: a
+
+# q6. You need a new, secret password. Which module is made for that? (random or secrets)
+#hint q6: The idea, part 2: which numbers can somebody else repeat?
+q6: secrets

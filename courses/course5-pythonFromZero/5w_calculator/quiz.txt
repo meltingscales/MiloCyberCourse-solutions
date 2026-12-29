@@ -1,0 +1,34 @@
+# 5w: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5w
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      current = ""
+#      for key in ["4", "2", "0"]:
+#          current += key
+#      print(current)
+#hint q1: The idea, part 1: are these numbers, or texts?
+q1: 420
+
+# q2. What does this program print?
+#      double = lambda n: n * 2
+#      print(double(6))
+#hint q2: The idea, part 3: a lambda is a small function.
+q2: 12
+
+# q3. You press   8 - 3 +   . What does the display show?
+#hint q3: The idea, part 2: what happens at the second operator?
+q3: 5
+
+# q4. You press   1 + 2 * 3 =   . What does this calculator show?
+#hint q4: The idea, part 2: from left to right.
+q4: 9
+
+# q5. You press   5 / 0 =   . What does the display show?
+#hint q5: Read the rules at the top of calculator.py: dividing by zero.
+q5: Error
+
+# q6. Why does the calculator keep the operator in self.op, and not in a variable of press?
+#    a) it's shorter   b) a variable of press is gone when press ends, and the next click needs it   c) press can't have variables
+#hint q6: The idea, part 1: what does the object remember between two clicks?
+q6: b

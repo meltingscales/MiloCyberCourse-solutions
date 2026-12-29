@@ -1,0 +1,47 @@
+# 5r: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5r
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What is the LAST line that this program prints?
+#      with open("a.txt", "w", encoding="utf-8") as file:
+#          file.write("one\n")
+#          file.write("two\n")
+#      with open("a.txt", encoding="utf-8") as file:
+#          for line in file:
+#              print(line.strip())
+#hint q1: The idea, part 1: one round of the loop for each line.
+q1: two
+
+# q2. What does this program print?
+#      with open("b.txt", "w", encoding="utf-8") as file:
+#          file.write("red")
+#      with open("b.txt", "w", encoding="utf-8") as file:
+#          file.write("blue")
+#      with open("b.txt", encoding="utf-8") as file:
+#          print(file.read())
+#hint q2: The idea, part 2: what does w do with a file that's already there?
+q2: blue
+
+# q3. What does this program print?
+#      with open("c.txt", "w", encoding="utf-8") as file:
+#          file.write("red")
+#      with open("c.txt", "a", encoding="utf-8") as file:
+#          file.write("blue")
+#      with open("c.txt", encoding="utf-8") as file:
+#          print(file.read())
+#hint q3: The idea, part 2: does write start a new line by itself?
+q3: redblue
+
+# q4. A program should add one line to a log each day, and keep the old ones. Which mode? (w or a)
+#hint q4: The idea, part 2: the table with the modes.
+q4: a
+
+# q5. open("list.txt") stops with FileNotFoundError, but you can see list.txt next to your program. What's the most likely reason?
+#    a) the file is empty   b) the terminal is in another folder   c) you need administrator rights
+#hint q5: The idea, part 3: where does Python look?
+q5: b
+
+# q6. Your loop reads the line   kim   from a file. Why isn't   line == "kim"   true?
+#    a) there's a line break at the end of line   b) files only have numbers   c) == doesn't work with texts
+#hint q6: The idea, part 1: what's at the end of each line?
+q6: a

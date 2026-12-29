@@ -1,0 +1,36 @@
+# 5v: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5v
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      class Door:
+#          def __init__(self, name):
+#              self.name = name
+#              self.is_open = False
+#          def push(self):
+#              self.is_open = True
+#      front = Door("front")
+#      back = Door("back")
+#      front.push()
+#      print(back.is_open)
+#hint q1: The idea, part 1: did anybody push this door?
+q1: False
+
+# q2. tk.Button(root, text="Save", command=self.on_save)   Why is there no () behind on_save?
+#    a) you hand over the function itself, for later   b) it's a typo   c) on_save has no parameters
+#hint q2: The idea, part 3: who calls the function, and when?
+q2: a
+
+# q3. And what happens with   command=self.on_save()   ?
+#    a) the same   b) on_save runs right away, while the window is being built   c) on_save runs twice for each click
+#hint q3: The idea, part 3: what do the brackets do?
+q3: b
+
+# q4. What does   root.mainloop()   do?
+#    a) it draws the window, and ends   b) it waits for clicks, and calls the functions for them, until the window is closed   c) it repeats the program from the top
+#hint q4: The idea, part 2: the picture.
+q4: b
+
+# q5. Which method closes a window? Write its name.
+#hint q5: The idea, part 2: the last sentence.
+q5: destroy | destroy() | root.destroy | root.destroy() | .destroy() | self.root.destroy()

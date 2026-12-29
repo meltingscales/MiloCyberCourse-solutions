@@ -1,0 +1,36 @@
+# 5u: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5u
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      reels = ["BELL", "STAR", "BELL"]
+#      print(len(set(reels)))
+#hint q1: The idea, part 1: how many different symbols are there?
+q1: 2
+
+# q2. How many lines does this program print?
+#      for bet in [5, -1, 3]:
+#          if bet < 1:
+#              continue
+#          print(bet)
+#hint q2: The idea, part 3: what does continue skip?
+q2: 2
+
+# q3. What does this program print?
+#      won = 0
+#      print(f"won {won}" if won else "no luck")
+#hint q3: The idea, part 3: is 0 true or false?
+q3: no luck
+
+# q4. Your bet is 5, and the reels show BELL, BELL, BELL. How much do you win?
+#hint q4: The idea, part 1: the table. Are they sevens?
+q4: 50
+
+# q5. Your bet is 2, and the reels show SEVEN, SEVEN, STAR. How much do you win?
+#hint q5: The idea, part 1: the table. How many are the same?
+q5: 4
+
+# q6. With SLOTS_SEED you get the same spins each time. What is that good for?
+#    a) you win more often   b) you can test the program, and see the same mistake again   c) the program is faster
+#hint q6: The idea, part 2: who needs the same spins twice?
+q6: b
