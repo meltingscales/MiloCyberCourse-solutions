@@ -1,0 +1,25 @@
+# B3b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What is in the memory that malloc gives you?
+#    a) always zeros   b) whatever was there before   c) random numbers
+#hint q1: The idea, part 2: does anybody clean up?
+q1: b
+
+# q2. Which function gives you memory full of zeros?
+#hint q2: The idea, part 2: the picture has two names.
+q2: calloc | calloc()
+
+# q3. What does malloc give you when there's no memory left?
+#hint q3: The idea, part 1: the second step.
+q3: NULL
+
+# q4. A server forgets free() for each visitor. What happens?
+#    a) nothing: C cleans up after each visitor   b) it uses more and more memory   c) the next visitor sees an error at once
+#hint q4: The idea, part 3: what is a leak?
+q4: b
+
+# q5. After free(p), the program reads *p. Is that allowed? (yes or no)
+#hint q5: The idea, part 3: whose memory is it now?
+q5: no

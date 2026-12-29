@@ -1,0 +1,82 @@
+# B3g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which file do you give to gcc?
+#    a) the program   b) the source code   c) the output
+#hint q1: B1a: what do you write, and what does gcc make of it?
+q1: b
+
+# q2. What is   29 % 10 ?
+#hint q2: B1a: what's left over.
+q2: 9 | nine
+
+# q3. int n = 20;   while (n > 5) { n = n / 2; }   What is n at the end?
+#hint q3: B1a: write down n after each round.
+q3: 5 | five
+
+# q4. An int needs 4 bytes, and a[0] is at the address 5000. At which address is a[2]?
+#hint q4: B1b: how far is it from one to the next?
+q4: 5008
+
+# q5. What does   &count   give you?
+#    a) the value of count   b) the size of count   c) the address of count
+#hint q5: B1b: & and * are opposites.
+q5: c
+
+# q6. What does   printf("%03d", 7);   print?
+#hint q6: B3a: a 0 in front of the width fills with zeros.
+q6: 007
+
+# q7. Which placeholder prints a string?
+#hint q7: B3a: s, like string.
+q7: %s
+
+# q8. A program calls malloc in a loop, and never free. What is that called? (a memory ...)
+#hint q8: B3b: it gets lost, drop by drop.
+q8: leak | memory leak | a memory leak
+
+# q9. What do you check directly after malloc?
+#    a) if the memory is full of zeros   b) if the pointer is NULL   c) if the program is fast enough
+#hint q9: B3b: what if there's no memory left?
+q9: b
+
+# q10. char pin[5];   How many digits can you store there as a string?
+#hint q10: B3c: one place is taken.
+q10: 4 | four
+
+# q11. You copy the text "abc" with   memcpy(target, "abc", 3);   What is missing in the target?
+#    a) nothing   b) the first letter   c) the \0
+#hint q11: B3c: what does strlen count, and what not?
+q11: c
+
+# q12. qsort should put the biggest number first. compare(a, b) gets a = 9 and b = 4. What does it return?
+#    a) a negative number   b) 0   c) a positive number
+#hint q12: B3d: which of the two comes first here?
+q12: a
+
+# q13. The four bytes   10 02 00 00   are an int on your PC. What is it in hex?
+#hint q13: B3e: read the bytes backwards.
+q13: 0x210 | 0x0210 | 210 | 0210 | 0x00000210 | x210
+
+# q14. What protects from a buffer overflow?
+#    a) checking the length before copying   b) a strong password   c) HTTPS
+#hint q14: B3e: the missing line.
+q14: a
+
+# q15. Letters and spaces are allowed, everything else is refused. What is such a list called?
+#hint q15: B3e: it names what's allowed.
+q15: allowlist | an allowlist | allow list | whitelist
+
+# q16. u is a struct (not a pointer) with the field failed. How do you write its failed?
+#hint q16: B3f: a dot or an arrow?
+q16: u.failed
+
+# q17. A struct has an int and a char[12]. How many bytes does it need?
+#hint q17: B3f: add up the fields.
+q17: 16 | sixteen
+
+# q18. A weak spot is known, and somebody writes a program that uses it. What is that program called?
+#    a) a patch   b) an exploit   c) a control
+#hint q18: 3b: weak spot, and what uses it.
+q18: b

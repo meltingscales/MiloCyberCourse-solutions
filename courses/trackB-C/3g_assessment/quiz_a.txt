@@ -1,0 +1,82 @@
+# B3g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which program turns demo.c into something the computer can run?
+#hint q1: B1a: the first step, before you can start it.
+q1: gcc | the compiler | compiler | a compiler
+
+# q2. What is   29 / 10   in C, when both are ints?
+#hint q2: B1a: whole numbers only.
+q2: 2 | two
+
+# q3. How many times does   for (int i = 1; i < 8; i++)   run its block?
+#hint q3: B1a: write down every i.
+q3: 7 | seven
+
+# q4. int a[6] is an array. Which index does its last number have?
+#hint q4: B1b: which number does the first one have?
+q4: 5 | five
+
+# q5. int x = 3;   int *p = &x;   *p = *p + 4;   What is x now?
+#hint q5: B1b: *p is the thing that p points at.
+q5: 7 | seven
+
+# q6. What does   printf("%.2f", 1.239);   print?
+#hint q6: B3a: two digits after the point, rounded.
+q6: 1.24
+
+# q7. Why is   printf(input);   dangerous, when a user typed the input?
+#    a) it's too slow   b) placeholders in the input make printf read memory   c) it forgets the new line
+#hint q7: B3a: who writes the first text of printf?
+q7: b
+
+# q8. Which function gives memory back?
+#hint q8: B3b: the last step.
+q8: free | free()
+
+# q9. You need 8 ints, all 0 at the start. What is the best choice?
+#    a) malloc(8)   b) calloc(8, sizeof(int))   c) free(8)
+#hint q9: B3b: which one cleans the memory first?
+q9: b
+
+# q10. How many bytes does the string "admin" need in memory?
+#hint q10: B3c: count the end too.
+q10: 6 | six
+
+# q11. How does strcpy know when to stop?
+#    a) at the \0 of the source   b) when the target is full   c) at the first space
+#hint q11: B3c: it never asks how big the target is.
+q11: a
+
+# q12. compare(a, b) returns 0. What does that tell qsort?
+#    a) a comes first   b) there was an error   c) both are equal
+#hint q12: B3d: the table with the three cases.
+q12: c
+
+# q13. An int with the value 0x0A01 lies in memory on your PC. Which byte comes first? (in hex)
+#hint q13: B3e: little-endian.
+q13: 01 | 1 | 0x01 | 0x1
+
+# q14. struct { char code[4]; char level; }   Without a check, a program copies 5 letters into code. Where does the fifth one go?
+#    a) it's cut off   b) into level   c) it stays in the keyboard
+#hint q14: B3e: the fields are neighbours.
+q14: b
+
+# q15. A program puts your text into a shell command. Which character ends that command, so that a second one can start?
+#    a) *   b) ;   c) -
+#hint q15: B3e: the example with echo.
+q15: b
+
+# q16. h is a pointer to a struct with the field name. How do you write its name?
+#hint q16: B3f: the arrow.
+q16: h->name | (*h).name
+
+# q17. You give a struct (not its address) to a function, and the function changes a field. Does the caller see that? (yes or no)
+#hint q17: B3f: what does the function get?
+q17: no
+
+# q18. A program that anybody can use runs as administrator, and it has a hole. What makes that worse?
+#    a) the attacker gets the rights of the program   b) the program is slower   c) nothing
+#hint q18: 0e: least privilege.
+q18: a

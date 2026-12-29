@@ -1,0 +1,29 @@
+# B3e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How does an int with the value 0x0502 lie in memory on your PC? Write its four bytes in hex, with spaces.
+#hint q1: The idea, part 2: the smallest part comes first.
+q1: 02 05 00 00
+
+# q2. Which line stops the buffer overflow?
+#    a) a check of the length before the copy   b) a longer buffer   c) a password
+#hint q2: The idea, part 3: what was missing?
+q2: a
+
+# q3. A program runs   ping -c 1 <what you type>   in a shell. You type   localhost; whoami   . How many commands does the shell run?
+#hint q3: The idea, part 4: what does ; mean to a shell?
+q3: 2 | two
+
+# q4. You want to allow only what you expect, and refuse everything else. What is such a list called? (allowlist or blocklist)
+#hint q4: The idea, part 5: which of the two can forget something dangerous?
+q4: allowlist
+
+# q5. Both bugs have the same root. Which one?
+#    a) the program is too old   b) the program trusts what the user typed   c) the computer has too little memory
+#hint q5: The idea, part 5: the first sentence.
+q5: b
+
+# q6. May you try this on the website of a shop, if you don't break anything? (yes or no)
+#hint q6: The box at the top of the lesson.
+q6: no

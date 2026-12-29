@@ -1,0 +1,24 @@
+# B3f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. p is a POINTER to a struct with the field size. How do you write its size?
+#hint q1: The idea, part 3: the arrow.
+q1: p->size | (*p).size
+
+# q2. And when p is the struct itself?
+#hint q2: The idea, part 1: how do you get to a field?
+q2: p.size
+
+# q3. struct Packet b = a;   b.size = 0;   Does a.size change? (yes or no)
+#hint q3: The idea, part 2: is b a copy, or an address?
+q3: no
+
+# q4. A struct has two ints and a char[8]. How many bytes does it need?
+#hint q4: The idea, part 1: add up the picture.
+q4: 16 | sixteen
+
+# q5. Why do functions often get a pointer to a struct, even when they only read it?
+#    a) otherwise everything would be copied   b) structs can't be given to functions   c) pointers are safer
+#hint q5: The idea, part 3: what does a big struct cost?
+q5: a

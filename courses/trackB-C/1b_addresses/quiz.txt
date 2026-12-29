@@ -1,0 +1,24 @@
+# B1b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B1b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. int a[4] is an array. What is the highest index you may use?
+#hint q1: The idea, part 1: which number does the first one have?
+q1: 3 | three
+
+# q2. An int needs 4 bytes, and a[0] is at the address 2000. At which address is a[3]?
+#hint q2: The idea, part 1: how far is it from one to the next?
+q2: 2012
+
+# q3. int n = 5;   int *p = &n;   *p = 9;   What is n now?
+#hint q3: The idea, part 2: *p is the thing that p points at.
+q3: 9 | nine
+
+# q4. A function should change a variable of main. What do you give it? (value / address / copy)
+#hint q4: The idea, part 3: compare both functions of the picture.
+q4: address | the address
+
+# q5. You write to a[10], but the array has 10 numbers. What does C do?
+#    a) it always stops with an error   b) it makes the array longer   c) it writes into whatever is there
+#hint q5: The idea, part 4: who checks it?
+q5: c

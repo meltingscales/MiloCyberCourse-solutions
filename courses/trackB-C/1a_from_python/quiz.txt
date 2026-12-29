@@ -1,0 +1,25 @@
+# B1a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B1a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You changed hello.c and saved it. Then you start ./hello again, and nothing is different. What did you forget?
+#    a) to restart Ubuntu   b) to compile it again   c) to delete the old program
+#hint q1: The idea, part 1: which file does the computer run?
+q1: b
+
+# q2. What is   17 / 5   in C, when both are ints?
+#hint q2: The idea, part 2: whole numbers only.
+q2: 3 | three
+
+# q3. And what is   17 % 5 ?
+#hint q3: The idea, part 2: what's left over.
+q3: 2 | two
+
+# q4. How many times does   for (int i = 0; i < 6; i++)   run its block?
+#hint q4: The idea, part 3: write down every i, starting with 0.
+q4: 6 | six
+
+# q5. In C, what decides which lines belong to an if?
+#    a) the spaces in front of them   b) the semicolons   c) the braces { }
+#hint q5: The idea, part 3: compare Python and C in the table.
+q5: c
