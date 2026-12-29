@@ -1,0 +1,28 @@
+# C6h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You expect that the opponent plays R (rock). What do you play? (R / P / S)
+#hint q1: The idea, part 1: COUNTER.
+q1: P | paper
+
+# q2. So far the opponent played R P S R P S R P. What comes next, if the pattern goes on? (R / P / S)
+#hint q2: The idea, part 2: what came after the last P?
+q2: S | scissors
+
+# q3. counts = {"R": 2, "P": 5, "S": 1}   What does   max(counts, key=counts.get)   give?
+#hint q3: The idea, part 5: it gives the key, not the number.
+q3: P | 'P'
+
+# q4. You want to use the last two moves as a key of a dictionary. Into what do you turn the list?
+#hint q4: The idea, part 5: this is C6b again.
+q4: tuple | a tuple | into a tuple
+
+# q5. Your opponent copies your last move. In whose moves do you look for the pattern? (mine / theirs)
+#hint q5: The idea, part 3: what does this opponent look at?
+q5: mine | my moves | my own
+
+# q6. What's the most you can expect against a bot that is truly random?
+#    a) to win nearly always   b) to win 25% more often than you lose   c) about as many wins as losses
+#hint q6: The idea, part 1: is there anything to predict?
+q6: c

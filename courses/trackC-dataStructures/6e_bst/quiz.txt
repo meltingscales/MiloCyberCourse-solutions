@@ -1,0 +1,30 @@
+# C6e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The root is 50, with 30 on the left and 70 on the right. Where does 60 go?
+#    a) to the right of 30   b) to the left of 70   c) to the right of 70
+#hint q1: The idea, part 2: compare with 50 first, then with the next one.
+q1: b
+
+# q2. You put 1, 2, 3, 4 and 5 into an empty tree, in this order. How high is it?
+#hint q2: The idea, part 3: draw where each of them goes.
+q2: 5 | five
+
+# q3. Which order gives you all keys sorted?
+#    a) node, left, right   b) left, right, node   c) left, node, right
+#hint q3: The idea, part 4: what's smaller comes first.
+q3: c
+
+# q4. The left side of a node has height 2, and the right side has height 4. What is the height of the tree from this node on?
+#hint q4: The idea, part 4: the higher side counts, and the node itself.
+q4: 5 | five
+
+# q5. You remove 20, which has two children. On its right side are 25, 22 and 28. Which key takes the place of 20?
+#hint q5: The idea, part 5: which of them is next in the order after 20?
+q5: 22
+
+# q6. A balanced tree has 1,000 keys, then 2,000. How many more steps does a search need?
+#    a) about 1   b) about 2 times as many   c) 1,000
+#hint q6: The idea, part 2: what does one more level give you?
+q6: a

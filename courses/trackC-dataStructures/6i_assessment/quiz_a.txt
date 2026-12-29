@@ -1,0 +1,88 @@
+# C6i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. p = Printer("hall")   What is "hall" for the class Printer?
+#    a) self   b) a value for __init__   c) the name of the object p
+#hint q1: C1a: who fills in the form?
+q1: b
+
+# q2. a = Counter()   b = a   c = Counter()   How many Counter objects are there?
+#hint q2: C1a: count how often the class was called.
+q2: 2 | two
+
+# q3. For each of n users, a program goes through all n log lines. Which Big-O is that? (O(n) / O(n^2) / O(log n))
+#hint q3: C1b: a loop inside a loop.
+q3: O(n^2) | O(n2) | O(n**2) | O(n*n) | O(n²)
+
+# q4. A job is O(n). With 1,000 lines it takes 2 seconds. About how many seconds with 5,000 lines?
+#hint q4: C1b: five times as many lines.
+q4: 10 | 10 seconds | ten
+
+# q5. A sorted list has 64 names. After how many halvings is one name left?
+#hint q5: C1b: 64, 32, 16, and so on.
+q5: 6 | six
+
+# q6. Here is a function:
+#    def f(n):
+#        if n == 1:
+#            return 1
+#        return n * f(n - 1)
+#  What is f(4)?
+#hint q6: C1c: write down every call.
+q6: 24
+
+# q7. f(4) from the last question waits for f(3), f(3) for f(2), and f(2) for f(1). Which call is the base case? Write it like f(4).
+#hint q7: C1c: which one returns without another call?
+q7: f(1)
+
+# q8. A dynamic array has size 4 and capacity 4. You append one value, and it doubles. What is the capacity now?
+#hint q8: C6a: size and capacity.
+q8: 8 | eight
+
+# q9. You insert a value at the very front of an array with 1,000 values. How many values have to move?
+#hint q9: C6a: all those at the index and after it.
+q9: 1000 | 1,000 | all | all of them
+
+# q10. Which one can go into a set?
+#    a) a list   b) a dictionary   c) a tuple with two numbers
+#hint q10: C6b: what has a hash?
+q10: c
+
+# q11. Which is slow in a singly linked list with a head and a tail?
+#    a) putting a value in front   b) taking out the last value   c) taking out the first value
+#hint q11: C6c: whose next has to become None, and how do you find it?
+q11: b
+
+# q12. You remove the node B from A <-> B <-> C. C.prev should point at ... (A / B / C)
+#hint q12: C6d: both neighbours need a new link.
+q12: A
+
+# q13. A search tree has the root 40. You look for 55. Which side do you go to? (left / right)
+#hint q13: C6e: smaller goes left.
+q13: right
+
+# q14. A tree got its keys in sorted order. Why is searching slow then?
+#    a) it's one long chain   b) the keys are doubled   c) the root is missing
+#hint q14: C6e: draw 1, 2, 3, 4.
+q14: a
+
+# q15. In a B-tree with t = 2, a node has 3 keys, and one more has to go there. What happens first?
+#    a) the node gets 4 keys   b) the smallest key is thrown away   c) the node is split, and its middle key goes up
+#hint q15: C6f: a full node.
+q15: c
+
+# q16. Snake keeps its cells in a deque AND in a set. What's the risk?
+#    a) one is changed and the other forgotten   b) sets are slow   c) a deque can't hold tuples
+#hint q16: C6g: two copies of the same thing.
+q16: a
+
+# q17. A bot counts what usually came after the opponent's last move. Against whom does that help?
+#    a) a truly random bot   b) a bot that repeats R, P, S   c) nobody
+#hint q17: C6h: is there a pattern?
+q17: b
+
+# q18. Two files have the same SHA-256 hash. What do you know?
+#    a) both have the same name   b) both are encrypted   c) their contents are the same
+#hint q18: 3f: what is a hash calculated from?
+q18: c
