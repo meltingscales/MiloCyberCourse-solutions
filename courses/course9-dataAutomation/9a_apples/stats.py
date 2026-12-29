@@ -11,7 +11,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 
 
-def load(path):
+def load(path: Path) -> list[dict[str, float]]:
     with open(path, newline="") as f:
         # DictReader turns each row into a dict keyed by the header row, e.g. {"year": "2010", ...}
         # Everything comes in as TEXT, so convert the numbers yourself.
@@ -21,14 +21,14 @@ def load(path):
         ]
 
 
-def correlation(xs, ys):
+def correlation(xs: list[float], ys: list[float]) -> float:
     """Pearson correlation: +1 = move together perfectly, 0 = unrelated, -1 = opposite."""
     mx, my = statistics.mean(xs), statistics.mean(ys)
     cov = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
     return cov / (sum((x - mx) ** 2 for x in xs) ** 0.5 * sum((y - my) ** 2 for y in ys) ** 0.5)
 
 
-def main():
+def main() -> None:
     rows = load(HERE / "apples.csv")
     rain = [r["rainfall_mm"] for r in rows]
     crop = [r["yield_kg"] for r in rows]

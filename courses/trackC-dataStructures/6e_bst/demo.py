@@ -2,13 +2,13 @@
 
 
 class Animal:
-    def __init__(self, name, left=None, right=None):
+    def __init__(self, name: str, left: "Animal | None" = None, right: "Animal | None" = None) -> None:
         self.name = name
         self.left = left
         self.right = right
 
 
-def show(node, level=0):
+def show(node: Animal | None, level: int = 0) -> None:
     """The node, then everything below it, further to the right."""
     if node is None:
         return
@@ -17,13 +17,13 @@ def show(node, level=0):
     show(node.right, level + 1)
 
 
-def how_many(node):
+def how_many(node: Animal | None) -> int:
     if node is None:
         return 0
     return 1 + how_many(node.left) + how_many(node.right)
 
 
-def steps_to(node, wanted):
+def steps_to(node: Animal, wanted: str) -> int:
     """How many nodes do we look at on the way down to this name?"""
     steps = 1
     while node.name != wanted:

@@ -9,7 +9,7 @@ left, right = right, left               # swap, without a third variable
 print(left, right)
 
 
-def first_and_last(words):
+def first_and_last(words: list[str]) -> tuple[str, str]:
     return words[0], words[-1]          # two results in one tuple
 
 

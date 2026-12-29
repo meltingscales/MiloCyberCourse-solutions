@@ -54,19 +54,19 @@ def parse_auth_line(line: str) -> dict | None:
     return None
 
 
-def load_events(path) -> list:
+def load_events(path: Path) -> list[dict]:
     """parse_auth_line() every line, keep the events (not None), in file order."""
     with open(path, encoding="utf-8") as f:
         return [e for e in map(parse_auth_line, f) if e is not None]
 
 
-def failures_by(events: list, field: str) -> list:
+def failures_by(events: list[dict], field: str) -> list[tuple[str, int]]:
     """Count FAILED events by "ip" or "user": [(value, count), ...], most first, ties alphabetical."""
     counts = Counter(e[field] for e in events if e["event"] == "failed")
     return sorted(counts.items(), key=lambda pair: (-pair[1], pair[0]))
 
 
-def compromised(events: list, min_failures: int = 10) -> list:
+def compromised(events: list[dict], min_failures: int = 10) -> list[tuple[str, str, datetime]]:
     """Successful logins that look like a brute force paid off: [(ip, user, time), ...] in time order.
 
     An "accepted" event counts if its IP had at least `min_failures` failed events BEFORE it (any user).
@@ -83,7 +83,7 @@ def compromised(events: list, min_failures: int = 10) -> list:
     return hits
 
 
-def incident_report(events: list, ip: str) -> dict:
+def incident_report(events: list[dict], ip: str) -> dict:
     """Everything about one IP, for the report:
 
     {"ip": ip,
@@ -104,7 +104,7 @@ def incident_report(events: list, ip: str) -> dict:
     }
 
 
-def main():
+def main() -> None:
     events = load_events(HERE / "auth.log")
     print(f"{len(events)} login events")
     print("most failures by IP:")

@@ -9,7 +9,7 @@ import sys
 import time
 
 
-def generate(n):
+def generate(n: int) -> list[int]:
     x = 42
     numbers = []
     for _ in range(n):
@@ -18,7 +18,7 @@ def generate(n):
     return numbers
 
 
-def merge_sort(a):
+def merge_sort(a: list[int]) -> list[int]:
     if len(a) <= 1:
         return a
     mid = len(a) // 2
@@ -33,7 +33,7 @@ def merge_sort(a):
     return out
 
 
-def main():
+def main() -> None:
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 1000000
     start = time.perf_counter()
     numbers = generate(n)

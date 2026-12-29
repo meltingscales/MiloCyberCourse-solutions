@@ -26,7 +26,7 @@ PATTERN = re.compile(r"(?P<time>\S+) \| badge (?P<badge>\d+) \| (?P<door>[a-z ]+
 TIME_FORMAT = "%Y-%m-%dT%H:%M:%S%z"
 
 
-def parse(line):
+def parse(line: str) -> dict | None:
     """{"time": a datetime in UTC, "badge": str, "door": str, "result": str}, or None for a line that doesn't fit PATTERN."""
     m = PATTERN.match(line)
     if m is None:
@@ -35,14 +35,14 @@ def parse(line):
     return {"time": when, "badge": m["badge"], "door": m["door"], "result": m["result"]}
 
 
-def load(path):
+def load(path: Path) -> list[dict]:
     """parse() every line of the file, and keep only what isn't None."""
     with open(path, encoding="utf-8") as f:
         events = [parse(line) for line in f]
     return [e for e in events if e is not None]
 
 
-def persistent(events, limit):
+def persistent(events: list[dict], limit: int) -> list[tuple[str, int, float]]:
     """[(badge, failures in a row, minutes), ...] for each success after at least `limit` failures in a row for the same badge.
 
     minutes: from the FIRST of these failures to the success, rounded to 1 decimal. In the order of the successes.
@@ -62,7 +62,7 @@ def persistent(events, limit):
     return found
 
 
-def main():
+def main() -> None:
     events = load(HERE / "b2_door.log")
     print(len(events), "events, the first one at", f"{events[0]['time']:%Y-%m-%d %H:%M:%S} UTC")
     for limit in (3, 5):

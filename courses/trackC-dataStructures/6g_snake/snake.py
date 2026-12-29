@@ -31,7 +31,7 @@ OPPOSITE = {"up": "down", "down": "up", "left": "right", "right": "left"}
 
 
 class SnakeGame:
-    def __init__(self, width: int = 20, height: int = 15, seed=None):
+    def __init__(self, width: int = 20, height: int = 15, seed: int | None = None) -> None:
         self.width, self.height = width, height
         self.rng = random.Random(seed)
         cx, cy = width // 2, height // 2
@@ -40,14 +40,14 @@ class SnakeGame:
         self.direction = "right"
         self.score = 0
         self.game_over = False
-        self.food = None
+        self.food: tuple[int, int] | None = None
         self.place_food()
 
     @property
-    def head(self) -> tuple:
+    def head(self) -> tuple[int, int]:
         return self.body[0]
 
-    def place_food(self):
+    def place_food(self) -> None:
         free = sorted((x, y) for x in range(self.width) for y in range(self.height) if (x, y) not in self.occupied)
         if not free:
             self.food = None
@@ -55,11 +55,11 @@ class SnakeGame:
             return
         self.food = self.rng.choice(free)
 
-    def turn(self, direction: str):
+    def turn(self, direction: str) -> None:
         if direction in DIRECTIONS and direction != OPPOSITE[self.direction]:
             self.direction = direction
 
-    def step(self):
+    def step(self) -> None:
         if self.game_over:
             return
         dx, dy = DIRECTIONS[self.direction]

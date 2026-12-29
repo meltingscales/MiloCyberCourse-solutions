@@ -14,31 +14,32 @@ Rules:
 
 Try it:  python dynamic_array.py
 """
+from collections.abc import Iterator
 
 
 class FixedArray:
     """GIVEN, don't edit (the grader swaps in a copy that counts reads and writes).
     A block of `capacity` slots, all None at first. It can't grow or shrink."""
 
-    def __init__(self, capacity: int):
-        self._slots = [None] * capacity
+    def __init__(self, capacity: int) -> None:
+        self._slots: list[object] = [None] * capacity
 
-    def __len__(self):
+    def __len__(self) -> int:
         return len(self._slots)
 
-    def __getitem__(self, index: int):
+    def __getitem__(self, index: int) -> object:
         if not 0 <= index < len(self._slots):
             raise IndexError(index)
         return self._slots[index]
 
-    def __setitem__(self, index: int, value):
+    def __setitem__(self, index: int, value: object) -> None:
         if not 0 <= index < len(self._slots):
             raise IndexError(index)
         self._slots[index] = value
 
 
 class DynamicArray:
-    def __init__(self):
+    def __init__(self) -> None:
         self._data = FixedArray(1)
         self._size = 0
 
@@ -49,21 +50,21 @@ class DynamicArray:
     def __len__(self) -> int:
         return self._size
 
-    def _resize(self, new_capacity: int):
+    def _resize(self, new_capacity: int) -> None:
         """Allocate a new FixedArray(new_capacity) and copy the items over."""
         new = FixedArray(new_capacity)
         for i in range(self._size):
             new[i] = self._data[i]
         self._data = new
 
-    def append(self, value):
+    def append(self, value: object) -> None:
         """Add to the end. If full, double the capacity first."""
         if self._size == len(self._data):
             self._resize(2 * len(self._data))
         self._data[self._size] = value
         self._size += 1
 
-    def __getitem__(self, index: int):
+    def __getitem__(self, index: int) -> object:
         """a[i]. Support negative indexes like Python (-1 = last). Raise IndexError if out of range."""
         return self._data[self._index(index)]
 
@@ -74,11 +75,11 @@ class DynamicArray:
             raise IndexError("DynamicArray index out of range")
         return index
 
-    def __setitem__(self, index: int, value):
+    def __setitem__(self, index: int, value: object) -> None:
         """a[i] = value. Same index rules as __getitem__."""
         self._data[self._index(index)] = value
 
-    def pop(self):
+    def pop(self) -> object:
         """Remove and return the LAST item. IndexError if empty. (No need to shrink.)"""
         if self._size == 0:
             raise IndexError("pop from empty DynamicArray")
@@ -87,7 +88,7 @@ class DynamicArray:
         self._data[self._size] = None
         return value
 
-    def insert(self, index: int, value):
+    def insert(self, index: int, value: object) -> None:
         """Insert before position index (0 <= index <= len), shifting later items right. O(n), that's fine."""
         if not 0 <= index <= self._size:
             raise IndexError("insert index out of range")
@@ -98,7 +99,7 @@ class DynamicArray:
         self._data[index] = value
         self._size += 1
 
-    def __iter__(self):
+    def __iter__(self) -> Iterator[object]:
         for i in range(self._size):
             yield self._data[i]
 

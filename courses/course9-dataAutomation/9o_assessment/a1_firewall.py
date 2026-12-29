@@ -21,13 +21,13 @@ from pathlib import Path
 HERE = Path(__file__).parent
 
 
-def load(path):
+def load(path: Path) -> list[dict]:
     """A list with one dictionary per row: {"source": str, "port": int, "action": str}"""
     with open(path, newline="", encoding="utf-8") as f:
         return [{"source": r["source"], "port": int(r["port"]), "action": r["action"]} for r in csv.DictReader(f)]
 
 
-def blocked_by_source(rows):
+def blocked_by_source(rows: list[dict]) -> list[tuple[str, int]]:
     """[(source, how many rows were blocked), ...]: the most first, and equal numbers sorted by the source. Only blocked rows count."""
     counts = {}
     for r in rows:
@@ -36,7 +36,7 @@ def blocked_by_source(rows):
     return sorted(counts.items(), key=lambda p: (-p[1], p[0]))
 
 
-def scanners(rows, limit):
+def scanners(rows: list[dict], limit: int) -> list[str]:
     """The sources that were blocked at `limit` or more DIFFERENT ports, sorted."""
     ports = {}
     for r in rows:
@@ -45,7 +45,7 @@ def scanners(rows, limit):
     return sorted(source for source, seen in ports.items() if len(seen) >= limit)
 
 
-def main():
+def main() -> None:
     rows = load(HERE / "a1_firewall.csv")
     print(len(rows), "rows")
     for source, count in blocked_by_source(rows):

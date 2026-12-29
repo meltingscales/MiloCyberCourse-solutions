@@ -1,9 +1,15 @@
 """6h: reference solution (see the course repo for the full instructions)."""
 import random
+from typing import Protocol
 
 MOVES = "RPS"
 BEATS = {"R": "S", "P": "R", "S": "P"}       # key beats value: R beats S
 COUNTER = {"S": "R", "R": "P", "P": "S"}     # COUNTER[x] is the move that beats x
+
+
+class Player(Protocol):
+    """Not a bot, only a description: everything that has this method can play."""
+    def move(self, my_history: list[str], their_history: list[str]) -> str: ...
 
 
 class Bot:
@@ -18,13 +24,13 @@ class Bot:
     WINDOW = 400          # how far back history matching looks
     DECAY = 0.95
 
-    def __init__(self, seed=None):
+    def __init__(self, seed: int | None = None) -> None:
         self.rng = random.Random(seed)
         self.scores = {}
         self.last_candidates = {}
 
     @staticmethod
-    def _frequency(history):
+    def _frequency(history: list[str]) -> str | None:
         if not history:
             return None
         counts = {m: 0 for m in MOVES}
@@ -33,7 +39,7 @@ class Bot:
         return max(MOVES, key=lambda m: counts[m])
 
     @classmethod
-    def _history_match(cls, context, target, max_len=6):
+    def _history_match(cls, context: list[str], target: list[str], max_len: int = 6) -> str | None:
         """Find the longest recent stretch of `context` that happened before; return what `target` did next."""
         n = len(context)
         lo = max(0, n - cls.WINDOW)
@@ -44,7 +50,7 @@ class Bot:
                     return target[i + length]
         return None
 
-    def _candidates(self, mine, theirs):
+    def _candidates(self, mine: list[str], theirs: list[str]) -> dict[str, str]:
         joint = [a + b for a, b in zip(mine, theirs)]
         predictions = {
             "freq_them": self._frequency(theirs),
@@ -74,7 +80,7 @@ class Bot:
                 play = COUNTER[play]
         return candidates
 
-    def move(self, my_history: list, their_history: list) -> str:
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         if their_history and self.last_candidates:
             theirs = their_history[-1]
             for name, play in self.last_candidates.items():
@@ -85,7 +91,7 @@ class Bot:
         return self.last_candidates[best]
 
 
-def play(bot_a, bot_b, rounds: int = 1000):
+def play(bot_a: Player, bot_b: Player, rounds: int = 1000) -> tuple[int, int, int]:
     """Returns (a_wins, b_wins, ties)."""
     a_hist, b_hist, score = [], [], [0, 0, 0]
     for _ in range(rounds):
@@ -93,11 +99,11 @@ def play(bot_a, bot_b, rounds: int = 1000):
         score[0 if BEATS[a] == b else 1 if BEATS[b] == a else 2] += 1
         a_hist.append(a)
         b_hist.append(b)
-    return tuple(score)
+    return score[0], score[1], score[2]
 
 
 class AlwaysRock:
-    def move(self, my_history, their_history):
+    def move(self, my_history: list[str], their_history: list[str]) -> str:
         return "R"
 
 

@@ -8,7 +8,7 @@ TICK_MS = 120
 
 
 class SnakeWindow:
-    def __init__(self, root: tk.Tk, width: int = 20, height: int = 15):
+    def __init__(self, root: tk.Tk, width: int = 20, height: int = 15) -> None:
         self.root, self.width, self.height = root, width, height
         root.title("Snake")
         self.canvas = tk.Canvas(root, width=width * CELL, height=height * CELL, bg="#111")
@@ -22,15 +22,15 @@ class SnakeWindow:
         self.restart()
         self.tick()
 
-    def restart(self):
+    def restart(self) -> None:
         self.game = SnakeGame(self.width, self.height)
 
-    def tick(self):
+    def tick(self) -> None:
         self.game.step()
         self.draw()
         self.root.after(TICK_MS, self.tick)
 
-    def draw(self):
+    def draw(self) -> None:
         c = self.canvas
         c.delete("all")
         if self.game.food:

@@ -1,16 +1,17 @@
 """Demo for C6a: square brackets for your own class, a property, and what copying costs."""
+from collections.abc import Callable
 
 
 class Week:
     """Five days, and a number for each: hours of work."""
 
-    def __init__(self):
+    def __init__(self) -> None:
         self._hours = {"mon": 0, "tue": 0, "wed": 0, "thu": 0, "fri": 0}
 
-    def __getitem__(self, day):
+    def __getitem__(self, day: str) -> int:
         return self._hours[day]
 
-    def __setitem__(self, day, hours):
+    def __setitem__(self, day: str, hours: int) -> None:
         self._hours[day] = hours
 
     @property
@@ -18,7 +19,7 @@ class Week:
         return sum(self._hours.values())
 
 
-def copies(n, bigger):
+def copies(n: int, bigger: Callable[[int], int]) -> int:
     """Put n things into a box. When it's full, take a bigger box and move everything over. How many moves?"""
     capacity, moves = 1, 0
     for things in range(n):
@@ -28,15 +29,15 @@ def copies(n, bigger):
     return moves
 
 
-def one_more(capacity):
+def one_more(capacity: int) -> int:
     return capacity + 1
 
 
-def ten_more(capacity):
+def ten_more(capacity: int) -> int:
     return capacity + 10
 
 
-def twice(capacity):
+def twice(capacity: int) -> int:
     return capacity * 2
 
 

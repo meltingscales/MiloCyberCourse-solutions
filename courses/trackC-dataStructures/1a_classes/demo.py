@@ -2,19 +2,19 @@
 
 
 class Printer:
-    def __init__(self, place, pages=100):
+    def __init__(self, place: str, pages: int = 100) -> None:
         self.place = place
         self.pages = pages
         self.jobs = 0
 
-    def print_pages(self, wanted):
+    def print_pages(self, wanted: int) -> bool:
         if wanted > self.pages:
             return False
         self.pages -= wanted
         self.jobs += 1
         return True
 
-    def __len__(self):
+    def __len__(self) -> int:
         return self.pages
 
 

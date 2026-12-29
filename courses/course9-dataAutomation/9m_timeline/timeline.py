@@ -41,7 +41,7 @@ VPN = re.compile(r"(?P<time>\S+Z) (?P<what>LOGIN|LOGOUT) (?P<result>ok|FAIL) acc
 FILES = re.compile(r"\[(?P<time>[^\]]+)\] (?P<who>\w+) (?P<what>READ|WRITE|DELETE) (?P<file>\S+)")
 
 
-def to_utc(text, fmt, offset_hours=0, minutes_fast=0):
+def to_utc(text: str, fmt: str, offset_hours: int = 0, minutes_fast: int = 0) -> datetime:
     """Turn a written time into a datetime in UTC.
 
     1. Read it with strptime and fmt.
@@ -55,7 +55,7 @@ def to_utc(text, fmt, offset_hours=0, minutes_fast=0):
     return when.astimezone(timezone.utc) - timedelta(minutes=minutes_fast)
 
 
-def load_vpn(path):
+def load_vpn(path: Path) -> list[dict]:
     """Events of the VPN. "what" is like "LOGIN ok from 203.0.113.77". The format of the time: "%Y-%m-%dT%H:%M:%S%z" """
     events = []
     with open(path, encoding="utf-8") as f:
@@ -68,7 +68,7 @@ def load_vpn(path):
     return events
 
 
-def load_files(path):
+def load_files(path: Path) -> list[dict]:
     """Events of the file server. "what" is like "READ price_list.pdf". Its clock is FILESERVER_FAST minutes fast."""
     events = []
     with open(path, encoding="utf-8") as f:
@@ -81,7 +81,7 @@ def load_files(path):
     return events
 
 
-def load_door(path):
+def load_door(path: Path) -> list[dict]:
     """Events of the door: a CSV with the columns time, person, door, direction. "what" is like "in, front door".
 
     The times have no zone in them: they are UTC + 1 hour. A broken row has a time that doesn't fit: catch the ValueError.
@@ -97,7 +97,7 @@ def load_door(path):
     return events
 
 
-def merge(lists):
+def merge(lists: list[list[dict]]) -> list[dict]:
     """One list with all events of these lists, sorted by time. The same time: by source, from A to Z."""
     events = []
     for part in lists:
@@ -105,13 +105,13 @@ def merge(lists):
     return sorted(events, key=lambda e: (e["time"], e["source"]))
 
 
-def around(events, when, minutes):
+def around(events: list[dict], when: datetime, minutes: int) -> list[dict]:
     """The events from `minutes` before `when` to `minutes` after it, both ends included. The order stays."""
     distance = timedelta(minutes=minutes)
     return [e for e in events if when - distance <= e["time"] <= when + distance]
 
 
-def main():
+def main() -> None:
     sources = [load_vpn(HERE / "vpn.log"), load_files(HERE / "fileserver.log"), load_door(HERE / "door.csv")]
     events = merge(sources)
     print("events:", " + ".join(str(len(part)) for part in sources), "=", len(events))
