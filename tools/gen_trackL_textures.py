@@ -1,6 +1,6 @@
 """Generate trackL's pictures for L8 to L15: the small .bmp textures, and the pictures of the finished results for the pages (drawn by the references).
 
-    python tools/gen_trackL_pictures.py ../MiloCyberCourse      # writes both into both repos
+    python tools/gen_trackL_textures.py ../MiloCyberCourse      # writes both into both repos
 """
 import math
 import random

@@ -1,4 +1,4 @@
-"""Generate the question files of trackL's lessons L8 to L15 (graphics). L1 to L7: gen_trackL_games.py. The pictures: gen_trackL_pictures.py.
+"""Generate the question files of trackL's lessons L8 to L15 (graphics). L1 to L7: gen_trackL_games.py. The pictures: gen_trackL_textures.py.
 
     python tools/gen_trackL_graphics.py ../MiloCyberCourse        # writes the learner copies there, and the references here
 
