@@ -12,7 +12,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))   # toolbox.py is in t
 from toolbox import break_one_byte, score
 
 
-def judge(data):
+def judge(data: bytes) -> str:
     """data is an encrypted message (bytes, not empty). Give back one of these three texts:
 
         "ecb"        when two blocks of 16 bytes are equal (count from the start: bytes 0 to 15, 16 to 31 ...)

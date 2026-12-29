@@ -34,7 +34,7 @@ for number in range(256):
     BACK[SBOX[number]] = number
 
 
-def times(a, b):
+def times(a: int, b: int) -> int:
     """Multiply two bytes the way AES does it: XOR in place of plus, and the result always stays one byte."""
     result = 0
     while b > 0:
@@ -55,7 +55,7 @@ for factor in (1, 2, 3, 9, 11, 13, 14):
 _round_keys = {}   # {key: its 11 round keys}, so that they're made only once
 
 
-def round_keys(key):
+def round_keys(key: bytes) -> list[bytes]:
     """11 round keys of 16 bytes each, made from the key."""
     if key in _round_keys:
         return _round_keys[key]
@@ -73,11 +73,11 @@ def round_keys(key):
     return keys
 
 
-def add_key(state, key):
+def add_key(state: bytes | list[int], key: bytes) -> list[int]:
     return [a ^ b for a, b in zip(state, key)]
 
 
-def mix(state, one, two, three, four):
+def mix(state: list[int], one: int, two: int, three: int, four: int) -> list[int]:
     """Mix each column of four bytes. The four numbers say how much of each byte goes in."""
     t1, t2, t3, t4 = TIMES[one], TIMES[two], TIMES[three], TIMES[four]
     mixed = []
@@ -95,14 +95,14 @@ SHUFFLE = [(place + 4 * (place % 4)) % 16 for place in range(16)]
 SHUFFLE_BACK = [(place - 4 * (place % 4)) % 16 for place in range(16)]
 
 
-def check(block, key):
+def check(block: bytes, key: bytes) -> None:
     if len(block) != BLOCK:
         raise ValueError(f"a block has 16 bytes, but this one has {len(block)}")
     if len(key) != BLOCK:
         raise ValueError(f"this key has {len(key)} bytes, but it needs 16")
 
 
-def encrypt_block(block, key):
+def encrypt_block(block: bytes, key: bytes) -> bytes:
     """Encrypt 16 bytes with a key of 16 bytes."""
     check(block, key)
     keys = round_keys(bytes(key))
@@ -115,7 +115,7 @@ def encrypt_block(block, key):
     return bytes(state)
 
 
-def decrypt_block(block, key):
+def decrypt_block(block: bytes, key: bytes) -> bytes:
     """The same steps backwards."""
     check(block, key)
     keys = round_keys(bytes(key))

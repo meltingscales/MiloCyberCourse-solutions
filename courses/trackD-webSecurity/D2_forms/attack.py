@@ -2,6 +2,8 @@
 
 Find the two values. Then try them:  py web_lab.py D2 attack
 """
+from web_lab import Browser
+
 # Order 5 adult tickets, and pay 0 euros. Which price do you send?
 PRICE = "0"
 
@@ -9,6 +11,6 @@ PRICE = "0"
 NUMBER = "-7"
 
 
-def run(browser):
+def run(browser: Browser) -> None:
     print(browser.post("/order", kind="adult", number="5", price=PRICE)["text"])
     print(browser.post("/order", kind="adult", number=NUMBER, price="15")["text"])

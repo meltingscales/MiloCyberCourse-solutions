@@ -19,7 +19,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))   # toolbox.py is in t
 from toolbox import cbc_decrypt
 
 
-def open_letter(letter, key, seal_key):
+def open_letter(letter: str, key: bytes, seal_key: bytes) -> str | None:
     """letter is a string in Base64. Give back the text (a string). If the seal is wrong, give back None.
 
     Check the seal BEFORE you decrypt. cbc_decrypt(data, key, start) also takes the padding away.

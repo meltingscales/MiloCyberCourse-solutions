@@ -7,7 +7,7 @@ import secrets
 import time
 
 
-def slow_hash(password, salt):
+def slow_hash(password: str, salt: bytes) -> str:
     """scrypt needs time and memory on purpose. n=2**14 is quick enough for a lesson."""
     return hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex()
 

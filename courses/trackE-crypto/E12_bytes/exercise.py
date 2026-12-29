@@ -6,7 +6,7 @@ The grader calls them with other values too.
 import base64
 
 
-def numbers_of(text):
+def numbers_of(text: str) -> list[int]:
     """Give back a list with the number of every byte of the text (as UTF-8).
 
         numbers_of("Hi")   ->  [72, 105]
@@ -16,7 +16,7 @@ def numbers_of(text):
     return list(text.encode("utf-8"))
 
 
-def hex_to_base64(hex_text):
+def hex_to_base64(hex_text: str) -> str:
     """Give back the same bytes, written in Base64. The result is a normal text (a string), not bytes.
 
         hex_to_base64("486579")    ->  "SGV5"
@@ -27,7 +27,7 @@ def hex_to_base64(hex_text):
     return encoded.decode("ascii")
 
 
-def open_base64(encoded):
+def open_base64(encoded: str) -> str:
     """encoded is a string in Base64. Give back the text that's in it (as UTF-8).
 
         open_base64("SGV5")  ->  "Hey"
@@ -36,7 +36,7 @@ def open_base64(encoded):
     return data.decode("utf-8")
 
 
-def main():
+def main() -> None:
     print(numbers_of("né"))
     print(hex_to_base64("486579"))
     with open("note.txt", encoding="utf-8") as file:

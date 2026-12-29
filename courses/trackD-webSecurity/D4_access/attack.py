@@ -2,6 +2,8 @@
 
 Try it:  py web_lab.py D4 attack
 """
+from web_lab import Browser
+
 # You're logged in as kim. Which id shows you the payslip of somebody else?
 OTHER_ID = "302"
 
@@ -9,7 +11,7 @@ OTHER_ID = "302"
 HIDDEN_PAGE = "/all-payslips"
 
 
-def run(browser):
+def run(browser: Browser) -> None:
     print(browser.get(HIDDEN_PAGE)["text"])
     browser.post("/login", name="kim", password="tulip-7")
     print(browser.get("/payslip", id=OTHER_ID)["text"])

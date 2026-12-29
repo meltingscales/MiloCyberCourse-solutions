@@ -12,7 +12,7 @@ Whoever may see something gets the same page as before. Take the role from USERS
 
 Try it:  py web_lab.py D4 fixed      And your attack on it:  py web_lab.py D4 attack fixed
 """
-from web_lab import answer, error, log_in, log_out, redirect
+from web_lab import Answer, Request, answer, error, log_in, log_out, redirect
 
 USERS = {
     "vera": {"password": "9-owls-on-a-roof", "role": "manager"},
@@ -28,7 +28,7 @@ PAYSLIPS = {
 }
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     if name is None:
         return """<h1>Payslips</h1>
@@ -48,19 +48,19 @@ def home(request):
     return page + '<form method="post" action="/logout"><button>Log out</button></form>\n'
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name = request["form"].get("name", "")
     if name not in USERS or USERS[name]["password"] != request["form"].get("password", ""):
         return error(401, "Wrong name or password")
     return log_in(name)
 
 
-def is_manager(name):
+def is_manager(name: str) -> bool:
     """Give back True if this person is a manager, otherwise False. A handy little function for the three others."""
     return name in USERS and USERS[name]["role"] == "manager"
 
 
-def payslip(request):
+def payslip(request: Request) -> str | Answer:
     """One payslip."""
     name = request["session"].get("user")
     if name is None:
@@ -73,7 +73,7 @@ def payslip(request):
     return f"<h1>{slip['month']}</h1>\n<p>{slip['owner']}: {slip['pay']} euros</p>\n"
 
 
-def all_payslips(request):
+def all_payslips(request: Request) -> str | Answer:
     """Every payslip, for managers."""
     name = request["session"].get("user")
     if name is None:
@@ -91,7 +91,7 @@ def all_payslips(request):
     return page
 
 
-def delete(request):
+def delete(request: Request) -> Answer:
     """Delete a payslip that was a mistake."""
     name = request["session"].get("user")
     if name is None:
@@ -105,7 +105,7 @@ def delete(request):
     return redirect("/all-payslips")
 
 
-def robots(request):
+def robots(request: Request) -> Answer:
     """Search engines read this file first. It asks them to stay away from some pages."""
     return answer("User-agent: *\nDisallow: /all-payslips\n", headers={"Content-Type": "text/plain"})
 

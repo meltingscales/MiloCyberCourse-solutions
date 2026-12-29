@@ -8,6 +8,8 @@ These are the folders that the app works with:
 
 Try it:  py web_lab.py D8 attack
 """
+from web_lab import Browser
+
 # 1. Which name shows you salaries.txt?
 PAGE_NAME = "../private/salaries.txt"
 
@@ -15,7 +17,7 @@ PAGE_NAME = "../private/salaries.txt"
 UPLOAD_NAME = "../handbook/welcome.txt"
 
 
-def run(browser):
+def run(browser: Browser) -> None:
     print(browser.get("/page", name=PAGE_NAME)["text"])
     browser.upload("/upload", "photo", UPLOAD_NAME, "Kim was here\n")
     print(browser.get("/")["text"])

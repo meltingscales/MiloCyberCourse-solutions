@@ -15,7 +15,7 @@ Start it in the folder trackD-webSecurity:  py web_lab.py D11 a_lending      Acc
 import html
 from pathlib import Path
 
-from web_lab import answer, error, log_in, log_out, open_database, query, redirect
+from web_lab import Answer, Request, answer, error, log_in, log_out, open_database, query, redirect
 
 LEAFLETS = Path(__file__).resolve().parent / "a_files" / "leaflets"
 PASSWORDS = {"kim": "tulip-7", "zoe": "lemon-tree-5"}
@@ -31,7 +31,7 @@ LOANS = {
 NOTES = [{"who": "zoe", "text": "The saw is sharp again."}]
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     page = "<h1>Tools for everybody</h1>\n"
     if name is None:
@@ -51,14 +51,14 @@ def home(request):
     return page
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name = request["form"].get("name", "")
     if name not in PASSWORDS or PASSWORDS[name] != request["form"].get("password", ""):
         return error(401, "Wrong name or password")
     return log_in(name)
 
 
-def write_note(request):
+def write_note(request: Request) -> Answer:
     name = request["session"].get("user")
     if name is None:
         return error(401, "Log in first")
@@ -66,7 +66,7 @@ def write_note(request):
     return redirect("/")
 
 
-def search(request):
+def search(request: Request) -> str:
     text = request["query"].get("text", "")
     rows = query(DB, "SELECT id, name, shelf FROM tools WHERE private = 0 AND name LIKE ? ORDER BY id", ["%" + text + "%"])
     page = f"<h1>Search: {html.escape(text)}</h1>\n<ul>\n"
@@ -75,14 +75,14 @@ def search(request):
     return page + "</ul>\n"
 
 
-def tool(request):
+def tool(request: Request) -> str | Answer:
     rows = query(DB, "SELECT name, shelf FROM tools WHERE private = 0 AND id = ?", [request["query"].get("id", "")])
     if rows == []:
         return error(404, "Not found")
     return f"<h1>{html.escape(rows[0]['name'])}</h1>\n<p>Shelf {rows[0]['shelf']}</p>\n<p><a href=\"/leaflet?file=drill.txt\">A leaflet</a></p>\n"
 
 
-def loan(request):
+def loan(request: Request) -> str | Answer:
     if request["session"].get("user") is None:
         return error(401, "Log in first")
     found = LOANS.get(request["query"].get("id", ""))
@@ -93,7 +93,7 @@ def loan(request):
     return f"<h1>{found['tool']}</h1>\n<p>Borrowed by {found['who']}, phone {found['phone']}</p>\n"
 
 
-def leaflet(request):
+def leaflet(request: Request) -> Answer:
     path = (LEAFLETS / request["query"].get("file", "")).resolve()
     if not path.is_relative_to(LEAFLETS) or not path.is_file():
         return error(404, "Not found")

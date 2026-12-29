@@ -3,7 +3,7 @@
 Start it in the folder trackD-webSecurity:  py web_lab.py D5 vulnerable
 Your account: kim, password tulip-7      The terminal shows every SQL command
 """
-from web_lab import error, log_in, log_out, open_database, query
+from web_lab import Answer, Request, error, log_in, log_out, open_database, query
 
 DB = open_database("""
 CREATE TABLE users (name TEXT, password TEXT);
@@ -19,7 +19,7 @@ INSERT INTO articles VALUES
 """)
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     page = "<h1>Help desk</h1>\n"
     if name is None:
@@ -32,7 +32,7 @@ def home(request):
     return page + '<form action="/search"><p>Search: <input name="text"> <button>Search</button></p></form>\n'
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name = request["form"].get("name", "")
     password = request["form"].get("password", "")
     sql = f"SELECT name FROM users WHERE name = '{name}' AND password = '{password}'"
@@ -43,7 +43,7 @@ def login(request):
     return log_in(rows[0]["name"])
 
 
-def search(request):
+def search(request: Request) -> str:
     """The titles of the public articles with this text in them."""
     text = request["query"].get("text", "")
     sql = f"SELECT id, title FROM articles WHERE public = 1 AND title LIKE '%{text}%' ORDER BY id"
@@ -55,7 +55,7 @@ def search(request):
     return page + "</ul>\n"
 
 
-def article(request):
+def article(request: Request) -> str | Answer:
     """One public article."""
     number = request["query"].get("id", "")
     sql = f"SELECT title, body FROM articles WHERE public = 1 AND id = {number}"

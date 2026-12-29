@@ -5,10 +5,12 @@
 """
 from pathlib import Path
 
+from web_lab import Browser
+
 TRAP = Path(__file__).resolve().parent / "trap.html"
 
 
-def run(browser):
+def run(browser: Browser) -> None:
     reply = browser.post("/login", name="kim", password="tulip-7")
     print("Kim logs in, and sees:\n")
     print(reply["text"])

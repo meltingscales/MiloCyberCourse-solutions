@@ -19,7 +19,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))   # toolbox.py is in t
 from toolbox import cbc_encrypt
 
 
-def lock_letter(text, key, seal_key, start):
+def lock_letter(text: str, key: bytes, seal_key: bytes, start: bytes) -> str:
     """text is a string, and start is the start value (16 bytes). Give back the letter: a string in Base64.
 
     cbc_encrypt(data, key, start) also does the padding, but it doesn't put the start value in front.

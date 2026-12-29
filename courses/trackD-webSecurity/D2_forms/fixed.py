@@ -8,12 +8,12 @@ It has to work without the field price, and it mustn't use it if somebody sends 
 
 Try it:  py web_lab.py D2 fixed      And your attack on it:  py web_lab.py D2 attack fixed
 """
-from web_lab import error
+from web_lab import Answer, Request, error
 
 PRICES = {"adult": 15, "child": 6}
 
 
-def home(request):
+def home(request: Request) -> str:
     page = "<h1>Museum tickets</h1>\n"
     for kind in PRICES:
         page += f"""<form method="post" action="/order">
@@ -26,7 +26,7 @@ def home(request):
     return page
 
 
-def order(request):
+def order(request: Request) -> str | Answer:
     kind = request["form"].get("kind", "")
     if kind not in PRICES:
         return error(400, "We don't sell that")

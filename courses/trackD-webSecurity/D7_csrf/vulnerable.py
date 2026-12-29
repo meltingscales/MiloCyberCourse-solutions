@@ -2,14 +2,14 @@
 
 Start it in the folder trackD-webSecurity:  py web_lab.py D7 vulnerable --show      Your account: kim, password tulip-7
 """
-from web_lab import error, log_in, log_out, redirect
+from web_lab import Answer, Request, error, log_in, log_out, redirect
 
 PASSWORDS = {"kim": "tulip-7", "mallory": "red-herring-3"}
 MONEY = {"kim": 500, "ada": 300, "mallory": 20}
 CONTACTS = {"kim": ["ada", "ben"], "mallory": []}
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     if name is None:
         return """<h1>Bank</h1>
@@ -30,14 +30,14 @@ def home(request):
     return page + '</ul>\n<form method="post" action="/logout"><button>Log out</button></form>\n'
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name = request["form"].get("name", "")
     if name not in PASSWORDS or PASSWORDS[name] != request["form"].get("password", ""):
         return error(401, "Wrong name or password")
     return log_in(name, cookie="bank", flags="HttpOnly; SameSite=None; Secure")
 
 
-def transfer(request):
+def transfer(request: Request) -> Answer:
     name = request["session"].get("user")
     if name is None:
         return error(401, "Log in first")
@@ -49,7 +49,7 @@ def transfer(request):
     return redirect("/")
 
 
-def delete_contact(request):
+def delete_contact(request: Request) -> Answer:
     name = request["session"].get("user")
     if name is None:
         return error(401, "Log in first")

@@ -10,11 +10,11 @@ from toolbox import ecb_encrypt, pad
 KEY = secrets.token_bytes(16)
 
 
-def printer(name):
+def printer(name: bytes) -> bytes:
     return ecb_encrypt(pad(name + b"KIWI-77"), KEY)       # we pretend that we can't see KIWI-77
 
 
-def show(name):
+def show(name: bytes) -> None:
     print(f"{name.decode('utf-8'):18} first block: {printer(name)[:16].hex()[:12]}...")
 
 
