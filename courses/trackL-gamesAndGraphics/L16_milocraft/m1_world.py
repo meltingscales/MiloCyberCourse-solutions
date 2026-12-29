@@ -5,13 +5,16 @@ The world is a dictionary: world[(3, 5, 7)] is "grass". A place that isn't in th
 """
 import random
 
+Place = tuple[int, int, int]    # (x, y, z): a block, in whole numbers
+World = dict[Place, str]        # which block is where
+
 WIDE = 48   # x and z go from 0 to 47
 TALL = 24   # y goes from 0 to 23
 CELL = 8    # one corner with a random height for every 8 blocks
 BEACH = 7   # ground that's this low, or lower, is a beach
 
 
-def corner_heights(seed, many):
+def corner_heights(seed: int, many: int) -> list[list[float]]:
     """Random heights for the corners: a list with `many` rows, and `many` numbers in each row.
 
     Make ONE generator with random.Random(seed), and ask it for rng.uniform(4, 14) each time. First the whole first row, then the second one, and so on.
@@ -27,7 +30,7 @@ def corner_heights(seed, many):
     return rows
 
 
-def height_at(corners, x, z):
+def height_at(corners: list[list[float]], x: int, z: int) -> int:
     """How many blocks high is the ground at (x, z)? A whole number (int), mixed from the four corners around this place.
 
     column = x // CELL and right = x % CELL / CELL (from 0.0 to 0.99): how far you are on the way to the next corner. row and down: the same with z.
@@ -42,7 +45,7 @@ def height_at(corners, x, z):
     return int(top * (1 - down) + bottom * down)
 
 
-def column(height):
+def column(height: int) -> list[str]:
     """The blocks of one column of ground, from the bottom to the top: a list with `height` names (height is at least 4).
 
     The lowest is "base". The highest is "grass", and the two under it are "earth". Everything between is "stone".
@@ -55,7 +58,7 @@ def column(height):
     return blocks + ["earth", "earth", "grass"]
 
 
-def tree(x, y, z):
+def tree(x: int, y: int, z: int) -> dict[Place, str]:
     """The blocks of a tree that stands at (x, y, z): a dictionary {place: "trunk" or "leaves"}, with 22 places.
 
     trunk:  4 blocks, one above the other, from y to y + 3.
@@ -73,7 +76,7 @@ def tree(x, y, z):
     return blocks
 
 
-def set_block(world, place, block):
+def set_block(world: World, place: Place, block: str) -> bool:
     """Put a block at this place, whatever was there. Every change of the world goes through this function.
 
     Outside of the world (see WIDE and TALL): change nothing, and return False. Otherwise return True.

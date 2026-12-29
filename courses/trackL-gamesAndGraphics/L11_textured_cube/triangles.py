@@ -2,10 +2,13 @@
 
 A point on the screen is a tuple (x, y), with y growing downwards. The corners of a triangle are a, b and c.
 """
+Point = tuple[float, float]             # (x, y): a place on the flat screen
+UV = tuple[float, float]                # (u, v): a place in a picture, as in L9
+Weights = tuple[float, float, float]    # how much each of the three corners counts
 TINY = 0.000001  # calculating with decimals makes tiny errors: a weight is only "below 0" if it's below -TINY
 
 
-def edge(a, b, p):
+def edge(a: Point, b: Point, p: Point) -> float:
     """On which side of the line from a to b is the point p? Returns a number:
 
     (b.x - a.x) * (p.y - a.y) - (b.y - a.y) * (p.x - a.x)
@@ -15,7 +18,7 @@ def edge(a, b, p):
     return (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
 
 
-def weights(a, b, c, p):
+def weights(a: Point, b: Point, c: Point, p: Point) -> Weights | None:
     """How much does each corner count at the point p? Returns (weight of a, weight of b, weight of c), which make 1 together.
 
     The weight of a corner is the area of the triangle that p makes with the OTHER two corners, divided by the whole area:
@@ -31,14 +34,14 @@ def weights(a, b, c, p):
     return of_a, of_b, of_c
 
 
-def faces_you(a, b, c):
+def faces_you(a: Point, b: Point, c: Point) -> bool:
     """The corners of each face are listed clockwise, as seen from the outside of the cube.
     Do you see them clockwise on the screen, too? Then the face looks at you: True. If not, or if you see it exactly from the side: False.
     """
     return edge(a, b, c) > 0
 
 
-def mix(shares, uvs):
+def mix(shares: Weights, uvs: list[UV]) -> UV:
     """The quick way: shares are three weights, uvs is a list of three (u, v), one for each corner.
     Returns (u, v): each corner's u times its weight, added up, and the same for v.
     """
@@ -49,7 +52,7 @@ def mix(shares, uvs):
     return u, v
 
 
-def mix_deep(shares, uvs, depths):
+def mix_deep(shares: Weights, uvs: list[UV], depths: tuple[float, float, float]) -> UV:
     """The right way: a corner that is far away counts less. depths has the z of each corner.
 
     First divide each weight by the depth of its corner. Then divide the three results by their sum, so that they make 1 again.
@@ -57,4 +60,5 @@ def mix_deep(shares, uvs, depths):
     """
     smaller = [share / depth for share, depth in zip(shares, depths)]
     together = sum(smaller)
-    return mix([part / together for part in smaller], uvs)
+    of_a, of_b, of_c = [part / together for part in smaller]
+    return mix((of_a, of_b, of_c), uvs)

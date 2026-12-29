@@ -10,7 +10,9 @@ py play.py small    fewer and bigger pixels, if it's slow (or big: more and smal
 import math
 import random
 import sys
+from collections.abc import Callable, Sequence
 from pathlib import Path
+from types import SimpleNamespace
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
@@ -27,11 +29,14 @@ FILE = "my_world.txt"
 WHITE, GRAY, YELLOW, DARK = (245, 245, 245), (150, 156, 168), (255, 214, 90), (20, 22, 30)
 FADES = 8                                               # steps from clear to "far away in the haze"
 
-mine, problems = None, None
+Place = tuple[int, int, int]                            # (x, y, z): a block, in whole numbers
+World = dict[Place, str]                                # which block is where
+Point3D = tuple[float, float, float]                    # (x, y, z): a place in space, or an arrow
+mine, problems = SimpleNamespace(), {}
 
 
 # ---------------- the world ----------------
-def make_world(seed):
+def make_world(seed: int) -> World:
     many = blocks.WIDE // 8 + 1
     corners, world, rng = mine.corner_heights(seed, many), {}, random.Random(seed + 1)
     tops = {}
@@ -53,7 +58,7 @@ def make_world(seed):
     return world
 
 
-def top_of(world, x, z, below=blocks.TALL):
+def top_of(world: World, x: int, z: int, below: int = blocks.TALL) -> int:
     """The first free height above the ground at (x, z)."""
     for y in range(below, 0, -1):
         if world.get((x, y - 1, z), "water") != "water":
@@ -61,7 +66,7 @@ def top_of(world, x, z, below=blocks.TALL):
     return 1
 
 
-def start_place(world):
+def start_place(world: World) -> Point3D:
     """Near the middle, on grass."""
     middle = blocks.WIDE // 2
     for away in range(middle):
@@ -73,7 +78,7 @@ def start_place(world):
     return middle + 0.5, float(top_of(world, middle, middle)), middle + 0.5
 
 
-def make():
+def make() -> dict:
     global mine, problems
     mine, problems = standins.load(HERE)
     print(standins.report(problems) + "\n")
@@ -84,7 +89,7 @@ def make():
     return new_state(seed)
 
 
-def new_state(seed):
+def new_state(seed: int) -> dict:
     world = make_world(seed)
     x, y, z = start_place(world)
     state = {"seed": seed, "world": world, "start": dict(world), "x": x, "y": y, "z": z, "speed": 0.0, "view": 45.0, "tilt": -12.0,
@@ -100,7 +105,7 @@ def new_state(seed):
     return state
 
 
-def changed(state):
+def changed(state: dict) -> None:
     """After each change of the world: how high is the highest block (the rays stop there), and a new map."""
     state["highest"] = max((place[1] for place in state["world"]), default=0) + 1
     state["dry"] = {place: name for place, name in state["world"].items() if name != "water"}
@@ -108,11 +113,11 @@ def changed(state):
     state["water"] = True
 
 
-def say(state, text, seconds=3.0):
+def say(state: dict, text: str, seconds: float = 3.0) -> None:
     state["say"] = (text, state["time"] + seconds)
 
 
-def protected(state, function, *values):
+def protected(state: dict, function: Callable, *values: object) -> canvas.Picture | None:
     """If one of YOUR functions crashes, its stand-in takes over, and the game goes on."""
     while True:
         try:
@@ -126,11 +131,11 @@ def protected(state, function, *values):
 
 
 # ---------------- keys and time ----------------
-def update(state, held, seconds):
+def update(state: dict, held: set[str], seconds: float) -> None:
     protected(state, one_moment, held, seconds)
 
 
-def one_moment(state, held, seconds):
+def one_moment(state: dict, held: set[str], seconds: float) -> None:
     state["time"] += seconds
     state["day"] = round(mine.daylight(state["time"]) * 16) / 16
     if state["workshop"]:
@@ -154,7 +159,7 @@ def one_moment(state, held, seconds):
         slow_things(state)
 
 
-def with_weight(state, dx, dz, jump, seconds):
+def with_weight(state: dict, dx: float, dz: float, jump: bool, seconds: float) -> None:
     you, world = (state["x"], state["y"], state["z"]), state["world"]
     in_water = world.get((math.floor(you[0]), math.floor(you[1] + 0.4), math.floor(you[2]))) == "water"
     standing = state["speed"] <= 0 and mine.is_standing(world, you)
@@ -172,7 +177,7 @@ def with_weight(state, dx, dz, jump, seconds):
     state["x"], state["y"], state["z"] = you
 
 
-def slow_things(state):
+def slow_things(state: dict) -> None:
     """Two or three times per second: the water, and your friend."""
     world = state["world"]
     if state["water"]:
@@ -186,11 +191,11 @@ def slow_things(state):
     state["friend"] = mine.friend_step(world, state["friend"], (int(state["x"]), int(state["y"]), int(state["z"])))
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     protected(state, one_key, key)
 
 
-def one_key(state, key):
+def one_key(state: dict, key: str) -> None:
     if key == "c":
         if mine.crafts:
             state["workshop"] = not state["workshop"]
@@ -216,7 +221,7 @@ def one_key(state, key):
         build(state)
 
 
-def mouse(state, x, y, first):
+def mouse(state: dict, x: int, y: int, first: bool) -> None:
     """Hold the left button and drag: that turns your head."""
     if not first and state["mouse"]:
         state["view"] = (state["view"] + (x - state["mouse"][0]) * 0.8) % 360
@@ -225,14 +230,14 @@ def mouse(state, x, y, first):
 
 
 # ---------------- dig, build, make ----------------
-def aim(state):
+def aim(state: dict) -> tuple[Place, str, float] | None:
     """What's in the middle of the picture, and near enough? (place, side, distance), or None. Water doesn't stop you."""
     if not mine.first_person:
         return None
     return mine.cast(state["dry"], (state["x"], state["y"] + EYE, state["z"]), mine.direction(state["view"], state["tilt"]), blocks.REACH)
 
 
-def dig(state):
+def dig(state: dict) -> None:
     hit = aim(state)
     if hit is None:
         say(state, "nothing in reach" if mine.first_person else "digging needs milestone 2")
@@ -247,7 +252,7 @@ def dig(state):
         changed(state)
 
 
-def build(state):
+def build(state: dict) -> None:
     hit = aim(state)
     if not (mine.builds and mine.first_person):
         say(state, "building needs milestones 2 and 4")
@@ -267,7 +272,7 @@ def build(state):
     changed(state)
 
 
-def make_something(state, recipe):
+def make_something(state: dict, recipe: dict) -> None:
     new = mine.craft(state["bag"], recipe, mine.add)
     if new is not None:
         state["bag"] = new
@@ -279,7 +284,7 @@ def make_something(state, recipe):
 
 
 # ---------------- save and load ----------------
-def save(state):
+def save(state: dict) -> None:
     if not mine.saves:
         say(state, "saving needs milestone 7")
         return
@@ -289,7 +294,7 @@ def save(state):
     say(state, f"saved: {FILE}")
 
 
-def load(state):
+def load(state: dict) -> None:
     if not mine.saves:
         say(state, "loading needs milestone 7")
         return
@@ -316,7 +321,7 @@ def load(state):
 
 
 # ---------------- the picture ----------------
-def load_pictures():
+def load_pictures() -> dict[str, canvas.Picture]:
     names = {name for three in blocks.BLOCKS.values() for name in three} | {"friend"}
     pictures = {name: canvas.load(HERE / "pictures" / f"{name}.bmp") for name in names}
     for name, picture in pictures.items():
@@ -325,27 +330,28 @@ def load_pictures():
     return pictures
 
 
-def mix(first, second, part):
-    return tuple(int(a + (b - a) * part) for a, b in zip(first, second))
+def mix(first: Sequence[float], second: Sequence[float], part: float) -> canvas.Color:
+    red, green, blue = [int(a + (b - a) * part) for a, b in zip(first, second)]
+    return red, green, blue
 
 
-def paint(state, block, side, down, fade):
+def paint(state: dict, block: str, side: str, down: bool, fade: int) -> list[canvas.Color]:
     """The 256 colors of one side of a block, with light and haze. Each kind is made once, and then only looked up."""
     top, wall, bottom = blocks.BLOCKS[block]
     picture = state["pictures"][wall if side != "y" else top if down else bottom]
     bright = 1.0 if block in blocks.GLOWS else mine.light(side, -1 if down else 1) * state["day"]
     if fade == FADES:                                   # the block that you aim at
-        return [tuple(min(int(part * bright + 34), 255) for part in color) for row in picture for color in row]
+        return [(min(int(r * bright + 34), 255), min(int(g * bright + 34), 255), min(int(b * bright + 34), 255)) for row in picture for r, g, b in row]
     haze = max(0.0, (fade + 0.5) / FADES - 0.45) / 0.55
     sky = mix(NIGHT, SKY, state["day"])
     return [mix([part * bright for part in color], sky, haze) for row in picture for color in row]
 
 
-def draw(state):
-    return protected(state, one_picture)
+def draw(state: dict) -> canvas.Picture:
+    return protected(state, one_picture) or []
 
 
-def one_picture(state):
+def one_picture(state: dict) -> canvas.Picture:
     if mine.first_person and not state["map"]:
         frame = view(state)
     else:
@@ -354,7 +360,7 @@ def one_picture(state):
     return frame
 
 
-def view(state):
+def view(state: dict) -> canvas.Picture:
     """One ray for each pixel. The arrow for it: ahead, and a bit to the right, and a bit up."""
     cast, face_uv, world = mine.cast, mine.face_uv, state["world"]
     size = state["pixels"]
@@ -387,7 +393,7 @@ def view(state):
             found = cast(world, eye, way, min(far, room / by) if by > 0 else far)
             if found is None:
                 row.append(sky[min(int(by * 40), 39)] if by > 0 else under)
-                depth.append(99)
+                depth.append(99.0)
                 continue
             place, side, distance = found
             u, v = face_uv((ex + dx * distance, ey + by * distance, ez + dz * distance), side)
@@ -410,7 +416,7 @@ def view(state):
     return frame
 
 
-def draw_friend(state, rows, depths, ahead, right, up, zoom):
+def draw_friend(state: dict, rows: canvas.Picture, depths: list[list[float]], ahead: Point3D, right: Point3D, up: Point3D, zoom: float) -> None:
     """As the crystal in L14: where is it, seen from you? And then pixel by pixel: is it nearer than the block there?"""
     x, y, z = state["friend"]
     way = (x + 0.5 - state["x"], y + 0.45 + 0.08 * abs(math.sin(state["time"] * 5)) - state["y"] - EYE, z + 0.5 - state["z"])
@@ -428,7 +434,7 @@ def draw_friend(state, rows, depths, ahead, right, up, zoom):
                 rows[j][i] = tuple(int(part * max(state["day"], 0.4)) for part in color)
 
 
-def bird_view(state):
+def bird_view(state: dict) -> canvas.Picture:
     """The map: the highest block of each column. Higher ground is brighter."""
     if state["map_picture"] is None:
         tops, world = {}, state["world"]
@@ -455,7 +461,7 @@ def bird_view(state):
     return frame
 
 
-def dot(frame, x, y, color):
+def dot(frame: canvas.Picture, x: int, y: int, color: canvas.Color) -> None:
     if 0 <= y < HEIGHT and 0 <= x < WIDTH:
         frame[y][x] = color
 
@@ -469,7 +475,7 @@ LETTERS = {letter: [int(row) for row in rows] for letter, rows in {
     "7": "71122", "8": "75757", "9": "75717", ":": "02020", ",": "00024", ".": "00002", "-": "00700", "'": "22000", "_": "00007", "+": "02720", "=": "07070"}.items()}
 
 
-def write(frame, x, y, text, color=WHITE):
+def write(frame: canvas.Picture, x: int, y: int, text: str, color: canvas.Color = WHITE) -> None:
     box(frame, x - 1, y - 1, len(text) * 4 + 1, 7, DARK)
     for letter in text.lower():
         for j, bits in enumerate(LETTERS.get(letter, [0] * 5)):
@@ -479,20 +485,20 @@ def write(frame, x, y, text, color=WHITE):
         x += 4
 
 
-def box(frame, left, top, width, height, color):
+def box(frame: canvas.Picture, left: int, top: int, width: int, height: int, color: canvas.Color) -> None:
     left, width = max(left, 0), min(left + width, WIDTH) - max(left, 0)
     for y in range(top, top + height):
         frame[y][left:left + width] = [color] * width
 
 
-def icon(frame, state, name, x, y, size=8):
+def icon(frame: canvas.Picture, state: dict, name: str, x: int, y: int, size: int = 8) -> None:
     picture = state["pictures"][blocks.BLOCKS[name][0 if name == "grass" else 1]]
     for j in range(size):
         for i in range(size):
             dot(frame, x + i, y + j, picture[j * 16 // size][i * 16 // size])
 
 
-def on_top(frame, state):
+def on_top(frame: canvas.Picture, state: dict) -> None:
     text, until = state["say"]
     if state["time"] < until:
         write(frame, 4, 4, text)
@@ -517,7 +523,7 @@ def on_top(frame, state):
                 write(frame, left + 12, HEIGHT - 12, str(slot[1]))
 
 
-def workshop(frame, state):
+def workshop(frame: canvas.Picture, state: dict) -> None:
     box(frame, 12, 12, 168, 84, (34, 38, 50))
     write(frame, 18, 17, "workshop: press a number. c: close", YELLOW)
     for number, recipe in enumerate(blocks.RECIPES):

@@ -5,6 +5,11 @@ The world is a dictionary {(x, y, z): name of the block}. What isn't in there is
 """
 import math
 
+Place = tuple[int, int, int]            # (x, y, z): a block, in whole numbers
+World = dict[Place, str]                # which block is where
+Point3D = tuple[float, float, float]    # (x, y, z): a place in space
+Arrow = tuple[float, float, float]      # (x, y, z): how far to go in each of the three directions
+
 WIDE = 48                   # x and z go from 0 to 48
 HALF = 0.3                  # from your middle to your side
 HIGH = 1.7                  # from your feet to the top of your head
@@ -14,7 +19,7 @@ GRAVITY = 22                # so much slower (or faster down) in each second
 FASTEST = -20               # nobody falls faster than this
 
 
-def is_free(world, x, y, z):
+def is_free(world: World, x: float, y: float, z: float) -> bool:
     """Is there room for you, if your feet are at (x, y, z)? True or False.
 
     Look at every place that your box touches: from math.floor(x - HALF) to math.floor(x + HALF), the same with z,
@@ -31,7 +36,7 @@ def is_free(world, x, y, z):
     return True
 
 
-def walk(world, you, way):
+def walk(world: World, you: Point3D, way: Arrow) -> Point3D:
     """You're at `you` (x, y, z) and want to go `way` (dx, dy, dz) farther. Returns your new place (x, y, z).
 
     It's `slide` from L14, with three directions: first try only x, then only y, then only z, each time from where you are by then.
@@ -48,13 +53,13 @@ def walk(world, you, way):
     return x, y, z
 
 
-def is_standing(world, you):
+def is_standing(world: World, you: Point3D) -> bool:
     """Is there ground under your feet? True if you could NOT go down by 0.05."""
     x, y, z = you
     return not is_free(world, x, y - 0.05, z)
 
 
-def new_speed(speed, seconds, standing, jump):
+def new_speed(speed: float, seconds: float, standing: bool, jump: bool) -> float:
     """How fast do you go up now? (Below 0: you fall.) speed: how fast it was. standing and jump: True or False.
 
     If you stand on something: JUMP if you want to jump, otherwise 0.

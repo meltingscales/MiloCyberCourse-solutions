@@ -16,9 +16,11 @@ walls = canvas.lesson("L14_maze_textures/walls.py")
 bsp = canvas.lesson("L15_doom/bsp.py")
 WIDTH, HEIGHT, ZOOM, NEAR = 160, 100, 110, 0.1
 SKY, FLOOR = (36, 28, 44), (58, 52, 46)
+Point = tuple[float, float]             # (x, y)
+Wall = tuple[Point, Point, tuple]       # start, end, and what ring() puts in place of the picture's name
 
 
-def ring(points, name):
+def ring(points: list[Point], name: str) -> list[Wall]:
     """Walls from point to point, and back to the first one. As their "picture", they carry all that draw_wall needs:
     its name, where on its line the wall starts, and how often the picture fits on it. Your split only copies that."""
     walls = []
@@ -37,12 +39,12 @@ WALLS = (ring([(7, 5), (7.6, 4), (7, 3), (6.4, 4)], "stone")
          + ring([(1, 3), (3, 1), (9, 0.5), (13, 2.5), (13.5, 7), (10, 9), (3, 8.5), (0.5, 6)], "brick"))
 
 
-def make():
+def make() -> dict:
     names = {name: canvas.load(name + ".bmp") for name in ("brick", "stone", "crate", "sign")}
     return {"x": 2.0, "y": 3.4, "view": 20.0, "map": True, "tree": bsp.build(WALLS), "ordered": True, "pictures": names}
 
 
-def draw(state):
+def draw(state: dict) -> canvas.Picture:
     frame = pixels.new_frame(WIDTH, HEIGHT // 2, SKY) + pixels.new_frame(WIDTH, HEIGHT - HEIGHT // 2, FLOOR)
     eye = (state["x"], state["y"])
     order = bsp.far_to_near(state["tree"], eye) if state["ordered"] else WALLS[::-1]
@@ -53,7 +55,7 @@ def draw(state):
     return frame
 
 
-def draw_wall(frame, state, wall):
+def draw_wall(frame: canvas.Picture, state: dict, wall: Wall) -> None:
     (ax, ay), (bx, by), (name, begin, times) = wall
     ahead_a, right_a = walls.place(state["x"], state["y"], state["view"], ax, ay)
     ahead_b, right_b = walls.place(state["x"], state["y"], state["view"], bx, by)
@@ -90,7 +92,7 @@ def draw_wall(frame, state, wall):
             frame[row][column] = shade(pick(picture, u, (row - top + 0.5) / high), light)
 
 
-def small_map(frame, state, order, size=4):
+def small_map(frame: canvas.Picture, state: dict, order: list[Wall], size: int = 4) -> None:
     """The walls from above. The later a wall is painted, the lighter it is."""
     for y in range(40):
         for x in range(58):
@@ -102,7 +104,7 @@ def small_map(frame, state, order, size=4):
     pixels.draw_line(frame, x, y, x + round(5 * math.cos(math.radians(state["view"]))), y + round(5 * math.sin(math.radians(state["view"]))), (250, 210, 80))
 
 
-def blocked(x, y):
+def blocked(x: float, y: float) -> bool:
     """Too near to a wall? The nearest point of each wall decides."""
     for (ax, ay), (bx, by), _ in WALLS:
         length = (bx - ax) ** 2 + (by - ay) ** 2
@@ -112,7 +114,7 @@ def blocked(x, y):
     return False
 
 
-def update(state, held, seconds):
+def update(state: dict, held: set[str], seconds: float) -> None:
     state["view"] += 110 * seconds * (("right" in held) - ("left" in held))
     ahead = 2.4 * seconds * (("up" in held or "w" in held) - ("down" in held or "s" in held))
     aside = 1.8 * seconds * (("d" in held) - ("a" in held))
@@ -123,7 +125,7 @@ def update(state, held, seconds):
         state["y"] += ahead * sin + aside * cos
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     if key == "m":
         state["map"] = not state["map"]
     elif key == "o":

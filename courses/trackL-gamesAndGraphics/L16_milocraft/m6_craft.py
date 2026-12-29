@@ -3,9 +3,14 @@
 The bag is as in milestone 5: a list of slots, None or [name, how many]. A recipe is a dictionary:
     {"makes": "lamp", "many": 2, "needs": {"crystal": 1, "boards": 2}}
 """
+from collections.abc import Callable
+
+Slot = list | None      # [name, how many], or None if it's empty
+Bag = list[Slot]
+Recipe = dict           # "makes" is a name, "many" a number, "needs" a dictionary {name: how many}
 
 
-def missing(bag, needs):
+def missing(bag: Bag, needs: dict[str, int]) -> dict[str, int]:
     """What's still missing for these needs? A dictionary {name: how many more}. If you have everything, it's empty: {}.
 
     missing([["boards", 1], None], {"crystal": 1, "boards": 4}) is {"crystal": 1, "boards": 3}.
@@ -18,7 +23,7 @@ def missing(bag, needs):
     return result
 
 
-def take_out(bag, name, many):
+def take_out(bag: Bag, name: str, many: int) -> None:
     """Take `many` blocks with this name out of the bag. They may be in several slots: empty the first one first, then go on.
 
     A slot that's used up becomes None. You can count on it that there are enough. This function changes the bag, and returns nothing.
@@ -32,7 +37,7 @@ def take_out(bag, name, many):
                 bag[number] = None
 
 
-def craft(bag, recipe, add):
+def craft(bag: Bag, recipe: Recipe, add: Callable[[Bag, str], bool]) -> Bag | None:
     """Make the thing. Returns the NEW bag, or None if it doesn't work. The old bag must stay as it is, in both cases.
 
     add is your function from milestone 5: add(some_bag, name) puts one block in, and returns False if there's no room.
@@ -53,11 +58,11 @@ def craft(bag, recipe, add):
 
 
 # ---------------- given ----------------
-def count(bag, name):
+def count(bag: Bag, name: str) -> int:
     """GIVEN: how many blocks with this name are in the bag?"""
     return sum(slot[1] for slot in bag if slot is not None and slot[0] == name)
 
 
-def copy_bag(bag):
+def copy_bag(bag: Bag) -> Bag:
     """GIVEN: a real copy. The slots are lists themselves, so they're copied, too. (bag.copy() alone would share them.)"""
     return [None if slot is None else list(slot) for slot in bag]

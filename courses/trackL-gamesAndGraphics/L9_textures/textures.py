@@ -4,8 +4,11 @@ A picture is a list of rows, as in L8: picture[y][x] is a color (red, green, blu
 u says how far you are from the left edge to the right one (0.0 to 1.0), v how far from the top to the bottom.
 """
 
+Color = tuple[int, int, int]    # (red, green, blue)
+Picture = list[list[Color]]     # rows of colors
 
-def checkerboard(width, height, cell, first, second):
+
+def checkerboard(width: int, height: int, cell: int, first: Color, second: Color) -> Picture:
     """A picture of squares, each `cell` pixels wide and high. The square at the top left has the color `first`,
     the ones next to it (right and below) have the color `second`, and so on.
     """
@@ -21,7 +24,7 @@ def checkerboard(width, height, cell, first, second):
     return picture
 
 
-def pick(texture, u, v):
+def pick(texture: Picture, u: float, v: float) -> Color:
     """The color of the texture at (u, v).
 
     u and v may be any number: the picture repeats, so 1.25, 7.25 and -0.75 all mean the same as 0.25.
@@ -33,7 +36,7 @@ def pick(texture, u, v):
     return texture[y][x]
 
 
-def resize(texture, width, height):
+def resize(texture: Picture, width: int, height: int) -> Picture:
     """The same picture with another size. For each new pixel, ask `pick` with the MIDDLE of that pixel:
 
     u = (x + 0.5) / width, and v = (y + 0.5) / height.
@@ -47,7 +50,7 @@ def resize(texture, width, height):
     return picture
 
 
-def shade(color, brightness):
+def shade(color: Color, brightness: float) -> Color:
     """The color, darker or lighter: each of the three parts times `brightness`, as a whole number from 0 to 255.
 
     shade((200, 100, 50), 0.5) is (100, 50, 25), and shade((200, 100, 50), 2) is (255, 200, 100).

@@ -4,7 +4,7 @@ import random
 LONG = 10    # one random height for every 10 letters
 
 
-def hills(seed):
+def hills(seed: int) -> list[int]:
     """A list of 41 heights: random ones at the corners, and mixed ones between them."""
     rng = random.Random(seed)
     corners = [rng.uniform(1, 7) for _ in range(40 // LONG + 2)]
@@ -15,7 +15,7 @@ def hills(seed):
     return heights
 
 
-def draw(heights):
+def draw(heights: list[int]) -> None:
     for y in range(6, 0, -1):
         print("  " + "".join("#" if height >= y else "." for height in heights))
 

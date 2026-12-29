@@ -9,32 +9,34 @@ import math
 import sys
 import time
 import traceback
+from collections.abc import Callable
 from pathlib import Path
-from types import SimpleNamespace
+from types import FrameType, SimpleNamespace
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import canvas  # noqa: E402
 
+Problems = dict[str, list[str]]     # file: one line for each problem
 numbers = (int, float)
 GROUND = {(x, 0, z): "stone" for x in range(4, 9) for z in range(4, 9)}
 
 
-def three(value):
+def three(value: object) -> bool:
     return isinstance(value, tuple) and len(value) == 3 and all(isinstance(part, numbers) for part in value)
 
 
-def yes_or_no(value):
+def yes_or_no(value: object) -> bool:
     return isinstance(value, bool)
 
 
-def put(world, place, block):
+def put(world: dict[tuple[int, int, int], str], place: tuple[int, int, int], block: str) -> bool:
     world.pop(place, None) if block == "air" else world.__setitem__(place, block)
     return True
 
 
 # file: (what it's for, [(function, stand-in, values to try it with, does the answer look right?)])
-MILESTONES = {
+MILESTONES: dict[str, tuple[str, list[tuple]]] = {
     "m1_world": ("world", [
         ("corner_heights", lambda seed, many: [[8] * many for _ in range(many)], (1, 3), lambda a: isinstance(a, list) and len(a) == 3 and len(a[0]) == 3),
         ("height_at", lambda corners, x, z: 8, ([[5, 6], [7, 8]], 3, 4), lambda a: isinstance(a, int)),
@@ -82,11 +84,11 @@ class TooLong(Exception):
     pass
 
 
-def with_a_limit(function, values, seconds=1.0):
+def with_a_limit(function: Callable, values: tuple, seconds: float = 1.0) -> object:
     """Call it, and stop it if it doesn't end by itself."""
     end = time.monotonic() + seconds
 
-    def look(frame, event, arg):
+    def look(frame: FrameType, event: str, arg: object) -> Callable:
         if time.monotonic() > end:
             raise TooLong("it doesn't end. Is there a loop that never stops?")
         return look
@@ -99,7 +101,7 @@ def with_a_limit(function, values, seconds=1.0):
         sys.settrace(before)
 
 
-def load(folder=HERE):
+def load(folder: Path = HERE) -> tuple[SimpleNamespace, Problems]:
     """All functions of the game: yours, or the stand-ins. Returns (functions, {file: list of problems})."""
     mine, problems = SimpleNamespace(), {}
     for file, (_, functions) in MILESTONES.items():
@@ -123,7 +125,7 @@ def load(folder=HERE):
     return mine, problems
 
 
-def what_works(mine, problems):
+def what_works(mine: SimpleNamespace, problems: Problems) -> None:
     """Some functions only make sense together."""
     mine.first_person = bool(mine.direction and mine.cast)
     mine.walks = not problems["m3_move"]
@@ -133,7 +135,7 @@ def what_works(mine, problems):
     mine.saves = not problems["m7_save"]
 
 
-def give_up(mine, problems, error):
+def give_up(mine: SimpleNamespace, problems: Problems, error: BaseException) -> str | None:
     """One of your functions crashed in the middle of the game: from now on, its stand-in plays. Returns a line about it, or None if it wasn't yours."""
     for place in traceback.extract_tb(error.__traceback__):
         file = Path(place.filename).stem
@@ -146,7 +148,7 @@ def give_up(mine, problems, error):
     return None
 
 
-def try_it(name, function, values, fine):
+def try_it(name: str, function: Callable | None, values: tuple, fine: Callable[[object], bool]) -> str | None:
     """None if the function runs, otherwise one line about what's wrong."""
     if function is None:
         return f"{name}: there's no function with this name"
@@ -162,7 +164,7 @@ def try_it(name, function, values, fine):
     return None if fine(answer) else f"{name}: it gave back {str(answer)[:50]}. Look at what the task asks for. (None often means: no return)"
 
 
-def report(problems) -> str:
+def report(problems: Problems) -> str:
     """What's finished, for the terminal."""
     lines = []
     for number, (file, (title, functions)) in enumerate(MILESTONES.items(), start=1):

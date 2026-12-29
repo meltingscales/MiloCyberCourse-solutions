@@ -14,10 +14,24 @@ import sys
 import time
 import traceback
 import zlib
+from collections.abc import Callable
 from pathlib import Path
+from types import ModuleType
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:  # only for the type hints: tkinter itself is imported in _run()
+    import tkinter
 
 HERE = Path(__file__).resolve().parent
 SCALE = 4  # one pixel of the frame is 4 x 4 pixels on the screen
+Color = tuple[int, int, int]    # (red, green, blue)
+Picture = list[list[Color]]     # rows of colors
+# the five functions of a play.py, explained in run(). state is a dictionary
+Make = Callable[[], dict]
+Draw = Callable[[dict], Picture]
+Update = Callable[[dict, set[str], float], None]
+Press = Callable[[dict, str], None]
+Mouse = Callable[[dict, int, int, bool], None]
 
 
 class Stop(Exception):
@@ -25,29 +39,29 @@ class Stop(Exception):
 
 
 # ---------------- pictures as files ----------------
-def to_ppm(frame) -> bytes:
+def to_ppm(frame: Picture) -> bytes:
     """PPM: the simplest format there is, a short text and then the colors. The window reads it."""
     return b"P6 %d %d 255\n" % (len(frame[0]), len(frame)) + b"".join([bytes([part for color in row for part in color]) for row in frame])
 
 
-def to_png(frame, scale: int = 1) -> bytes:
+def to_png(frame: Picture, scale: int = 1) -> bytes:
     lines = []
     for row in frame:
         line = b"\0" + b"".join([bytes(color) * scale for color in row])
         lines.append(line * scale)
 
-    def chunk(name, data):
+    def chunk(name: bytes, data: bytes) -> bytes:
         return struct.pack(">I", len(data)) + name + data + struct.pack(">I", zlib.crc32(name + data))
 
     size = struct.pack(">IIBBBBB", len(frame[0]) * scale, len(frame) * scale, 8, 2, 0, 0, 0)
     return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", size) + chunk(b"IDAT", zlib.compress(b"".join(lines), 9)) + chunk(b"IEND", b"")
 
 
-def save(frame, path, scale: int = SCALE) -> None:
+def save(frame: Picture, path: str | Path, scale: int = SCALE) -> None:
     Path(path).write_bytes(to_png(frame, scale))
 
 
-def load(name):
+def load(name: str | Path) -> Picture:
     """Read a .bmp picture: one from the folder textures/ ("brick.bmp"), or your own, saved by Paint as "24-bit Bitmap"."""
     path = Path(name)
     if not path.is_file():
@@ -76,7 +90,7 @@ def load(name):
 
 
 # ---------------- the functions that you wrote ----------------
-def lesson(name: str):
+def lesson(name: str) -> ModuleType:
     """lesson("L9_textures/textures.py"): your functions from that file, also when a later lesson needs them."""
     path = HERE / name
     spec = importlib.util.spec_from_file_location(path.stem + "_" + path.parent.name, path)
@@ -114,7 +128,7 @@ def explain(error: BaseException) -> str:
 
 
 # ---------------- the window ----------------
-def run(title: str, make, draw, update=None, press=None, mouse=None) -> None:
+def run(title: str, make: Make, draw: Draw, update: Update | None = None, press: Press | None = None, mouse: Mouse | None = None) -> None:
     """Open the window and draw until it's closed.
 
     make()                        -> state: a dictionary with everything that the program has to remember
@@ -132,7 +146,7 @@ def run(title: str, make, draw, update=None, press=None, mouse=None) -> None:
         sys.exit(1)
 
 
-def _run(title, make, draw, update, press, mouse):
+def _run(title: str, make: Make, draw: Draw, update: Update | None, press: Press | None, mouse: Mouse | None) -> None:
     state = make()
     frame = draw(state)
     if "--picture" in sys.argv:
@@ -156,7 +170,8 @@ def _run(title, make, draw, update, press, mouse):
 
 
 class Window:
-    def __init__(self, tk, root, title, state, frame, draw, update, press, mouse):
+    def __init__(self, tk: ModuleType, root: "tkinter.Tk", title: str, state: dict, frame: Picture,
+                 draw: Draw, update: Update | None, press: Press | None, mouse: Mouse | None) -> None:
         self.tk, self.root, self.title, self.state, self.frame = tk, root, title, state, frame
         self.draw, self.update, self.press, self.mouse = draw, update, press, mouse
         self.held, self.leaving = set(), {}
@@ -178,7 +193,7 @@ class Window:
         root.after(1, self.tick)
 
     # a held key: Linux sends "up, down, up, down" for it, so "up" only counts if no "down" follows at once
-    def key_down(self, event):
+    def key_down(self, event: "tkinter.Event") -> None:
         key = event.keysym.lower()
         if key in self.leaving:
             self.root.after_cancel(self.leaving.pop(key))
@@ -192,19 +207,19 @@ class Window:
         elif self.press and fresh:
             self.safely(self.press, self.state, key)
 
-    def key_up(self, event):
+    def key_up(self, event: "tkinter.Event") -> None:
         key = event.keysym.lower()
         self.leaving[key] = self.root.after(20, self.let_go, key)
 
-    def let_go(self, key):
+    def let_go(self, key: str) -> None:
         self.leaving.pop(key, None)
         self.held.discard(key)
 
-    def mouse_at(self, event, first):
+    def mouse_at(self, event: "tkinter.Event", first: bool) -> None:
         if self.mouse:
             self.safely(self.mouse, self.state, event.x // SCALE, event.y // SCALE, first)
 
-    def safely(self, function, *values):
+    def safely(self, function: Callable, *values: object) -> Picture | None:
         """A mistake in a lesson's file closes the window, and run() prints it as one line."""
         try:
             return function(*values)
@@ -213,7 +228,7 @@ class Window:
             self.root.destroy()
             return None
 
-    def tick(self):
+    def tick(self) -> None:
         now = time.perf_counter()
         if self.update:
             self.safely(self.update, self.state, self.held, min(now - self.last, 0.2))
@@ -231,7 +246,7 @@ class Window:
         spent = int((time.perf_counter() - now) * 1000)
         self.root.after(max(1, 33 - spent), self.tick)
 
-    def show(self):
+    def show(self) -> None:
         try:
             self.small.configure(data=to_ppm(self.frame), format="ppm")
         except self.tk.TclError:  # should a Tk not take PPM from memory: PNG is slower, but it works too

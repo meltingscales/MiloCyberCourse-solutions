@@ -17,7 +17,7 @@ WIDTH, HEIGHT, ZOOM = 160, 100, 130
 CENTER, RADIUS = (0, 0, 4), 1.3
 
 
-def make():
+def make() -> dict:
     """Which pixel sees which place of the ball? That never changes, so it's calculated once, and not for each picture."""
     seen = []
     for y in range(HEIGHT):
@@ -25,7 +25,7 @@ def make():
             ray = planet.unit(((x + 0.5 - WIDTH / 2) / ZOOM, (HEIGHT / 2 - y - 0.5) / ZOOM, 1))
             far = planet.hit_ball(ray, CENTER, RADIUS)
             if far is not None:
-                normal = planet.unit([ray[i] * far - CENTER[i] for i in range(3)])
+                normal = planet.unit(tuple(ray[i] * far - CENTER[i] for i in range(3)))
                 seen.append((x, y, normal, planet.to_uv(normal)))
     dice, stars = random.Random(12), []
     for _ in range(70):
@@ -35,7 +35,7 @@ def make():
     return {"seen": seen, "stars": stars, "worlds": worlds, "now": 0, "turned": 0.0, "speed": 0.05, "sun": [-45.0, 25.0]}
 
 
-def draw(state):
+def draw(state: dict) -> canvas.Picture:
     frame = pixels.new_frame(WIDTH, HEIGHT, (4, 5, 14))
     for x, y, color in state["stars"]:
         frame[y][x] = color
@@ -48,7 +48,7 @@ def draw(state):
     return frame
 
 
-def update(state, held, seconds):
+def update(state: dict, held: set[str], seconds: float) -> None:
     state["turned"] = (state["turned"] - state["speed"] * seconds) % 1
     state["sun"][0] += 60 * seconds * (("right" in held) - ("left" in held))
     state["sun"][1] = min(max(state["sun"][1] + 60 * seconds * (("up" in held) - ("down" in held)), -85), 85)
@@ -56,7 +56,7 @@ def update(state, held, seconds):
     state["speed"] = min(max(state["speed"] + 0.1 * faster * seconds, 0), 0.5)
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     if key == "space":
         state["now"] = (state["now"] + 1) % len(state["worlds"])
 

@@ -5,8 +5,14 @@ The world is a dictionary {(x, y, z): name of the block}. What isn't in there is
 """
 import math
 
+Place = tuple[int, int, int]            # (x, y, z): a block, in whole numbers
+World = dict[Place, str]                # which block is where
+Point3D = tuple[float, float, float]    # (x, y, z): a place in space
+Arrow = tuple[float, float, float]      # (x, y, z): how far to go in each of the three directions
+UV = tuple[float, float]                # (u, v): a place in a picture, as in L9
 
-def direction(view, tilt):
+
+def direction(view: float, tilt: float) -> Arrow:
     """In which direction do you look? An arrow of length 1. Both angles are in degrees.
 
     view: 0 looks along x, 90 looks along z. tilt: 0 looks straight ahead, 90 straight up, -90 straight down.
@@ -16,7 +22,7 @@ def direction(view, tilt):
     return math.cos(view) * math.cos(tilt), math.sin(tilt), math.sin(view) * math.cos(tilt)
 
 
-def cast(world, eye, way, far):
+def cast(world: World, eye: Point3D, way: Arrow, far: float) -> tuple[Place, str, float] | None:
     """Fly from the eye in the direction `way`, until you meet a block. Returns (place, side, distance), or None if there's nothing up to `far`.
 
     It's `cast` from L13, with one more kind of line. side is "x", "y" or "z": which kind of line did you cross last?
@@ -48,7 +54,7 @@ def cast(world, eye, way, far):
             return (x, y, z), side, distance
 
 
-def face_uv(point, side):
+def face_uv(point: Point3D, side: str) -> UV:
     """The ray hit a block at this point (x, y, z), on this side. Where in the block's picture is that? Returns (u, v), as in L9 and L14.
 
     On the sides "x" and "z", the picture stands upright: v = 1 - y % 1, because v grows DOWN and y grows up.
@@ -63,7 +69,7 @@ def face_uv(point, side):
     return x % 1, z % 1
 
 
-def light(side, dy):
+def light(side: str, dy: float) -> float:
     """How bright is this side of a block? The sun stands high, so the four walls and the bottom are darker.
 
     side "x": 0.8.   side "z": 0.65.   side "y": 1.0 if you see the top (you look down, dy is below 0), 0.5 if you see the bottom.
@@ -76,7 +82,7 @@ def light(side, dy):
 
 
 # ---------------- given ----------------
-def to_next_line(position, direction):
+def to_next_line(position: float, direction: float) -> float:
     """GIVEN, from L13: how far until the next whole number, if the position changes by `direction` per 1 of flying? Never: math.inf."""
     if direction == 0:
         return math.inf

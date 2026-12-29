@@ -5,8 +5,11 @@ frame[y][x] is the pixel in column x of row y. (0, 0) is the top left corner, an
 """
 import struct
 
+Color = tuple[int, int, int]    # (red, green, blue)
+Picture = list[list[Color]]     # rows of colors
 
-def new_frame(width, height, color):
+
+def new_frame(width: int, height: int, color: Color) -> Picture:
     """A new picture: `height` rows with `width` pixels each, all of them in this color.
 
     new_frame(3, 2, (0, 0, 0)) gives 2 rows with 3 black pixels.
@@ -21,13 +24,13 @@ def new_frame(width, height, color):
     return frame
 
 
-def set_pixel(frame, x, y, color):
+def set_pixel(frame: Picture, x: int, y: int, color: Color) -> None:
     """Give the pixel in column x of row y this color. Outside of the picture: do nothing, and don't crash."""
     if 0 <= y < len(frame) and 0 <= x < len(frame[0]):
         frame[y][x] = color
 
 
-def draw_line(frame, x0, y0, x1, y1, color):
+def draw_line(frame: Picture, x0: int, y0: int, x1: int, y1: int, color: Color) -> None:
     """Draw a straight line from (x0, y0) to (x1, y1), both ends included. All four are whole numbers.
 
     The number of steps is the longer way: how far in x, or how far in y (without the sign).
@@ -44,7 +47,7 @@ def draw_line(frame, x0, y0, x1, y1, color):
         set_pixel(frame, x, y, color)
 
 
-def bmp_pixels(frame):
+def bmp_pixels(frame: Picture) -> bytes:
     """The pixels as a BMP file wants them. Returns bytes.
 
     * the BOTTOM row of the picture comes first, the top row last
@@ -63,7 +66,7 @@ def bmp_pixels(frame):
 
 
 # ---------------- given ----------------
-def bmp_header(width, height, size):
+def bmp_header(width: int, height: int, size: int) -> bytes:
     """GIVEN. The 54 bytes at the start of a BMP file. The page explains them. size: how many bytes of pixels follow."""
     return (b"BM"
             + struct.pack("<I", 54 + size)              # how big is the whole file?
@@ -75,7 +78,7 @@ def bmp_header(width, height, size):
             + struct.pack("<IIiiII", 0, size, 2835, 2835, 0, 0))  # not packed; how big would it be on paper? no color table
 
 
-def save_bmp(frame, name):
+def save_bmp(frame: Picture, name: str) -> None:
     """GIVEN. Write the picture into a file that Windows can open."""
     pixels = bmp_pixels(frame)
     with open(name, "wb") as file:                      # "wb": write bytes, not text
