@@ -9,6 +9,7 @@ that's fine for practice, and never for anything else. You don't have to read th
 import socket
 import ssl
 import threading
+from collections.abc import Callable
 from pathlib import Path
 
 CERTS = Path(__file__).resolve().parent / "certs"
@@ -24,16 +25,16 @@ SITES = {   # the name that you visit: the certificate that the website shows
 }
 
 
-def _listen():
+def _listen() -> tuple[socket.socket, int]:
     server = socket.create_server(("127.0.0.1", 0))      # port 0: the computer picks a free one
     return server, server.getsockname()[1]
 
 
-def _in_background(work, *args):
+def _in_background(work: Callable[..., None], *args: object) -> None:
     threading.Thread(target=work, args=args, daemon=True).start()
 
 
-def _answer(line, name, context):
+def _answer(line: socket.socket, name: str, context: ssl.SSLContext | None) -> None:
     """One visitor: do the handshake (if there's a context), read the question, and answer it."""
     try:
         line.settimeout(10)
@@ -48,13 +49,13 @@ def _answer(line, name, context):
         line.close()
 
 
-def _serve(server, name, context):
+def _serve(server: socket.socket, name: str, context: ssl.SSLContext | None) -> None:
     while True:
         line, _ = server.accept()
         _in_background(_answer, line, name, context)
 
 
-def start_site(name, certificate=None):
+def start_site(name: str, certificate: str | None = None) -> int:
     """Start one website, and give back its port. Without a certificate it speaks plain text, without TLS."""
     context = None
     if certificate:
@@ -65,7 +66,7 @@ def start_site(name, certificate=None):
     return port
 
 
-def start_sites():
+def start_sites() -> dict[str, int]:
     """Start all five websites. Gives back a dictionary: name -> port."""
     ports = {}
     for name, certificate in SITES.items():
@@ -73,7 +74,7 @@ def start_sites():
     return ports
 
 
-def _copy(source, target, seen):
+def _copy(source: socket.socket, target: socket.socket, seen: bytearray) -> None:
     try:
         while data := source.recv(4096):
             seen.extend(data)
@@ -83,12 +84,12 @@ def _copy(source, target, seen):
         pass
 
 
-def start_listener(port):
+def start_listener(port: int) -> tuple[int, bytearray]:
     """Somebody on the way: passes everything on to `port`, and keeps a copy. Gives back their own port, and the copy (it grows)."""
     server, own_port = _listen()
     seen = bytearray()
 
-    def work():
+    def work() -> None:
         while True:
             visitor, _ = server.accept()
             site = socket.create_connection(("127.0.0.1", port), timeout=10)

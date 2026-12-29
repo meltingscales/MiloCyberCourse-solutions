@@ -1,5 +1,5 @@
 """Demo for D4: who may see this loan? Start it in the folder trackD-webSecurity:  py web_lab.py D4 demo"""
-from web_lab import error, log_in
+from web_lab import Answer, Request, error, log_in
 
 LOANS = {
     "11": {"reader": "ada", "book": "Birds of Europe"},
@@ -8,7 +8,7 @@ LOANS = {
 }
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     if name is None:
         return '<h1>Library</h1>\n<form method="post" action="/login"><button>Log in as kim</button></form>\n'
@@ -18,11 +18,11 @@ def home(request):
 """
 
 
-def login(request):
+def login(request: Request) -> Answer:
     return log_in("kim")
 
 
-def loan(request):
+def loan(request: Request) -> str | Answer:
     """Forgetful: it asks who you are, but not whether the loan is yours."""
     if request["session"].get("user") is None:
         return error(401, "Log in first")
@@ -32,7 +32,7 @@ def loan(request):
     return f"<h1>{found['book']}</h1>\n<p>Lent to {found['reader']}</p>\n"
 
 
-def loan2(request):
+def loan2(request: Request) -> str | Answer:
     """Careful: one more question."""
     name = request["session"].get("user")
     if name is None:

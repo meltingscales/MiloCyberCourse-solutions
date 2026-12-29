@@ -4,7 +4,7 @@ Start it in the folder trackD-webSecurity:  py web_lab.py D9 vulnerable
 """
 import html
 
-from web_lab import error, log_in
+from web_lab import Answer, Request, error, log_in
 
 ADMIN_CODE = "winter-2291"      # opens the page of the treasurer
 NEWS = {"1": "The boat has a new motor", "2": "Summer party on 4 July"}
@@ -12,17 +12,17 @@ PASSWORDS = {}                  # name -> password
 LOG = []                        # the lines of the log. A real app writes them to a file
 
 
-def write_log(line):
+def write_log(line: str) -> None:
     print("LOG:", line)
     LOG.append(line)
 
 
-def on_error(request, details):
+def on_error(request: Request, details: str) -> Answer:
     """The app calls this after a crash. details has the whole error message, with the lines of the program."""
     return error(500, f"Error in {request['path']}. Settings: ADMIN_CODE={ADMIN_CODE}\n{details}")
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     page = "<h1>Boat club</h1>\n"
     if name is not None:
@@ -34,18 +34,18 @@ def home(request):
 """
 
 
-def news(request):
+def news(request: Request) -> str:
     number = int(request["query"].get("number", "1"))
     return f"<h1>News</h1>\n<p>{NEWS[str(number)]}</p>\n"
 
 
-def treasurer(request):
+def treasurer(request: Request) -> str | Answer:
     if request["form"].get("code") != ADMIN_CODE:
         return error(403, "Wrong code")
     return "<h1>Treasurer</h1>\n<p>In the cash box: 312 euros</p>\n"
 
 
-def register(request):
+def register(request: Request) -> Answer:
     name, password = request["form"].get("name", ""), request["form"].get("password", "")
     if name == "" or name in PASSWORDS or len(password) < 8:
         return error(400, "Take another name, and a password with 8 characters or more")
@@ -54,7 +54,7 @@ def register(request):
     return log_in(name)
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name, password = request["form"].get("name", ""), request["form"].get("password", "")
     if name not in PASSWORDS or PASSWORDS[name] != password:
         write_log(f"login failed: {name!r} with password {password!r}")

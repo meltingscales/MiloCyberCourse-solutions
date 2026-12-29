@@ -2,7 +2,7 @@
 
 Start it in the folder trackD-webSecurity:  py web_lab.py D4 vulnerable      Your account: kim, password tulip-7
 """
-from web_lab import answer, error, log_in, log_out, redirect
+from web_lab import Answer, Request, answer, error, log_in, log_out, redirect
 
 USERS = {
     "vera": {"password": "9-owls-on-a-roof", "role": "manager"},
@@ -18,7 +18,7 @@ PAYSLIPS = {
 }
 
 
-def home(request):
+def home(request: Request) -> str:
     name = request["session"].get("user")
     if name is None:
         return """<h1>Payslips</h1>
@@ -38,14 +38,14 @@ def home(request):
     return page + '<form method="post" action="/logout"><button>Log out</button></form>\n'
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name = request["form"].get("name", "")
     if name not in USERS or USERS[name]["password"] != request["form"].get("password", ""):
         return error(401, "Wrong name or password")
     return log_in(name)
 
 
-def payslip(request):
+def payslip(request: Request) -> str | Answer:
     """One payslip."""
     if request["session"].get("user") is None:
         return error(401, "Log in first")
@@ -55,7 +55,7 @@ def payslip(request):
     return f"<h1>{slip['month']}</h1>\n<p>{slip['owner']}: {slip['pay']} euros</p>\n"
 
 
-def all_payslips(request):
+def all_payslips(request: Request) -> str:
     """Every payslip. Only managers get a link to this page, so nobody else knows it."""
     page = "<h1>All payslips</h1>\n"
     for number in PAYSLIPS:
@@ -68,7 +68,7 @@ def all_payslips(request):
     return page
 
 
-def delete(request):
+def delete(request: Request) -> Answer:
     """Delete a payslip that was a mistake."""
     if request["session"].get("user") is None:
         return error(401, "Log in first")
@@ -79,7 +79,7 @@ def delete(request):
     return redirect("/all-payslips")
 
 
-def robots(request):
+def robots(request: Request) -> Answer:
     """Search engines read this file first. It asks them to stay away from some pages."""
     return answer("User-agent: *\nDisallow: /all-payslips\n", headers={"Content-Type": "text/plain"})
 

@@ -5,7 +5,7 @@ The grader calls them with other values too.
 """
 
 
-def xor_bytes(a, b):
+def xor_bytes(a: bytes, b: bytes) -> bytes:
     """a and b are bytes with the same length. Give back the bytes that you get from a XOR b.
 
         xor_bytes(b"cat", b"dog")   ->  the bytes 7, 14, 19     (in hex: 070e13)
@@ -17,7 +17,7 @@ def xor_bytes(a, b):
     return bytes(result)
 
 
-def repeat_key(data, key):
+def repeat_key(data: bytes, key: bytes) -> bytes:
     """XOR data with a key that starts again when it's used up. key has at least one byte.
 
         repeat_key(b"HELLO", b"ab")  ->  the bytes 41, 39, 45, 46, 46     (in hex: 29272d2e2e)
@@ -28,7 +28,7 @@ def repeat_key(data, key):
     return bytes(result)
 
 
-def find_key(encrypted, known_start, key_length):
+def find_key(encrypted: bytes, known_start: bytes, key_length: int) -> bytes:
     """You know how the message starts, and how long the key is. Give back the key.
 
     known_start has at least key_length bytes.
@@ -38,7 +38,7 @@ def find_key(encrypted, known_start, key_length):
     return xor_bytes(encrypted[:key_length], known_start[:key_length])
 
 
-def main():
+def main() -> None:
     print(xor_bytes(b"cat", b"dog").hex())
     print(repeat_key(b"HELLO", b"ab").hex())
     with open("letter.hex", encoding="utf-8") as file:

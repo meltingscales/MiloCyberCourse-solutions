@@ -1,12 +1,12 @@
 """Demo for D6: a guest book that shows every message twice. Start it in the folder trackD-webSecurity:  py web_lab.py D6 demo"""
 import html
 
-from web_lab import redirect
+from web_lab import Answer, Request, redirect
 
 MESSAGES = ["What a nice town!"]
 
 
-def home(request):
+def home(request: Request) -> str:
     page = """<h1>Guest book</h1>
 <form method="post" action="/sign"><p>Message: <input name="message" size="60"> <button>Sign</button></p></form>
 <h2>Without escaping</h2>
@@ -19,7 +19,7 @@ def home(request):
     return page
 
 
-def sign(request):
+def sign(request: Request) -> Answer:
     MESSAGES.append(request["form"].get("message", ""))
     return redirect("/")
 

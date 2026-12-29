@@ -15,7 +15,7 @@ import html
 import secrets
 from pathlib import Path
 
-from web_lab import answer, error, log_in, log_out, open_database, query, redirect
+from web_lab import Answer, Request, answer, error, log_in, log_out, open_database, query, redirect
 
 MANUALS = Path(__file__).resolve().parent / "shop_files" / "manuals"
 USERS = {
@@ -28,27 +28,27 @@ CREATE TABLE products (id INTEGER, name TEXT, price INTEGER, hidden INTEGER);
 INSERT INTO products VALUES (1, 'Bell', 8, 0), (2, 'Lock', 25, 0), (3, 'Light for the front', 19, 0), (4, 'Light for the back', 15, 0),
                             (5, 'Electric bike, comes in March', 1200, 1);
 """)
-ORDERS = {
+ORDERS: dict[str, dict] = {
     "501": {"customer": "ada", "product": "Lock", "total": 25, "address": "Mill Lane 4", "state": "paid"},
     "502": {"customer": "kim", "product": "Bell", "total": 8, "address": "Station Road 11", "state": "paid"},
 }
 REVIEWS = [{"product": "1", "name": "ada", "text": "Loud and clear."}]
 
 
-def page(body):
+def page(body: str) -> Answer:
     return answer(body, headers={"Content-Security-Policy": "default-src 'self'"})
 
 
-def user_of(request):
+def user_of(request: Request) -> str | None:
     """The name of the visitor who is logged in, or None."""
     return request["session"].get("user")
 
 
-def is_staff(name):
+def is_staff(name: str | None) -> bool:
     return name in USERS and USERS[name]["role"] == "staff"
 
 
-def hidden_token(request):
+def hidden_token(request: Request) -> str:
     """The hidden field with this session's token, for a form. Nobody needs one before they log in."""
     if user_of(request) is None:
         return ""
@@ -57,12 +57,12 @@ def hidden_token(request):
     return f'<input type="hidden" name="token" value="{request["session"]["token"]}">'
 
 
-def right_token(request):
+def right_token(request: Request) -> bool:
     token = request["session"].get("token")
     return token is not None and request["form"].get("token") == token
 
 
-def product_list(rows):
+def product_list(rows: list[dict]) -> str:
     body = "<ul>\n"
     for row in rows:
         body += f'<li><a href="/product?id={row["id"]}">{row["name"]}</a>, {row["price"]} euros</li>\n'
@@ -71,7 +71,7 @@ def product_list(rows):
 
 # ---------- the pages
 
-def home(request):
+def home(request: Request) -> Answer:
     name = user_of(request)
     body = "<h1>Bicycle parts</h1>\n"
     if name is None:
@@ -86,7 +86,7 @@ def home(request):
     return page(body + product_list(query(DB, "SELECT id, name, price FROM products WHERE hidden = 0 ORDER BY id")))
 
 
-def login_form(request):
+def login_form(request: Request) -> Answer:
     return page("""<h1>Log in</h1>
 <form method="post" action="/login">
 <p>Name: <input name="name"> Password: <input name="password" type="password"> <button>Log in</button></p>
@@ -94,20 +94,20 @@ def login_form(request):
 """)
 
 
-def login(request):
+def login(request: Request) -> Answer:
     name = request["form"].get("name", "")
     if name not in USERS or USERS[name]["password"] != request["form"].get("password", ""):
         return error(401, "Wrong name or password")
     return log_in(name, cookie="session", flags="HttpOnly; SameSite=Lax")
 
 
-def search(request):
+def search(request: Request) -> Answer:
     text = request["query"].get("text", "")
     rows = query(DB, "SELECT id, name, price FROM products WHERE hidden = 0 AND name LIKE ? ORDER BY id", ["%" + text + "%"])
     return page(f"<h1>{len(rows)} found for {html.escape(text)}</h1>\n" + product_list(rows))
 
 
-def product(request):
+def product(request: Request) -> Answer:
     number = request["query"].get("id", "")
     rows = query(DB, "SELECT id, name, price FROM products WHERE hidden = 0 AND id = ?", [number])
     if rows == []:
@@ -132,7 +132,7 @@ Address: <input name="address"> <button>Buy</button></p>
 """)
 
 
-def write_review(request):
+def write_review(request: Request) -> Answer:
     name = user_of(request)
     if name is None:
         return error(401, "Log in first")
@@ -145,7 +145,7 @@ def write_review(request):
     return redirect(f"/product?id={number}")
 
 
-def buy(request):
+def buy(request: Request) -> Answer:
     name = user_of(request)
     if name is None:
         return error(401, "Log in first")
@@ -160,7 +160,7 @@ def buy(request):
     return redirect(f"/order?id={number}")
 
 
-def order(request):
+def order(request: Request) -> Answer:
     name = user_of(request)
     if name is None:
         return error(401, "Log in first")
@@ -176,7 +176,7 @@ def order(request):
 """)
 
 
-def cancel(request):
+def cancel(request: Request) -> Answer:
     name = user_of(request)
     if name is None:
         return error(401, "Log in first")
@@ -191,14 +191,14 @@ def cancel(request):
     return redirect("/")
 
 
-def manual(request):
+def manual(request: Request) -> Answer:
     path = (MANUALS / request["query"].get("file", "")).resolve()
     if not path.is_relative_to(MANUALS) or not path.is_file():
         return error(404, "No such manual")
     return answer(path.read_text(encoding="utf-8"), headers={"Content-Type": "text/plain; charset=utf-8"})
 
 
-def staff(request):
+def staff(request: Request) -> Answer:
     """All orders, for the people of the shop."""
     if user_of(request) is None:
         return error(401, "Log in first")

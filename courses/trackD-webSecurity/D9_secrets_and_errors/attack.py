@@ -2,6 +2,8 @@
 
 Try it:  py web_lab.py D9 attack
 """
+from web_lab import Browser
+
 # 1. The address /news?number=1 works. Which number makes the app crash?
 NUMBER = "abc"
 
@@ -9,6 +11,6 @@ NUMBER = "abc"
 CODE = "winter-2291"
 
 
-def run(browser):
+def run(browser: Browser) -> None:
     print(browser.get("/news", number=NUMBER)["text"])
     print(browser.post("/treasurer", code=CODE)["text"])

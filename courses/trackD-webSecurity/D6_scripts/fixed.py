@@ -9,7 +9,7 @@ Try it:  py web_lab.py D6 fixed      And your attack on it:  py web_lab.py D6 at
 """
 import html
 
-from web_lab import answer, redirect
+from web_lab import Answer, Request, answer, redirect
 
 ITEMS = [
     {"name": "Ada", "text": "Found: a blue umbrella, at the bus stop"},
@@ -17,19 +17,19 @@ ITEMS = [
 ]
 
 
-def page(body):
+def page(body: str) -> Answer:
     """Every page of this app goes through here."""
     return answer(body, headers={"Content-Security-Policy": "default-src 'self'"})
 
 
-def show_items(items):
+def show_items(items: list[dict[str, str]]) -> str:
     body = "<ul>\n"
     for item in items:
         body += f"<li><b>{html.escape(item['name'])}</b>: {html.escape(item['text'])}</li>\n"
     return body + "</ul>\n"
 
 
-def home(request):
+def home(request: Request) -> Answer:
     body = """<h1>Lost and found</h1>
 <form action="/search"><p><input name="q"> <button>Search</button></p></form>
 """
@@ -40,12 +40,12 @@ def home(request):
 """)
 
 
-def add(request):
+def add(request: Request) -> Answer:
     ITEMS.append({"name": request["form"].get("name", ""), "text": request["form"].get("text", "")})
     return redirect("/")
 
 
-def search(request):
+def search(request: Request) -> Answer:
     """The search box still has the word in it that you looked for."""
     q = request["query"].get("q", "")
     found = []

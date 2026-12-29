@@ -15,14 +15,14 @@ _KEY = secrets.token_bytes(16)
 SEAL_KEY = b"for the exercise only: a seal key"
 
 
-def make_card(name):
-    """A card for a guest. name is a string."""
+def make_card(name: str) -> bytes:
+    """A card for a guest."""
     text = f"level=guest;name={name};"
     start = secrets.token_bytes(16)
     return start + cbc_encrypt(text.encode("utf-8"), _KEY, start)
 
 
-def level_on(card):
+def level_on(card: bytes) -> str:
     """What the door sees: the word between   level=   and the first   ;   of the card."""
     text = cbc_decrypt(card[16:], _KEY, card[:16])
     first = text.split(b";")[0]

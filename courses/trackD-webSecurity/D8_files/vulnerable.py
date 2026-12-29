@@ -8,7 +8,7 @@ import html
 import shutil
 from pathlib import Path
 
-from web_lab import answer, error, new_folder
+from web_lab import Answer, Request, answer, error, new_folder
 
 SITE = new_folder()
 shutil.copytree(Path(__file__).resolve().parent / "site", SITE, dirs_exist_ok=True)
@@ -17,7 +17,7 @@ UPLOADS = SITE / "uploads"          # the pictures that people send
 UPLOADS.mkdir()
 
 
-def home(request):
+def home(request: Request) -> str:
     welcome = (HANDBOOK / "welcome.txt").read_text(encoding="utf-8")
     return f"""<h1>Handbook</h1>
 <pre>{html.escape(welcome)}</pre>
@@ -31,7 +31,7 @@ def home(request):
 """
 
 
-def page(request):
+def page(request: Request) -> Answer:
     """One file of the handbook, as plain text."""
     path = HANDBOOK / request["query"].get("name", "")
     if not path.is_file():
@@ -39,7 +39,7 @@ def page(request):
     return answer(path.read_text(encoding="utf-8"), headers={"Content-Type": "text/plain; charset=utf-8"})
 
 
-def upload(request):
+def upload(request: Request) -> str:
     """Save the picture that somebody sends. content is bytes: the raw data of the file."""
     photo = request["files"].get("photo", {"name": "", "content": b""})
     name, content = photo["name"], photo["content"]

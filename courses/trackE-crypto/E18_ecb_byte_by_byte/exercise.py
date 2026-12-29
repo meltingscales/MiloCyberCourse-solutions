@@ -5,10 +5,12 @@ You choose the name, and you see the result. That's enough.
 
 Three functions. Run the file to try them:  py exercise.py
 """
+from collections.abc import Callable
+
 from badge import make_badge
 
 
-def filler(known):
+def filler(known: bytes) -> bytes:
     """known are the bytes of the secret that you've already found. Give back as many letters A (as bytes) as you need, so that
     filler + known + one more byte exactly fill up blocks of 16.
 
@@ -20,7 +22,7 @@ def filler(known):
     return b"A" * (15 - len(known) % 16)
 
 
-def next_byte(make_badge, known):
+def next_byte(make_badge: Callable[[bytes], bytes], known: bytes) -> bytes:
     """Find the byte of the secret that comes after known. Give it back as bytes with one byte, like b"x".
 
     Only try the readable ones: the numbers from 32 to 126. If none of them fits, give back b"".
@@ -35,7 +37,7 @@ def next_byte(make_badge, known):
     return b""
 
 
-def find_secret(make_badge):
+def find_secret(make_badge: Callable[[bytes], bytes]) -> bytes:
     """Find the whole secret, one byte after the other, until next_byte finds nothing more."""
     known = b""
     while True:
@@ -45,7 +47,7 @@ def find_secret(make_badge):
         known += found
 
 
-def main():
+def main() -> None:
     print(filler(b"abc"))
     print("the first byte:", next_byte(make_badge, b""))
     print("the secret:", find_secret(make_badge))

@@ -21,7 +21,7 @@ from aes_block import decrypt_block, encrypt_block  # noqa: E402
 COMMON = b" etaoinshrdlu"
 
 
-def xor(data, key):
+def xor(data: bytes, key: bytes) -> bytes:
     """E13: XOR each byte of data with a byte of the key. A key that's too short starts again."""
     result = []
     for i in range(len(data)):
@@ -29,7 +29,7 @@ def xor(data, key):
     return bytes(result)
 
 
-def score(data):
+def score(data: bytes) -> int:
     """E14: how much does it look like English?"""
     points = 0
     for byte in data:
@@ -40,7 +40,7 @@ def score(data):
     return points
 
 
-def break_one_byte(data):
+def break_one_byte(data: bytes) -> tuple[int, bytes]:
     """E14: try all 256 keys. Gives back the best key (a number), and the text (bytes)."""
     best_key = 0
     best_score = score(data)
@@ -51,7 +51,7 @@ def break_one_byte(data):
     return best_key, xor(data, bytes([best_key]))
 
 
-def blocks(data):
+def blocks(data: bytes) -> list[bytes]:
     """E16: cut data into pieces of 16 bytes."""
     pieces = []
     for start in range(0, len(data), 16):
@@ -59,7 +59,7 @@ def blocks(data):
     return pieces
 
 
-def ecb_encrypt(data, key):
+def ecb_encrypt(data: bytes, key: bytes) -> bytes:
     """E16: every block by itself. The length of data must be a multiple of 16."""
     result = b""
     for block in blocks(data):
@@ -67,7 +67,7 @@ def ecb_encrypt(data, key):
     return result
 
 
-def ecb_decrypt(data, key):
+def ecb_decrypt(data: bytes, key: bytes) -> bytes:
     """E16: every block by itself, backwards."""
     result = b""
     for block in blocks(data):
@@ -75,13 +75,13 @@ def ecb_decrypt(data, key):
     return result
 
 
-def pad(data):
+def pad(data: bytes) -> bytes:
     """E17: fill up the last block. Each new byte says how many were added."""
     missing = 16 - len(data) % 16
     return data + bytes([missing]) * missing
 
 
-def unpad(data):
+def unpad(data: bytes) -> bytes:
     """E17: take the padding away. ValueError if it's wrong."""
     if len(data) == 0 or len(data) % 16 != 0:
         raise ValueError("the length isn't a multiple of 16")
@@ -91,7 +91,7 @@ def unpad(data):
     return data[:-count]
 
 
-def cbc_encrypt(data, key, start):
+def cbc_encrypt(data: bytes, key: bytes, start: bytes) -> bytes:
     """E17: XOR each block with the encrypted block before it, then encrypt it. Uses pad."""
     before = start
     result = b""
@@ -101,7 +101,7 @@ def cbc_encrypt(data, key, start):
     return result
 
 
-def cbc_decrypt(data, key, start):
+def cbc_decrypt(data: bytes, key: bytes, start: bytes) -> bytes:
     """E17: the way back. Uses unpad."""
     before = start
     result = b""

@@ -16,6 +16,6 @@ _KEY = secrets.token_bytes(16)
 _CODE = base64.b64decode("TElHSFRIT1VTRS00LWNyYXRlcy1vZi10ZWE=")
 
 
-def make_badge(name):
-    """name is bytes. Give back AES-ECB(name + secret code)."""
+def make_badge(name: bytes) -> bytes:
+    """Give back AES-ECB(name + secret code)."""
     return ecb_encrypt(pad(name + _CODE), _KEY)

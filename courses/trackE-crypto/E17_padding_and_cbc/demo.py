@@ -16,7 +16,7 @@ print(len(text), "bytes, so we add", missing)
 print(padded[-16:])
 
 
-def cbc_encrypt(data, start):
+def cbc_encrypt(data: bytes, start: bytes) -> bytes:
     before = start
     result = b""
     for place in range(0, len(data), 16):

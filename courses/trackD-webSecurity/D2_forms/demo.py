@@ -1,10 +1,10 @@
 """Demo for D2: book a parking place. Start it in the folder trackD-webSecurity:  py web_lab.py D2 demo --show"""
-from web_lab import error
+from web_lab import Answer, Request, error
 
 PLACES = {"roof": 4, "cellar": 9}   # the place, and its price for a day
 
 
-def home(request):
+def home(request: Request) -> str:
     return """<h1>Parking</h1>
 <form method="post" action="/book">
 <input type="hidden" name="place" value="roof">
@@ -14,7 +14,7 @@ def home(request):
 """
 
 
-def book(request):
+def book(request: Request) -> str | Answer:
     place = request["form"].get("place", "")
     if place not in PLACES:
         return error(400, "We don't have that place")

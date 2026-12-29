@@ -6,12 +6,12 @@
 
 Start it in the folder trackD-webSecurity:  py web_lab.py D1 app      Then open http://localhost:8080
 """
-from web_lab import error
+from web_lab import Answer, Request, error
 
 ROOMS = {"lab": 12, "attic": 4, "hall": 80, "library": 12}
 
 
-def room_list(names):
+def room_list(names: list[str]) -> str:
     """Give back a list in HTML, with a link for each name. For ["lab", "attic"]:
 
     <ul>
@@ -25,16 +25,16 @@ def room_list(names):
     return page + "</ul>\n"
 
 
-def home(request):
+def home(request: Request) -> str:
     """The page /: the heading, and the list of all rooms.
 
     <h1>Meeting rooms</h1>
     <ul> ... </ul>
     """
-    return "<h1>Meeting rooms</h1>\n" + room_list(ROOMS)
+    return "<h1>Meeting rooms</h1>\n" + room_list(list(ROOMS))
 
 
-def room(request):
+def room(request: Request) -> str | Answer:
     """The page /room?name=lab
 
     <h1>lab</h1>
@@ -48,7 +48,7 @@ def room(request):
     return f"<h1>{name}</h1>\n<p>Seats: {ROOMS[name]}</p>\n"
 
 
-def free(request):
+def free(request: Request) -> str | Answer:
     """The page /free?seats=10
 
     <h1>Rooms with 10 seats or more</h1>

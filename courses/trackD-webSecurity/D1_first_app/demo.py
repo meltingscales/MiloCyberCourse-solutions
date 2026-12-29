@@ -1,5 +1,5 @@
 """Demo for D1: a notice board with two pages. Start it in the folder trackD-webSecurity:  py web_lab.py D1 demo"""
-from web_lab import error
+from web_lab import Answer, Request, error
 
 NOTICES = {
     "lift": "The lift is broken until Friday.",
@@ -8,7 +8,7 @@ NOTICES = {
 }
 
 
-def home(request):
+def home(request: Request) -> str:
     """The page /"""
     page = "<h1>Notice board</h1>\n<ul>\n"
     for about in NOTICES:
@@ -16,7 +16,7 @@ def home(request):
     return page + "</ul>\n"
 
 
-def notice(request):
+def notice(request: Request) -> str | Answer:
     """The page /notice?about=lift"""
     about = request["query"].get("about", "")
     if about not in NOTICES:
