@@ -1,0 +1,34 @@
+# 5a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      print("Gate", 7, "closed")
+#hint q1: The idea, part 3: what does a comma put between two things?
+q1: Gate 7 closed
+
+# q2. What does this print?
+#      print("2 * 3")
+#hint q2: The idea, part 2: does Python think about what's between the quotes?
+q2: 2 * 3
+
+# q3. What does this print? (2 lines. Write them behind each other, with a space in between)
+#      print("Monday")
+#      # print("Tuesday")
+#      print("Friday")
+#hint q3: The idea, part 4: what does a # do with the rest of its line?
+q3: Monday Friday | Monday, Friday
+
+# q4. Which line works?
+#    a) print(Good morning)   b) print("Good morning')   c) print('Good morning')
+#hint q4: The idea, part 2: a text needs quotes, and both ends have to be the same.
+q4: c
+
+# q5. What is a comment good for?
+#    a) it appears on the screen in another color   b) it explains the code to people   c) it makes the program faster
+#hint q5: The idea, part 4: who is it for?
+q5: b
+
+# q6. You want an empty line between two texts. Which instruction do you write there?
+#hint q6: The idea, part 3: the same instruction as always, with nothing in it.
+q6: print() | print("") | print | print(" ")

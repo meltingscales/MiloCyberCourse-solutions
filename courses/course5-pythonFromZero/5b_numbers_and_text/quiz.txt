@@ -1,0 +1,31 @@
+# 5b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      print("10" + "5")
+#hint q1: The idea, part 1: are these numbers or texts?
+q1: 105
+
+# q2. What does this print?
+#      print(9 / 3)
+#hint q2: The idea, part 3: what kind of number does / always give?
+q2: 3.0
+
+# q3. What does this print?
+#      print(len("a b c"))
+#hint q3: The idea, part 2: what does len count? Everything between the quotes.
+q3: 5
+
+# q4. Which type does the value   0.5   have? (int / float / str)
+#hint q4: The idea, part 1: the table. Look at the point.
+q4: float
+
+# q5. What does Python do with   "7" + 1   ?
+#    a) it gives 8   b) it gives 71   c) it stops with an error
+#hint q5: The idea, part 1: does Python guess what you want?
+q5: c
+
+# q6. You see   >>>   and want to go back to PowerShell. What do you type?
+#hint q6: The idea, part 4: the last lines.
+q6: exit() | exit | quit() | quit | ctrl+z | ctrl+d

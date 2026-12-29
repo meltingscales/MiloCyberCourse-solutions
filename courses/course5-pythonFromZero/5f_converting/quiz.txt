@@ -1,0 +1,32 @@
+# 5f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      print(int("30") + 11)
+#hint q1: The idea, part 1: what does int make of the text?
+q1: 41
+
+# q2. What does this print?
+#      a = "6"
+#      print(a + a, int(a) * 2)
+#hint q2: The idea, part 1: the first half is about texts, and the second one about numbers.
+q2: 66 12
+
+# q3. What does   int("4.5")   do?
+#    a) it gives 4   b) it gives 4.5   c) it stops with a ValueError
+#hint q3: The idea, part 3: is this a whole number?
+q3: c
+
+# q4. price = float(input("Price? "))   What does Python do first? (float / input)
+#hint q4: The idea, part 2: from the inside out.
+q4: input
+
+# q5. You wrote   age = int(input("Age? ")   and Python says "SyntaxError". What's missing?
+#    a) a quote   b) a closing bracket   c) a colon
+#hint q5: The idea, part 2: count what opens, and what closes.
+q5: b
+
+# q6. You ask how many people work in an office. Which one fits? (int / float)
+#hint q6: The idea, part 1: do you count, or do you measure?
+q6: int

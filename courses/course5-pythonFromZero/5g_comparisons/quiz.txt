@@ -1,0 +1,35 @@
+# 5g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      x = 8
+#      print(x > 8, x >= 8)
+#hint q1: The idea, part 2: the border itself.
+q1: False True
+
+# q2. What does this print?
+#      print("Admin" == "admin")
+#hint q2: The idea, part 4: do capitals count?
+q2: False
+
+# q3. What does this print?
+#      ready = 3 + 3 == 6
+#      print(ready)
+#hint q3: The idea, part 3: first the question is answered, and then the answer is stored.
+q3: True
+
+# q4. Which line STORES the value 5 under the name n?
+#    a) n == 5   b) n = 5   c) n >= 5
+#hint q4: The idea, part 1: the sentence below the table.
+q4: b
+
+# q5. A name may have 20 characters or fewer. Which question fits?
+#    a) len(name) < 20   b) len(name) <= 20   c) len(name) >= 20
+#hint q5: The idea, part 2: does 20 itself count?
+q5: b
+
+# q6. Why is   "9" > "18"   True?
+#    a) 9 is bigger than 18   b) both are texts, and the first character decides   c) it's a bug in Python
+#hint q6: The idea, part 4: the last trap.
+q6: b

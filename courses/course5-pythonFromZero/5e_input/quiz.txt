@@ -1,0 +1,28 @@
+# 5e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Somebody types   4   and presses Enter. What does the last line on the screen say?
+#      n = input("Number? ")
+#      print(n * 3)
+#hint q1: The idea, part 2: is n a number or a text?
+q1: 444
+
+# q2. What does this print?
+#      print("  Main Door ".strip().upper())
+#hint q2: The idea, part 3: from left to right. First the spaces, then the letters.
+q2: MAIN DOOR
+
+# q3. name   is   "  Kim"   with two spaces. There's a line   name.strip()   and nothing else. What is in name afterwards?
+#    a) "Kim"   b) still "  Kim"   c) nothing
+#hint q3: The idea, part 3: the method gives you a new text. Did anybody store it?
+q3: b
+
+# q4. Your program shows   Port?   and then nothing happens. What's going on?
+#    a) it has crashed   b) it waits for you to type something   c) Python isn't installed
+#hint q4: The idea, part 1: what does input do after the question?
+q4: b
+
+# q5. Which method makes   server-01   out of   SERVER-01   ?
+#hint q5: The idea, part 3: the table.
+q5: lower | lower() | .lower() | .lower | text.lower()

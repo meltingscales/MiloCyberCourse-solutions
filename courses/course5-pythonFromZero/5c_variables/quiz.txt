@@ -1,0 +1,37 @@
+# 5c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      city = "Rome"
+#      city = "Oslo"
+#      print(city)
+#hint q1: The idea, part 3: what happens to the old value?
+q1: Oslo
+
+# q2. What does this print?
+#      a = 2
+#      b = a + 3
+#      a = 10
+#      print(b)
+#hint q2: The idea, part 3: does b follow along when a changes?
+q2: 5
+
+# q3. What does this print?
+#      n = 6
+#      print(f"{n} and {n + 1}")
+#hint q3: The idea, part 4: everything in { } is replaced by its value.
+q3: 6 and 7
+
+# q4. Which name is allowed for a variable?
+#    a) 2nd_try   b) second try   c) second_try
+#hint q4: The idea, part 2: spaces, and digits at the start.
+q4: c
+
+# q5. You wrote   price = 3   and then   print("price")   . What appears on the screen?
+#hint q5: The idea, part 1: what do the quotes say?
+q5: price
+
+# q6. The screen shows   Hello {user}   and not the name. Which letter is missing in front of the quotes?
+#hint q6: The idea, part 4: the last sentences.
+q6: f

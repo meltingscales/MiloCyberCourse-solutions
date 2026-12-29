@@ -1,0 +1,36 @@
+# 5i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#      colors = ["red", "green", "blue"]
+#      print(colors[1])
+#hint q1: The idea, part 1: which number does the first one have?
+q1: green
+
+# q2. What does this print?
+#      n = [5]
+#      n.append(7)
+#      print(len(n), n[-1])
+#hint q2: The idea, part 2: where does append put it?
+q2: 2 7
+
+# q3. What does this print?
+#      words = "disk is full".split()
+#      print(words[0], len(words))
+#hint q3: The idea, part 4: how many parts are there?
+q3: disk 3
+
+# q4. What does this print?
+#      print(80 in ["22", "80"])
+#hint q4: The idea, part 3: a number, or a text?
+q4: False
+
+# q5. A list has 10 entries. Which index does the last one have? (counted from the start)
+#hint q5: The idea, part 1: the first one has 0.
+q5: 9 | nine
+
+# q6. x is a list. What happens with   x = x.append(5)   ?
+#    a) x has one more entry   b) your list is lost   c) x is 5
+#hint q6: The idea, part 2: what's different from the methods in 5e?
+q6: b
