@@ -30,16 +30,16 @@ MAZE = ["##############",
         "##############"]
 
 
-def make():
+def make() -> dict:
     return {"x": 1.6, "y": 3.3, "view": 14.0, "map": True, "straight": True}
 
 
-def angle_of(column):
+def angle_of(column: int) -> float:
     """How far is the ray of this column turned away from the middle? In degrees: left is below 0, right is above."""
     return math.degrees(math.atan((column + 0.5 - WIDTH / 2) / ZOOM))
 
 
-def draw(state):
+def draw(state: dict) -> canvas.Picture:
     frame = pixels.new_frame(WIDTH, HEIGHT // 2, SKY) + pixels.new_frame(WIDTH, HEIGHT - HEIGHT // 2, FLOOR)
     hits = []
     for column in range(WIDTH):
@@ -58,7 +58,7 @@ def draw(state):
     return frame
 
 
-def small_map(frame, state, hits, size=4):
+def small_map(frame: canvas.Picture, state: dict, hits: list[tuple[float, float]], size: int = 4) -> None:
     """The maze from above, in the corner, with some of the rays."""
     for y, line in enumerate(MAZE):
         for x, cell in enumerate(line):
@@ -70,7 +70,7 @@ def small_map(frame, state, hits, size=4):
     pixels.set_pixel(frame, x, y, (255, 255, 255))
 
 
-def update(state, held, seconds):
+def update(state: dict, held: set[str], seconds: float) -> None:
     state["view"] += 100 * seconds * (("right" in held) - ("left" in held))
     step = 2.2 * seconds * (("up" in held) - ("down" in held))
     x, y = state["x"] + step * math.cos(math.radians(state["view"])), state["y"] + step * math.sin(math.radians(state["view"]))
@@ -79,7 +79,7 @@ def update(state, held, seconds):
         state["x"], state["y"] = x, y                    # you get stuck at walls: in L14, you make that better
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     if key == "m":
         state["map"] = not state["map"]
     elif key == "f":

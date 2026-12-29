@@ -3,17 +3,21 @@
 A color is a tuple (red, green, blue), and each part is a whole number from 0 to 255. A picture is a list of rows, as in L9: picture[y][x] is a color.
 """
 
+Color = tuple[int, int, int]    # (red, green, blue)
+Picture = list[list[Color]]     # rows of colors
 
-def mix(first, second, part):
+
+def mix(first: Color, second: Color, part: float) -> Color:
     """A color between two others. part says how far you are from the first one (0.0) to the second one (1.0).
 
     Each of the three parts goes the same share of the way: mix((0, 100, 200), (100, 100, 0), 0.25) is (25, 100, 150).
     Round to whole numbers with round().
     """
-    return tuple(round(a + (b - a) * part) for a, b in zip(first, second))
+    red, green, blue = [round(a + (b - a) * part) for a, b in zip(first, second)]
+    return red, green, blue
 
 
-def behind(picture, x, y, width, height):
+def behind(picture: Picture, x: int, y: int, width: int, height: int) -> Color:
     """Behind the bubbles hangs a picture. It's stretched over the whole board, and the board is painted as small squares:
     `width` squares from left to right, and `height` squares from top to bottom. Which color has the square (x, y)?
 

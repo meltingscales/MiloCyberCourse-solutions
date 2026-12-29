@@ -3,10 +3,13 @@
 A point is (x, y), with y growing down the map. A wall is a tuple (start, end, picture): two points and the name of its picture.
 Walls may stand at any angle. The FRONT of a wall is the side on your right when you walk from start to end.
 """
+Point = tuple[float, float]             # (x, y): a place on the map
+Wall = tuple[Point, Point, str | tuple] # start, end, and its picture. (play.py puts a tuple there, with the name and more. You only copy it.)
+Tree = dict                             # {"wall": a wall, "front": a tree or None, "back": a tree or None}
 TINY = 0.000001  # calculating with decimals makes tiny errors: a number between -TINY and TINY counts as 0
 
 
-def side(wall, point):
+def side(wall: Wall, point: Point) -> float:
     """On which side of the wall (made longer in both directions, without an end) is the point?
 
     Above 0: in front. Below 0: behind. Between -TINY and TINY: on the line, return exactly 0.
@@ -17,7 +20,7 @@ def side(wall, point):
     return 0 if -TINY < number < TINY else number
 
 
-def split(wall, cutter):
+def split(wall: Wall, cutter: Wall) -> tuple[Wall | None, Wall | None]:
     """Where is `wall`, seen from `cutter`? Returns (the part in front, the part behind). A part that doesn't exist is None.
 
     * nothing of it is behind (both ends 0 or more): (wall, None)
@@ -37,7 +40,7 @@ def split(wall, cutter):
     return (first, second) if s > 0 else (second, first)
 
 
-def build(walls):
+def build(walls: list[Wall]) -> Tree | None:
     """Make the tree. No walls: None. Otherwise the FIRST wall of the list becomes the cutter:
 
     split all the others with it, and collect the parts in front and the parts behind (in the order of the list).
@@ -55,7 +58,7 @@ def build(walls):
     return {"wall": cutter, "front": build(front), "back": build(back)}
 
 
-def far_to_near(tree, eye):
+def far_to_near(tree: Tree | None, eye: Point) -> list[Wall]:
     """All walls of the tree as a list, in the order in which they have to be painted: what's far comes first.
 
     No tree (None): []. Otherwise ask on which side of tree["wall"] the eye is.

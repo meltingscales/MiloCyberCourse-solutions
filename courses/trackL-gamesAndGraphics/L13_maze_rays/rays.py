@@ -6,7 +6,7 @@ x grows to the right, y grows DOWN. So the place (2.5, 1.2) is in column 2 of ro
 import math
 
 
-def is_wall(maze, x, y):
+def is_wall(maze: list[str], x: float, y: float) -> bool:
     """Is there a wall at the place (x, y)? x and y may have decimals. Everything outside of the map counts as wall, too."""
     column, row = math.floor(x), math.floor(y)
     if row < 0 or row >= len(maze) or column < 0 or column >= len(maze[row]):
@@ -14,7 +14,7 @@ def is_wall(maze, x, y):
     return maze[row][column] != "."
 
 
-def to_next_line(position, direction):
+def to_next_line(position: float, direction: float) -> float:
     """How far do you fly until the next grid line, in ONE of the two directions (only x, or only y)?
 
     position: where you are. direction: how much the position changes while you fly 1. The grid lines are at the whole numbers.
@@ -29,7 +29,7 @@ def to_next_line(position, direction):
     return (math.floor(position) - position) / direction
 
 
-def cast(maze, x, y, dx, dy):
+def cast(maze: list[str], x: float, y: float, dx: float, dy: float) -> tuple[float, str]:
     """Fly from (x, y) in the direction (dx, dy), which has length 1, until you're in a wall. Returns (distance, side).
 
     side is "x" if the last line you crossed was one of the x lines (they stand upright on the map), else "y".
@@ -54,7 +54,7 @@ def cast(maze, x, y, dx, dy):
             return distance, side
 
 
-def straighten(distance, angle):
+def straighten(distance: float, angle: float) -> float:
     """Against the fisheye: how far is the wall AHEAD of you? angle: how far the ray is turned away from the middle of the screen.
 
     distance times the cosine of the angle. In the middle (angle 0), nothing changes.
@@ -62,6 +62,6 @@ def straighten(distance, angle):
     return distance * math.cos(math.radians(angle))
 
 
-def wall_height(ahead, zoom):
+def wall_height(ahead: float, zoom: float) -> int:
     """How many pixels high does the wall look, if it's this far ahead? zoom / ahead, as a whole number (round). ahead is never 0."""
     return round(zoom / ahead)

@@ -10,12 +10,17 @@ A saved world looks like this. You can read it, and so can everybody else:
     block 3 9 7 bricks
 """
 
+Place = tuple[int, int, int]            # (x, y, z): a block, in whole numbers
+World = dict[Place, str]                # which block is where
+Point3D = tuple[float, float, float]    # (x, y, z): a place in space
+Save = dict                             # "seed", "you", "bag" and "blocks", as in to_text
+Said = tuple                            # (the first word of a line, what the line says)
 FIRST = "MiloCraft 1"    # the first line of each file: what it is, and which version
 WIDE, TALL = 48, 24      # x and z: 0 to 47, y: 0 to 23
 LIMIT, SLOTS = 25, 8     # so many blocks in a slot, and so many slots in the bag
 
 
-def changes(start, now):
+def changes(start: World, now: World) -> dict[Place, str]:
     """What's different between the world at the start and the world now? A dictionary {place: block}.
 
     start and now are worlds: {(x, y, z): name}. A place that's only in `start` was dug away: it gets "air".
@@ -31,7 +36,7 @@ def changes(start, now):
     return result
 
 
-def to_text(save):
+def to_text(save: Save) -> str:
     """The text of the file, one line for each thing, and "\\n" after every line, also after the last one.
 
     save is a dictionary: {"seed": 7, "you": (12.5, 9, 20.25), "bag": [["stone", 12], None], "blocks": {(3, 8, 7): "air"}}
@@ -49,7 +54,7 @@ def to_text(save):
     return "\n".join(lines) + "\n"
 
 
-def whole_number(text, low, high):
+def whole_number(text: str, low: int, high: int) -> int:
     """Turn a text from the file into a whole number from low to high (both included).
 
     If it isn't a whole number, or it's too small or too big: raise ValueError with a message that has this text in it.
@@ -63,7 +68,7 @@ def whole_number(text, low, high):
     return number
 
 
-def read_line(line, names):
+def read_line(line: str, names: set[str]) -> Said:
     """Read one line of the file (not the first one). Returns two things: its first word, and what the line says.
 
     Don't trust it: somebody may have changed the file, or half of it may be gone. For everything else than these five, raise ValueError.
@@ -91,7 +96,7 @@ def read_line(line, names):
 
 
 # ---------------- given ----------------
-def your_place(words):
+def your_place(words: list[str]) -> Point3D:
     """GIVEN: three words from the file become your place (x, y, z). Raises ValueError if one isn't a number, or if it's outside of the world."""
     x, y, z = [float(word) for word in words]
     if not (0 < x < WIDE and 0 < y < 100 and 0 < z < WIDE):  # "nan" isn't a number between two others either, so it's caught here
@@ -99,10 +104,10 @@ def your_place(words):
     return x, y, z
 
 
-def from_text(text, names):
+def from_text(text: str, names: set[str]) -> Save:
     """GIVEN: read the whole file with your read_line. Returns a save as in to_text, or raises ValueError. The message says in which line it is."""
     lines = text.splitlines()
-    save = {"seed": None, "you": None, "bag": [], "blocks": {}}
+    save: Save = {"seed": None, "you": None, "bag": [], "blocks": {}}
     number = 1
     try:
         if not lines or lines[0] != FIRST:

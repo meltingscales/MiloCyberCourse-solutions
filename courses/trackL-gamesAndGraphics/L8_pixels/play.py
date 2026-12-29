@@ -14,7 +14,7 @@ NIGHT = (18, 22, 48)
 COLORS = [(255, 255, 255), (250, 210, 80), (240, 110, 70), (230, 90, 150), (110, 200, 120), (90, 170, 250), (18, 22, 48)]
 
 
-def scene(frame):
+def scene(frame: canvas.Picture) -> None:
     """Curves out of nothing but straight lines."""
     for i in range(0, 101, 5):
         pixels.draw_line(frame, 5, i * 9 // 10 + 5, 5 + i * 7 // 10, 95, (90, 170, 250))
@@ -26,24 +26,24 @@ def scene(frame):
         pixels.draw_line(frame, x0, y0, x1, y1, (250, 210, 80))
 
 
-def make():
+def make() -> dict:
     frame = pixels.new_frame(WIDTH, HEIGHT, NIGHT)
     scene(frame)
     return {"frame": frame, "color": COLORS[0], "last": None}
 
 
-def draw(state):
+def draw(state: dict) -> canvas.Picture:
     return state["frame"]
 
 
-def mouse(state, x, y, first):
+def mouse(state: dict, x: int, y: int, first: bool) -> None:
     if first:
         state["last"] = (x, y)
     pixels.draw_line(state["frame"], *state["last"], x, y, state["color"])
     state["last"] = (x, y)
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     if key in "1234567":
         state["color"] = COLORS[int(key) - 1]
     elif key == "c":

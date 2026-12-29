@@ -18,7 +18,7 @@ PYRAMID = [(-1, -1, -1), (1, -1, -1), (1, -1, 1), (-1, -1, 1), (0, 1, 0)]
 HOUSE = [(-1, -0.8, -0.7), (1, -0.8, -0.7), (1, 0.3, -0.7), (-1, 0.3, -0.7), (-1, -0.8, 0.7), (1, -0.8, 0.7), (1, 0.3, 0.7), (-1, 0.3, 0.7), (-0.8, 1, 0), (0.8, 1, 0)]
 
 
-def make():
+def make() -> dict:
     box = [(i, j) for i, j in wire.edges(HOUSE[:8])]
     shapes = [(CUBE, wire.edges(CUBE)),
               (PYRAMID, [(0, 1), (1, 2), (2, 3), (0, 3), (0, 4), (1, 4), (2, 4), (3, 4)]),
@@ -26,7 +26,7 @@ def make():
     return {"shapes": shapes, "now": 0, "left": 30.0, "up": -25.0, "away": 4.8, "alone": True}
 
 
-def draw(state):
+def draw(state: dict) -> canvas.Picture:
     frame = pixels.new_frame(WIDTH, HEIGHT, NIGHT)
     points, pairs = state["shapes"][state["now"]]
     placed = []
@@ -43,14 +43,14 @@ def draw(state):
     return frame
 
 
-def update(state, held, seconds):
+def update(state: dict, held: set[str], seconds: float) -> None:
     state["left"] += 90 * seconds * (("right" in held) - ("left" in held)) + 25 * seconds * state["alone"]
     state["up"] += 90 * seconds * (("up" in held) - ("down" in held))
     nearer = bool({"plus", "equal", "kp_add"} & held) - bool({"minus", "kp_subtract"} & held)
     state["away"] = min(max(state["away"] - 2 * nearer * seconds, 2.6), 12)
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     if key == "space":
         state["now"] = (state["now"] + 1) % len(state["shapes"])
     elif key == "s":

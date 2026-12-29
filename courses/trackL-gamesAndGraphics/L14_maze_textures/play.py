@@ -32,13 +32,13 @@ MAZE = ["################",
 CRYSTALS = [(3.5, 3.5), (10.5, 4.5), (6.5, 1.5), (3.5, 7.5), (14.5, 1.5), (8.5, 7.5)]
 
 
-def make():
+def make() -> dict:
     pictures = {"#": "brick.bmp", "B": "stone.bmp", "S": "stone.bmp", "C": "crate.bmp", "E": "sign.bmp"}
     return {"x": 1.5, "y": 5.5, "view": 0.0, "map": False, "crystals": list(CRYSTALS), "time": 0.0,
             "pictures": {letter: canvas.load(name) for letter, name in pictures.items()}, "crystal": canvas.load("crystal.bmp")}
 
 
-def draw(state):
+def draw(state: dict) -> canvas.Picture:
     frame = pixels.new_frame(WIDTH, HEIGHT // 2, SKY) + pixels.new_frame(WIDTH, HEIGHT - HEIGHT // 2, FLOOR)
     pick, shade, far = textures.pick, textures.shade, []
     for column in range(WIDTH):
@@ -68,7 +68,7 @@ def draw(state):
     return frame
 
 
-def draw_crystals(frame, state, far):
+def draw_crystals(frame: canvas.Picture, state: dict, far: list[float]) -> None:
     placed = [walls.place(state["x"], state["y"], state["view"], x, y) for x, y in state["crystals"]]
     for ahead, right in sorted(placed, reverse=True):   # the far ones first, so that the near ones are painted over them
         if ahead < 0.1:
@@ -84,7 +84,7 @@ def draw_crystals(frame, state, far):
                     frame[row][column] = textures.shade(color, light)
 
 
-def small_map(frame, state, size=3):
+def small_map(frame: canvas.Picture, state: dict, size: int = 3) -> None:
     for y, line in enumerate(MAZE):
         for x, cell in enumerate(line):
             for i in range(size * size):
@@ -95,7 +95,7 @@ def small_map(frame, state, size=3):
     pixels.draw_line(frame, x, y, x + round(4 * math.cos(math.radians(state["view"]))), y + round(4 * math.sin(math.radians(state["view"]))), (250, 210, 80))
 
 
-def update(state, held, seconds):
+def update(state: dict, held: set[str], seconds: float) -> None:
     state["time"] += seconds
     state["view"] += 110 * seconds * (("right" in held) - ("left" in held))
     ahead = 2.4 * seconds * (("up" in held or "w" in held) - ("down" in held or "s" in held))
@@ -108,7 +108,7 @@ def update(state, held, seconds):
     state["crystals"] = left
 
 
-def press(state, key):
+def press(state: dict, key: str) -> None:
     if key == "m":
         state["map"] = not state["map"]
     elif key == "r":

@@ -24,7 +24,7 @@ BLOCKS = {
 }
 GLOWS = {"lamp", "crystal"}     # these are bright at night, too
 
-RECIPES = [
+RECIPES: list[dict] = [
     {"makes": "boards", "many": 4, "needs": {"trunk": 1}},
     {"makes": "bricks", "many": 4, "needs": {"earth": 2, "sand": 2}},
     {"makes": "tiles", "many": 4, "needs": {"stone": 4}},

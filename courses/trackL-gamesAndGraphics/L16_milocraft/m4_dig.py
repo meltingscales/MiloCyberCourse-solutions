@@ -3,12 +3,16 @@
 None of these functions changes the world. They answer questions, and play.py does the rest with your set_block.
 """
 
+Place = tuple[int, int, int]            # (x, y, z): a block, in whole numbers
+World = dict[Place, str]                # which block is where
+Point3D = tuple[float, float, float]    # (x, y, z): a place in space
+Arrow = tuple[float, float, float]      # (x, y, z): how far to go in each of the three directions
 WIDE, TALL = 48, 24      # x and z: 0 to 47, y: 0 to 23
 HALF, HIGH = 0.3, 1.7    # your body: from the middle to the side, and from the feet to the top of the head
 THROUGH = ("air", "water")
 
 
-def place_in_front(place, side, way):
+def place_in_front(place: Place, side: str, way: Arrow) -> Place:
     """You look at a block, and your ray came in through this side ("x", "y" or "z"), flying in the direction `way` (dx, dy, dz).
 
     Returns the place on that side: the last one that the ray went through before it met the block.
@@ -24,7 +28,7 @@ def place_in_front(place, side, way):
     return x, y, (z - 1 if dz > 0 else z + 1)
 
 
-def dig(world, place):
+def dig(world: World, place: Place) -> str | None:
     """What do you get if you dig here? The name of a block, or None if there's nothing to dig.
 
     Air, "water" and "base" can't be dug: None. "grass" gives you "earth". Everything else gives itself.
@@ -38,7 +42,7 @@ def dig(world, place):
     return block
 
 
-def inside_you(place, you):
+def inside_you(place: Place, you: Point3D) -> bool:
     """Would a block at this place cover a piece of your body? True or False. It's `overlap` from L6, with three directions.
 
     The block goes from x to x + 1, from y to y + 1 and from z to z + 1.
@@ -52,7 +56,7 @@ def inside_you(place, you):
             and z < your_z + HALF and your_z - HALF < z + 1)
 
 
-def can_build(world, place, you):
+def can_build(world: World, place: Place, you: Point3D) -> bool:
     """May a block be put here? True only if the place is in the world (see WIDE and TALL), if there's air or water (see THROUGH), and if it isn't inside of you."""
     x, y, z = place
     if not (0 <= x < WIDE and 0 <= y < TALL and 0 <= z < WIDE):
