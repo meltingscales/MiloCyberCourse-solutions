@@ -425,7 +425,7 @@ def case(letter: str, log: list[tuple], guess_from: str, guess_on: str, spray_fr
         ("c5", "Another address tried many accounts, once each. Which address?", spray_from, "7g: filter on addresses that don't start with 10.20.5."),
         ("c6", "Which account did it get into?", hit[1], "7g: the line with ok from that address."),
         ("c7", "At what time? (Like 19:05:30.)", clock(hit[0][11:]), "7g: the same line."),
-        ("c8", "Read hashes-{letter}.txt. Which file was changed?", changed, "7e: the same name, with another hash."),
+        ("c8", f"Read hashes-{letter}.txt. Which file was changed?", changed, "7e: the same name, with another hash."),
         ("c9", "Which file is new?", new, "7e: it isn't in the first list."),
         ("c10", f"A link in a message: {link}\nWhich registered name does it really go to?", owner, "7a: find the host first, then read it from the right."),
         ("c11", f"The office is on UTC + 1 hour. Something happened at {local} office time. What time is that in UTC?", clock(to_utc(local, hours=1)), "7j: take the hour away."),

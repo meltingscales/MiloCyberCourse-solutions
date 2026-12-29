@@ -30,7 +30,7 @@ c6: kim
 #hint c7: 7g: the same line.
 c7: 20:37:55 | 20:37:55 | 20:37:55Z
 
-# c8. Read hashes-{letter}.txt. Which file was changed?
+# c8. Read hashes-a.txt. Which file was changed?
 #hint c8: 7e: the same name, with another hash.
 c8: pay.html
 
