@@ -1,0 +1,41 @@
+# C1c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C1c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Here is a function:
+#    def f(n):
+#        if n == 0:
+#            return 0
+#        return 2 + f(n - 1)
+#  What is f(4)?
+#hint q1: The idea, part 3: write down every call, down to 0, and then go back up.
+q1: 8 | eight
+
+# q2. What do you call the case that returns without calling the function again? (two words)
+#hint q2: The idea, part 2: the first of the two halves.
+q2: base case | the base case | base-case
+
+# q3. Here is a function:
+#    def g(n):
+#        return 1 + g(n - 1)
+#  What happens when you call g(3)?
+#    a) it returns 3   b) it stops with a RecursionError   c) it returns 0
+#hint q3: The idea, part 2: which half is missing?
+q3: b
+
+# q4. f(2) calls f(1), and f(1) calls f(0). Which of the three is the first to finish? Write it like f(2).
+#hint q4: The idea, part 3: who is waiting for whom?
+q4: f(0)
+
+# q5. Here is a function:
+#    def count(x):
+#        if not isinstance(x, list):
+#            return 1
+#        total = 0
+#        for part in x:
+#            count(part)
+#        return total
+#  Why is the answer 0 for every list?
+#    a) the base case is missing   b) lists can't hold lists   c) nobody adds up what the calls return
+#hint q5: The idea, part 4: where does the result of a call go?
+q5: c

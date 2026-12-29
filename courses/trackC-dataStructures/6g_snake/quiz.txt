@@ -1,0 +1,29 @@
+# C6g: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6g
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The body is (5, 5), (4, 5), (3, 5), with the head first. The snake goes one step to the right and doesn't eat. Which cell becomes free? Write it like (5, 5).
+#hint q1: The idea, part 1: only the two ends change.
+q1: (3, 5) | (3,5) | 3, 5 | 3,5
+
+# q2. The same snake goes up instead. Where is its new head?
+#hint q2: The idea, part 3: up is (0, -1).
+q2: (5, 4) | (5,4) | 5, 4 | 5,4
+
+# q3. The snake eats. Which step do you leave out?
+#    a) adding the new head   b) removing the tail   c) checking for the wall
+#hint q3: The idea, part 1: why does it get longer?
+q3: b
+
+# q4. Why is there a set next to the deque?
+#    a) to answer 'is this cell taken?' in one step   b) to keep the order   c) to save memory
+#hint q4: The idea, part 2: what does a deque have to do for that question?
+q4: a
+
+# q5. The head moves into the cell that the tail leaves in the same step, and the snake doesn't eat. Is that a crash? (yes or no)
+#hint q5: The idea, part 4: is anybody there after the step?
+q5: no
+
+# q6. Two games start with the same seed, and get the same moves. Is the food in the same places? (yes or no)
+#hint q6: The idea, part 5: what does a seed do?
+q6: yes

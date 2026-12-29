@@ -1,0 +1,24 @@
+# C1a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C1a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. a = Door() and b = Door(). Now a.open() changes a.is_open to True. Is b open too? (yes or no)
+#hint q1: The idea, part 1: how many filled-in forms are there?
+q1: no
+
+# q2. Which method runs by itself when you write   Door("cellar") ?
+#hint q2: The idea, part 2: who fills in the form?
+q2: __init__ | __init__() | init
+
+# q3. The class Lamp has   def dim(self, percent):   and you write   desk.dim(20)   . What is self?
+#    a) 20   b) desk   c) the class Lamp
+#hint q3: The idea, part 3: look at what stands in front of the dot.
+q3: b
+
+# q4. x = Box()   y = x   y.put("pen")   Is the pen in x too? (yes or no)
+#hint q4: The idea, part 4: how often was a class called?
+q4: yes
+
+# q5. Which method do you write, so that len(box) works for your own class?
+#hint q5: The idea, part 5: the names with two underscores on each side.
+q5: __len__ | __len__() | __len__(self)

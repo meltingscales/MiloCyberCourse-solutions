@@ -1,0 +1,28 @@
+# C6a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The capacity is 8 and the size is 5. How many more values fit in before anything has to be copied?
+#hint q1: The idea, part 1: two different numbers.
+q1: 3 | three
+
+# q2. Now both are 16, and you append one more value. The array doubles. How many old values are copied?
+#hint q2: The idea, part 2: what has to move into the new block?
+q2: 16 | sixteen
+
+# q3. And what is the capacity after that?
+#hint q3: The idea, part 2: twice as big.
+q3: 32
+
+# q4. Why is doubling better than making the block one bigger each time?
+#    a) it needs less memory   b) copying happens more and more rarely   c) the values stay sorted
+#hint q4: The idea, part 2: compare the columns of the table.
+q4: b
+
+# q5. An array has 6 values, and you insert one at index 2. How many values have to move?
+#hint q5: The idea, part 3: count those at index 2 and after it.
+q5: 4 | four
+
+# q6. An array has 4 values. Which index does a[-1] mean?
+#hint q6: The idea, part 3: size plus the negative number.
+q6: 3 | three

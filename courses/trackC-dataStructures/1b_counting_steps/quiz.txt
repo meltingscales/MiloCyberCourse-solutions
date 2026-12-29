@@ -1,0 +1,29 @@
+# C1b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C1b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A program goes through all n lines of a file, and then through all of them once more. What is that?
+#    a) O(1)   b) O(n)   c) O(n^2)
+#hint q1: The idea, part 2: which details don't count?
+q1: b
+
+# q2. A job is O(n^2). With 1,000 names it takes 1 second. About how many seconds does it take with 3,000 names?
+#hint q2: The idea, part 2: what happened to the steps when n doubled? Now it's three times as big.
+q2: 9 | 9 seconds | nine
+
+# q3. A sorted list has 1,000,000 names. You halve it again and again. About how many looks into the middle do you need?
+#    a) 20   b) 1,000   c) 500,000
+#hint q3: The idea, part 3: 1,000 names needed about 10, and 1,000,000 is 1,000 times 1,000.
+q3: a
+
+# q4. Can you search by halving in a list that isn't sorted? (yes or no)
+#hint q4: The idea, part 3: why may you throw one half away?
+q4: no
+
+# q5. low is 0 and high is 10. The name in the middle comes before the one you want. What is low now?
+#hint q5: The idea, part 3: the middle itself is ruled out too.
+q5: 6 | six
+
+# q6. You ask   if name in blocked:   for thousands of names. What should blocked be? (list / set / string)
+#hint q6: The idea, part 4: which one answers in one step?
+q6: set | a set

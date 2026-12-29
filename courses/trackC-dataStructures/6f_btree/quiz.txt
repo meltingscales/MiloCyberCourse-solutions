@@ -1,0 +1,28 @@
+# C6f: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6f
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The minimum degree t is 3. How many keys can a node hold at most?
+#hint q1: The idea, part 2: 2t - 1.
+q1: 5 | five
+
+# q2. A node has 4 keys and isn't a leaf. How many children does it have?
+#hint q2: The idea, part 2: one door before each key, and one behind the last.
+q2: 5 | five
+
+# q3. A node has the keys [10, 20, 30]. You're looking for 25. Which index in children do you go to?
+#hint q3: The idea, part 3: the index of the first key that isn't smaller.
+q3: 2 | two | children[2]
+
+# q4. The full block [3, 6, 9, 12, 15] is split. Which key moves up?
+#hint q4: The idea, part 4: the one in the middle.
+q4: 9 | nine
+
+# q5. Where does a B-tree get a new level? (at the root / at the leaves)
+#hint q5: The idea, part 4: which split makes a new node on top?
+q5: at the root | root | the root
+
+# q6. Why do databases like this kind of tree?
+#    a) it holds fewer keys   b) nothing has to be sorted   c) a search reads only a few blocks from the disk
+#hint q6: The idea, part 1: what's slow?
+q6: c

@@ -1,0 +1,88 @@
+# C6i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Inside a method you write   count = 0   and not   self.count = 0   . What happens?
+#    a) the object forgets it when the method ends   b) all objects share it   c) it's an error
+#hint q1: C1a: where do values live that should stay?
+q1: a
+
+# q2. The class Team has   def __len__(self):   . What do you write to call it for the object team?
+#hint q2: C1a: the methods with two underscores have a short way.
+q2: len(team) | team.__len__()
+
+# q3. Reading the first line of a file takes the same time for 10 lines and for 10 million. Which Big-O is that?
+#hint q3: C1b: it doesn't depend on n.
+q3: O(1) | O1 | 1
+
+# q4. A job is O(n^2). With 100 names it needs about 10,000 steps. How many with 200 names?
+#hint q4: C1b: n doubles. What happens to n times n?
+q4: 40000 | 40,000 | 40.000
+
+# q5. low is 4 and high is 8. Which index do you look at next?
+#hint q5: C1b: the middle.
+q5: 6 | six
+
+# q6. Here is a function:
+#    def f(n):
+#        if n == 0:
+#            return 0
+#        return 3 + f(n - 1)
+#  What is f(5)?
+#hint q6: C1c: write down every call.
+q6: 15 | fifteen
+
+# q7. A recursive function always calls itself with the same value. Which error do you get?
+#hint q7: C1c: it never gets to the base case.
+q7: RecursionError | recursion error
+
+# q8. Appending to a dynamic array is O(1) on average, although one append sometimes copies everything. Why?
+#    a) copying is free   b) that happens so rarely that it's few copies per append   c) the array is sorted
+#hint q8: C6a: the table with the three ways to grow.
+q8: b
+
+# q9. An array has 10 values and capacity 16. What should a[12] do?
+#    a) return None   b) make the array longer   c) raise an IndexError
+#hint q9: C6a: which of the two numbers decides?
+q9: c
+
+# q10. row, col = (3, 8)   row, col = col, row   What is row now?
+#hint q10: C6b: the whole right side is read first.
+q10: 8 | eight
+
+# q11. The list is A -> B -> C. You write   head = head.next   . What is the first node now? (A / B / C)
+#hint q11: C6c: follow one link.
+q11: B
+
+# q12. In a doubly linked list, node.next is None. What is this node?
+#    a) the head   b) the tail   c) it isn't in the list
+#hint q12: C6d: who has nobody behind?
+q12: b
+
+# q13. How do you find the smallest key of a search tree?
+#    a) always go left   b) look at every node   c) it's the root
+#hint q13: C6e: where are the smaller ones?
+q13: a
+
+# q14. A balanced search tree has 15 keys. How many levels does it have?
+#hint q14: C6e: 1, then 2, then 4, then 8.
+q14: 4 | four
+
+# q15. A B-tree node has the keys [100, 200]. Behind which index of children is 150?
+#hint q15: C6f: the index of the first key that isn't smaller.
+q15: 1 | one | children[1]
+
+# q16. What do you do with a deque's pop() in Snake, when the snake doesn't eat?
+#    a) add the new head   b) take away the tail   c) place new food
+#hint q16: C6g: which end is which?
+q16: b
+
+# q17. Why does a bot that plays at random never win a long match clearly?
+#    a) it doesn't predict anything   b) it plays too slowly   c) it always plays rock
+#hint q17: C6h: where would an advantage come from?
+q17: a
+
+# q18. Somebody has a list of leaked password hashes, and tries billions of guesses. Why are password hashes made slow on purpose?
+#    a) so that logging in is safer over Wi-Fi   b) so that each guess costs the attacker time   c) so that the hash is shorter
+#hint q18: 3g: one step for you, billions for the attacker.
+q18: b

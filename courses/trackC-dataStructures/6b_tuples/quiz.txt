@@ -1,0 +1,25 @@
+# C6b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py C6b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. point = (7, 2)   x, y = point   What is y?
+#hint q1: The idea, part 1: unpacking goes from left to right.
+q1: 2 | two
+
+# q2. a = 1   b = 5   a, b = b, a   What is a now?
+#hint q2: The idea, part 1: the whole right side is read first.
+q2: 5 | five
+
+# q3. Which one can be a key in a dictionary?
+#    a) [1, 2]   b) (1, 2)   c) {1, 2}
+#hint q3: The idea, part 3: which of them never changes?
+q3: b
+
+# q4. Why can't a list be a key?
+#    a) it could change, and then its hash wouldn't fit any more   b) it's too long   c) it has an order
+#hint q4: The idea, part 3: what does a dictionary do with the hash?
+q4: a
+
+# q5. On a grid, x grows to the right and y grows DOWN. Which cell is directly above (4, 2)? Write it like (4, 2).
+#hint q5: The idea, part 4: which of the two numbers changes, and does it get smaller or bigger?
+q5: (4, 1) | (4,1) | 4, 1 | 4,1
