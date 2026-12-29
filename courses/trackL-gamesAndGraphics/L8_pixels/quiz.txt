@@ -1,0 +1,29 @@
+# L8: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L8
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which pixel is frame[3][7]?
+#    a) column 3 of row 7   b) column 7 of row 3   c) the 21st pixel
+#hint q1: The idea, part 1: which of the two lists do you open first?
+q1: b
+
+# q2. You go one pixel DOWN on the screen. Which number changes, and how?
+#    a) y gets 1 bigger   b) y gets 1 smaller   c) x gets 1 bigger
+#hint q2: The idea, part 1: where is row 0?
+q2: a
+
+# q3. row = [0, 0]   frame = [row, row, row]   frame[1][0] = 5   How many fives do you see when you print the frame?
+#hint q3: The idea, part 2: how many lists are there really?
+q3: 3 | three
+
+# q4. A line goes from (2, 10) to (8, 13), both ends included. How many pixels does it have?
+#hint q4: The idea, part 4: the longer way counts, and don't forget the first pixel.
+q4: 7 | seven
+
+# q5. A BMP file has 24 bits per pixel, and your picture is 5 pixels wide. How many bytes does one row take in the file, with the extra ones?
+#hint q5: The idea, part 5: three bytes per pixel, and then up to a number that can be divided by 4.
+q5: 16 | sixteen
+
+# q6. You rename photo.bmp to photo.txt. Is it still a BMP picture inside? (yes or no)
+#hint q6: The idea, part 5: where does it say what kind of file it is?
+q6: yes

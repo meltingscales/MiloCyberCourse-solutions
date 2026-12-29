@@ -1,0 +1,29 @@
+# L14: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L14
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The ray hits a wall at (6.0, 3.25), side is "x", and dx is above 0. What is u?
+#hint q1: The idea, part 1: along which of the two directions does this wall stand?
+q1: 0.25 | .25 | 0,25
+
+# q2. The same place, but the ray came from the other side: dx is below 0. What is u now?
+#hint q2: The idea, part 1: what has to happen, so that the picture isn't mirrored?
+q2: 0.75 | .75 | 0,75
+
+# q3. You walk towards a wall that's to your right and ahead (45 degrees). With slide, you ...
+#    a) stop   b) go along the wall   c) bounce back
+#hint q3: The idea, part 3: the two halves of a step.
+q3: b
+
+# q4. `place` gives ahead = -2 for a crystal. Where is it?
+#    a) on your left   b) below the floor   c) behind you
+#hint q4: The idea, part 4: what do the two numbers mean?
+q4: c
+
+# q5. A crystal is 5 ahead and covers columns 40 to 43. The walls there are 7, 7, 3 and 3 ahead. In how many of these columns do you see it?
+#hint q5: The idea, part 5: compare in each column.
+q5: 2 | two
+
+# q6. In an online game, the server sends you the places of ALL players, also of those behind walls, and your computer hides them. Can a changed program show them? (yes or no)
+#hint q6: The idea, part 5: who decides what's hidden, and on whose computer?
+q6: yes

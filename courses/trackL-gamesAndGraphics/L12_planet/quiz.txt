@@ -1,0 +1,29 @@
+# L12: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L12
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What is the dot product of (1, 2, 3) and (4, 0, -1)?
+#hint q1: The idea, part 2: three products, added up.
+q1: 1 | one
+
+# q2. Two arrows of length 1 have the dot product 0. How do they stand?
+#    a) they point the same way   b) at a right angle   c) opposite ways
+#hint q2: The idea, part 2: the table with the three cases.
+q2: b
+
+# q3. unit((0, 3, 4)): what comes out? Write it like (1, 2, 3).
+#hint q3: The idea, part 3: the length is the root of 3 * 3 + 4 * 4.
+q3: (0, 0.6, 0.8) | (0,0.6,0.8) | 0, 0.6, 0.8 | (0.0, 0.6, 0.8) | (0, .6, .8)
+
+# q4. A ball has radius 5. Your ray passes its center at a distance of 3. How long is the part of the ray from the edge of the ball to the place nearest to the center?
+#hint q4: The idea, part 4: a right triangle with the long side 5 and one short side 3.
+q4: 4 | four
+
+# q5. You look at the planet from the front. Which v has its equator?
+#hint q5: The idea, part 5: 0 is one pole, 1 is the other.
+q5: 0.5 | .5 | 0,5 | 1/2 | half
+
+# q6. Why is one half of the planet nearly black?
+#    a) its places look away from the sun   b) it's farther away   c) the map is dark there
+#hint q6: The idea, part 6: what does a dot product below 0 say?
+q6: a
