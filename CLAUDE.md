@@ -34,5 +34,5 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
   `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). It also holds the questions of the lessons and of the assessment (F9). The `.ps1` references here are written by hand.
 * `tools/gen_trackG.py` generates trackG-sql's query files and `quiz.txt` files into both repos (`python tools/gen_trackG.py ../MiloCyberCourse`).
   The parts of a reference query between `[[ ]]` become the learner's placeholders. The databases themselves come from the course repo's `grader/trackg_data.py`.
-* `tools/gen_course4_data.py` generates course904-pythonExcel's datasets (logs, CSVs) deterministically into both repos
-  (`python tools/gen_course4_data.py ../MiloCyberCourse`). Planted answers (attackers, the fraudster) live in that script.
+* `tools/gen_course9_data.py` generates course9-dataAutomation's datasets (logs, CSVs) deterministically into both repos
+  (`python tools/gen_course9_data.py ../MiloCyberCourse`). Planted answers (attackers, the fraudster) live in that script.

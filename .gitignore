@@ -9,9 +9,12 @@ build/
 a.out
 .venv/
 
-# outputs written by running the course904 references
-courses/course904-pythonExcel/4h_charts/*.png
-courses/course904-pythonExcel/4i_excel/report.xlsx
-courses/course904-pythonExcel/4j_cleanup/signups_clean.csv
 # 0b: a harmless text file named like a program, on purpose (the lesson is about spotting it)
 !courses/course0-computerFoundations/0b_files_and_extensions/sample_downloads/invoice.pdf.exe
+# outputs written by running the course9 references
+courses/course9-dataAutomation/9h_charts/*.png
+courses/course9-dataAutomation/9i_excel/*.xlsx
+!courses/course9-dataAutomation/9i_excel/sales.xlsx
+courses/course9-dataAutomation/9j_cleanup/signups_clean.csv
+courses/course9-dataAutomation/9n_monthly_report/report.md
+courses/course9-dataAutomation/9n_monthly_report/alarms.csv

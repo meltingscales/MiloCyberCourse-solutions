@@ -1,4 +1,4 @@
-"""Generate course4's question files and practice files into BOTH repos (deterministic). (gen_course4_data.py is for the parked course904.)
+"""Generate course4's question files and practice files into BOTH repos (deterministic).
 
     python tools/gen_course4.py ../MiloCyberCourse        # writes the learner copies there, and the references here
 
