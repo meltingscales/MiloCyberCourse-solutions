@@ -1,0 +1,54 @@
+# 10d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Five warnings are in warnings.csv. For how many of them does the client have the program, in a version with the hole?
+#hint q1: 7i: first question: do we have it, in that version?
+q1: 3 | three
+
+# q2. Which program do you update first?
+#hint q2: 7i: used by attackers now, and reachable from the internet?
+q2: KeyDesk
+
+# q3. And which one second?
+#hint q3: 7i: is one of the rest used by attackers now? If not, the score decides.
+q3: PrintHelper
+
+# q4. What removes the CAUSE of R1?
+#    a) longer invoice numbers   b) WEB01 checks if this visitor may see this invoice   c) blocking the attacker's address   d) asking people not to change the number
+#hint q4: 3e: two questions: who are you, and what may you do? Which one is missing here?
+q4: b
+
+# q5. What do you do about R2, and in which order?
+#    a) delete the account and all its logs   b) switch the account off, keep the logs, then look for other accounts like it   c) send Karl a new password
+#hint q5: 3k: contain, and keep the evidence.
+q5: b
+
+# q6. The password in nightly-copy.sh: what comes first?
+#    a) hide the script   b) change the password   c) write to the maker of the script
+#hint q6: 6j: a secret that others could read isn't one any more.
+q6: b
+
+# t1. T1 in retest.txt: what does the check show about the sentence between the quotes? (proven / failed / not proven)
+#hint t1: 10d: The idea, part 3. Was every way in tried, and what came out?
+t1: failed
+
+# t2. T2 in retest.txt: what does the check show about the sentence between the quotes? (proven / failed / not proven)
+#hint t2: 10d: The idea, part 3: was the bad thing itself tried again?
+t2: proven
+
+# t3. T3 in retest.txt: what does the check show about the sentence between the quotes? (proven / failed / not proven)
+#hint t3: 8l: what does the log say, after the change?
+t3: failed
+
+# t4. T4 in retest.txt: what does the check show about the sentence between the quotes? (proven / failed / not proven)
+#hint t4: 3i: when do you know that a copy is good?
+t4: not proven
+
+# t5. T5 in retest.txt: what does the check show about the sentence between the quotes? (proven / failed / not proven)
+#hint t5: 10d: The idea, part 3: was the bad thing itself tried again?
+t5: proven
+
+# t6. T6 in retest.txt: what does the check show about the sentence between the quotes? (proven / failed / not proven)
+#hint t6: 7i: compare 2.10 and 2.9 part by part.
+t6: proven

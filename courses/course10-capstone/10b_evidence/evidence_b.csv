@@ -1,0 +1,11 @@
+file,status
+accounts.csv,changed
+glass-prices-old.txt,extra
+nightly-copy.sh,ok
+records-app.csv,ok
+remote-auth.log,ok
+router.log,missing
+sshd_config.txt,ok
+web-access.log,ok
+website-baseline.csv,ok
+website-today.csv,ok

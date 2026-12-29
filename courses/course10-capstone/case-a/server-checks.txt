@@ -1,0 +1,17 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+WHAT I LOOKED UP FOR YOU, on Monday 9 March 2026         (Amir Haddad)
+
+1. THE CLOCKS. I looked at all three at the same moment. On my phone it was exactly 10:00:00 UTC.
+   WEB01      10:00:00
+   REMOTE01   11:07:00
+   REC01      11:00:00
+
+2. WEB01, open ports:
+   LISTEN  0.0.0.0:443
+
+3. REMOTE01, who has sudo:
+   sudo:x:27:amir
+
+4. REMOTE01, the script of the nightly copy:
+   -rwxr-xr-x  1  root  root   /opt/scripts/nightly-copy.sh

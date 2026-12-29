@@ -1,0 +1,22 @@
+HOW NORTHGATE REVIEW RATES A RISK
+
+Find the evidence first. Then go down each list, and take the FIRST line that is true.
+
+LIKELIHOOD
+  5  The harm has already been done: the evidence shows it.
+  4  Anybody on the internet can try it right now, without an account.
+  3  An attacker first needs an account here.
+  2  Only people inside the building can use it, or something else has to go wrong first (a disk that breaks, for example).
+  1  Two or more other things have to go wrong first.
+
+IMPACT
+  5  Data of many clients gets out or is lost for good.
+  4  Somebody gets control of a server, or of the nightly copy.
+  3  Data of one client gets out, or work stops for a day.
+  2  It's annoying, but the work goes on.
+  1  Nobody would notice.
+
+SCORE = likelihood x impact.
+
+THE ORDER: the highest score comes first. The same score? Then the higher impact comes first.
+Still the same? Then the lower number (R1 before R2).

@@ -1,0 +1,28 @@
+# 10e: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10e
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which first sentence is best for the owner of a company?
+#    a) "We analyzed 1,400 lines of an access log."   b) "Somebody copied the addresses of your customers, and the hole is still open."   c) "This report has four chapters."
+#hint q1: The idea, part 1: what does the reader need first?
+q1: b
+
+# q2. Where does the list of times and addresses belong?
+#    a) in the page for the manager   b) in the appendix   c) nowhere
+#hint q2: The idea, part 1: two readers.
+q2: b
+
+# q3. You found a password in a file. What do you write in the report?
+#    a) the password, as proof   b) where it was, and that it has to be changed   c) nothing
+#hint q3: The idea, part 3: who will read this report in a year?
+q3: b
+
+# q4. Somebody asks a question in the talk, and you don't know the answer. What's best?
+#    a) "I don't know. I can look it up by tomorrow."   b) a guess that sounds sure   c) "That's not important."
+#hint q4: The idea, part 4: what is your word worth afterwards?
+q4: a
+
+# q5. Which sentence is written without blame?
+#    a) "Leo spoiled the evidence."   b) "The list was changed on its way to us, so we used the second copy."   c) "Somebody was careless with the list."
+#hint q5: The idea, part 2: what happened, and not who's to blame.
+q5: b

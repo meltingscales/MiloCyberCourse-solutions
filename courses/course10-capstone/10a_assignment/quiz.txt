@@ -1,0 +1,23 @@
+# 10a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. You find an open door to a system that isn't in your written scope. What do you do?
+#    a) look inside for a moment, to tell the client more   b) leave it alone, and tell the client that you saw it   c) say nothing
+#hint q1: The idea, part 1: what does the paper do for you?
+q1: b
+
+# q2. Which one is an assumption, and not a fact?
+#    a) the log has 300 lines   b) the clock was probably right   c) the paper was signed on Friday
+#hint q2: The idea, part 3: which one did nobody check?
+q2: b
+
+# q3. A colleague of the client asks for something extra that isn't in the scope. Who can say yes?
+#    a) the colleague   b) your own boss   c) the person who signed the paper
+#hint q3: The idea, part 1: who can change it?
+q3: c
+
+# q4. Which question to a client is the most useful?
+#    a) "Can you send me everything about your network?"   b) "Was anybody still using this account after 31 January? I need it by Thursday, to know if a login was normal."   c) "Is your security good?"
+#hint q4: The idea, part 3: one thing, a reason and a day.
+q4: b

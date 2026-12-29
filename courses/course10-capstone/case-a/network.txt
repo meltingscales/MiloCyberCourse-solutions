@@ -1,0 +1,15 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+THE NETWORK OF JUNIPER VETS                      (Amir Haddad, June 2025)
+
+Name       Address                         What it is
+WEB01      198.51.100.20                   the website. Clients get a mail with a link to their own invoice, like /invoice?no=20317
+REMOTE01   198.51.100.21 (from outside)    the door for working at home: people log in here with SSH, and go on from there
+           192.168.20.9  (inside)          so whoever comes in through REMOTE01 has THIS address inside
+REC01      192.168.20.10                   the program with the records: clients, animals, invoices. Not reachable from outside
+BACKUP     192.168.20.15                   the disk for the nightly copy
+PAY01      192.168.20.40                   the payment terminal. Belongs to Till Partners
+PCs        192.168.20.31 to .34            Dana, Leo, Ines, front desk
+
+Programs   see programs.csv
+SSH        keys only

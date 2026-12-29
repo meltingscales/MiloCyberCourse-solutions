@@ -1,0 +1,17 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+WHAT I LOOKED UP FOR YOU, on Monday 16 November 2026      (Femi Ade)
+
+1. THE CLOCKS. I looked at all three at the same moment. On my phone it was exactly 18:00:00 UTC.
+   WEB01      13:00:00   (it also writes -0500 behind every time)
+   REMOTE01   17:48:00   (it writes +00:00 behind every time)
+   REC01      13:00:00
+
+2. WEB01, open ports:
+   LISTEN  0.0.0.0:443
+
+3. REMOTE01, who has sudo:
+   sudo:x:27:femi
+
+4. REMOTE01, the script of the nightly copy:
+   -rwxr-xr-x  1  root  root   /opt/scripts/nightly-copy.sh

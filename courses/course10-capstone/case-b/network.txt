@@ -1,0 +1,15 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+THE NETWORK OF TIDEWATER FRAMING                 (Femi Ade, January 2025)
+
+Name       Address                         What it is
+WEB01      198.51.100.30                   the website. Customers get a mail with a link to their own order, like /order?no=5433
+REMOTE01   198.51.100.31 (from outside)    the door for working at home: people log in here with SSH, and go on from there
+           192.168.20.9  (inside)          so whoever comes in through REMOTE01 has THIS address inside
+REC01      192.168.20.10                   the program with customers, orders and bills. Not reachable from outside
+BACKUP     192.168.20.15                   the disk for the nightly copy
+CAM01      192.168.20.60                   the cameras. Belong to the owner of the building
+PCs        192.168.20.31 to .33            Nora, Ben, Ivo
+
+Programs   see programs.csv
+SSH        keys for people, passwords for devices

@@ -1,0 +1,25 @@
+# 10d: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10d
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A hole is terrible, but somebody would first need a key to the building and an account. Another one is less bad, but everybody on the internet can use it. Can the second one come first? (yes or no)
+#hint q1: The idea, part 1: two numbers, not one.
+q1: yes
+
+# q2. A weak spot was fixed. Which check proves it?
+#    a) the change is in the notes   b) the bad thing is tried again, and it fails now   c) the administrator is sure
+#hint q2: The idea, part 3: what does a proof look like?
+q2: b
+
+# q3. The fix works: the bad request is refused. But now normal visitors can't open their own page either. Is the work finished? (yes or no)
+#hint q3: The idea, part 3: the good thing has to go on working.
+q3: no
+
+# q4. A step in a plan needs three things: what, by when, and ...?
+#hint q4: The idea, part 2: what happens with a job that belongs to everybody?
+q4: who | who does it | an owner | owner | a person | a name | by whom | whom
+
+# q5. A log says "backup finished". What does that prove?
+#    a) that you can get everything back   b) that a program reached its last line   c) that the disk is full
+#hint q5: The idea, part 3: is that the thing that you want to be sure of?
+q5: b

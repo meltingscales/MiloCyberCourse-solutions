@@ -1,0 +1,66 @@
+# 10b: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10b
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. One file isn't the one that was on the list any more. There's another copy in the folder evidence-again. Does the hash of that copy fit the list? (yes or no)
+#hint q1: 7e: compare it with the line in manifest.csv.
+q1: yes
+
+# q2. REMOTE01's clock: how many minutes is it away from UTC, and which way? To get UTC from a time in remote-auth.log, you ...
+#    a) change nothing: it says +00:00   b) take 12 minutes away   c) add 12 minutes   d) add 5 hours
+#hint q2: 7j: at 18:00 UTC, what did this clock show?
+q2: c
+
+# q3. REC01's clock: to get UTC from a time in records-app.csv, you ...
+#    a) take 5 hours away   b) add 5 hours   c) change nothing
+#hint q3: 7j: what did this clock show, and what was it in UTC?
+q3: b
+
+# q4. web-access.log has a hole. A program looks at the website every 20 minutes (/health), so there should never be a longer silence. What's the time of the last line BEFORE the hole, as it's written there? (HH:MM)
+#hint q4: 10b: The idea, part 2.
+q4: 13:40
+
+# q5. And the time of the first line AFTER the hole? (HH:MM)
+#hint q5: 10b: The idea, part 2.
+q5: 16:20
+
+# q6. What may you write about those hours?
+#    a) nothing happened on the website   b) the attacker deleted the lines   c) the log doesn't show what happened then
+#hint q6: 10b: The idea, part 2: a missing line isn't proof of anything.
+q6: c
+
+# q7. Could these logs show that the account scan was used in October? (yes or no)
+#hint q7: 10b: The idea, part 2: which days do they cover?
+q7: no
+
+# q8. Compare the two lists of the website's files. Which file is new?
+#hint q8: 7e: a name that's only in the second list.
+q8: orders-2025.zip
+
+# q9. Which file was changed, but can be explained with a mail?
+#hint q9: 7e: the same name with another hash. Who wrote about it?
+q9: opening-hours.html
+
+# c1. S1 of the earlier report: is it right, going by YOUR evidence? (true / false / unknown)
+#hint c1: 8l: what does sshd_config.txt say?
+c1: false
+
+# c2. S2 of the earlier report: is it right, going by YOUR evidence? (true / false / unknown)
+#hint c2: 8e: who's in the line of sudo in server-checks.txt?
+c2: true
+
+# c3. S3 of the earlier report: is it right, going by YOUR evidence? (true / false / unknown)
+#hint c3: 7f: read the remark in the copy of the list that you can trust.
+c3: false
+
+# c4. S4 of the earlier report: is it right, going by YOUR evidence? (true / false / unknown)
+#hint c4: 7i: versions are read part by part. Is 3.9 newer than 3.10?
+c4: false
+
+# c5. S5 of the earlier report: is it right, going by YOUR evidence? (true / false / unknown)
+#hint c5: 7j: which file could show that? Is there one?
+c5: unknown
+
+# c6. S6 of the earlier report: is it right, going by YOUR evidence? (true / false / unknown)
+#hint c6: 8i: which ports does server-checks.txt show?
+c6: true

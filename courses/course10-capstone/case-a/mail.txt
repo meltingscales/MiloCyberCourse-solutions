@@ -1,0 +1,32 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+From: Leo Brandt (office manager)
+To: you
+Date: Monday 9 March 2026, 09:12
+
+Hello, and welcome! Everything that I have is in the folder "evidence". Some things that will save you time:
+
+* It's clear who did it. There were hundreds of errors from ONE address on the website, in the night from Monday to Tuesday.
+  Amir showed me. So you can keep it short.
+* On Wednesday 4 March at 08:35 a client phoned. A stranger had called her. He knew the name of her dog, and what she
+  had paid. That was the first that we heard of it.
+* Karl Stone worked here until the end of January. His account was closed on his last day, so you can skip him.
+* We make a copy of everything every night, so nothing can be lost.
+* I tidied up the list of accounts a little, because it was hard to read.
+* Please look at the payment terminal too, while you're at it. It has been slow.
+* If you need to see something in REC01: use my password. It's on the note under the keyboard at the front desk.
+
+Leo
+
+-------------------------------------------------------------------------------
+From: Amir Haddad (Copperline IT, looks after our computers)
+To: you
+Date: Monday 9 March 2026, 11:40
+
+Hi, the files came straight from the servers. I made the list with the hashes (manifest.csv) before I gave everything to Leo.
+The log of the firewall is on the list, but it's too big for a mail. I'll look for another way.
+I had to start WEB01 again on 4 March, in the afternoon. I don't remember when exactly.
+On 27 February I changed the prices on the website. Nothing else has been changed there, as far as I know.
+All our servers write UTC, I think. To be sure I looked at their clocks this morning: server-checks.txt.
+
+Amir

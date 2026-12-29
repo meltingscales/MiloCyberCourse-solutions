@@ -1,0 +1,11 @@
+file,status
+accounts.csv,changed
+firewall.log,missing
+nightly-copy.sh,ok
+notes-front-desk.txt,extra
+records-app.csv,ok
+remote-auth.log,ok
+sshd_config.txt,ok
+web-access.log,ok
+website-baseline.csv,ok
+website-today.csv,ok

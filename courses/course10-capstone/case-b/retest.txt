@@ -1,0 +1,28 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+THE FIXES, AND HOW THEY WERE CHECKED, Tuesday 24 November 2026      (Femi Ade)
+
+T1  "The order page is repaired: you can't open other people's orders any more."
+    Checked from outside, without the link from a mail:
+      /order?no=5517         403
+      /order/print?no=5517   403
+    And with the right link from a mail:
+      /order?no=5517         200
+
+T2  "The account scan can't log in any more."
+    I deleted the line of scan in the list of accounts, in my spreadsheet.
+
+T3  "REMOTE01 doesn't take passwords any more."
+    Changed in sshd_config on 23 November, and started SSH again. Then I tried it with a password:
+      Permission denied (publickey)
+    With my key I still get in.
+
+T4  "If the disk of REC01 breaks, we can put everything back."
+    I put yesterday's copy on an empty computer. Nora opened ten customers and five bills there: all fine.
+
+T5  "The old file with orders is gone from the website."
+    I took the link to it off the front page.
+      /orders-2025.zip       200
+
+T6  "FrameShop is up to date."
+    I pressed the button "Update". It said: "Update started".
