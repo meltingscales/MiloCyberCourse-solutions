@@ -1,0 +1,40 @@
+# L16: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L16
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Milestone 1. The corners of a piece of ground are 4 high on the left and 12 high on the right (at the top and at the bottom of the map).
+#    How high is the ground a quarter of the way to the right?
+#hint q1: The idea, part 2: three quarters of the left corner, and one quarter of the right one.
+q1: 6 | six | 6.0
+
+# q2. Milestone 1. You tell a friend only the number of your world. They start the same program with it. Do they see the same hills? (yes or no)
+#hint q2: The idea, part 1: where do the random numbers come from?
+q2: yes
+
+# q3. Milestone 2 and 4. Your ray flies in the direction (0.2, -0.3, 0.9). It meets the block (10, 3, 6) through the side "z".
+#    Which is the free place in front of it? Write it like (1, 2, 3).
+#hint q3: The idea, part 4: only z changes. And dz is above 0, so where did you come from?
+q3: (10, 3, 5) | (10,3,5) | 10, 3, 5 | 10,3,5 | 10 3 5
+
+# q4. Milestone 3. A stone falls with 15 blocks per second. The game draws 5 pictures per second, and moves the stone once for each picture.
+#    How many blocks does it move at once?
+#hint q4: The idea, part 3: speed times time. One picture takes a fifth of a second.
+q4: 3 | three | 3.0
+
+# q5. Milestone 5. A slot holds 25. bag = [["earth", 24], None, ["earth", 10]]   You add earth three times. What's in the slot in the middle then?
+#    a) nothing   b) 1 earth   c) 2 earth
+#hint q5: The idea, part 5: is there still room next to other earth?
+q5: a
+
+# q6. Milestone 5. A bag has 6 slots, and you're at slot 1. You go 3 slots to the left. Which number does the slot have?
+#hint q6: The idea, part 5: 1 - 3 is -2. What does the remainder make of that?
+q6: 4 | four
+
+# q7. Milestone 6. Why does craft work on a copy of the bag?
+#    a) it's faster   b) if there's no room at the end, the old bag is still complete   c) a list can't be changed
+#hint q7: The idea, part 6: what would you have lost in the middle of the work?
+q7: b
+
+# q8. Milestone 7. Somebody opens my_world.txt in an editor and writes 25 lamps into their own bag. Every line follows the rules. Does your program notice? (yes or no)
+#hint q8: The idea, part 7: what can a check find out, and what can't it?
+q8: no
