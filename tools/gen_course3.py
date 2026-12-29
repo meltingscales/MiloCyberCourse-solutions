@@ -23,6 +23,7 @@ spec.loader.exec_module(lab)
 CIA = "  a) confidentiality   b) integrity   c) availability"
 VERDICT = "  a) looks fine   b) phishing"
 PHASE = "  a) prepare   b) detect   c) contain   d) remove the cause   e) recover   f) learn"
+WHO = "(criminals / insider / activists / state / bored)"
 JOB = "  a) prevents   b) detects   c) helps you recover"
 
 FILES = {
@@ -44,6 +45,17 @@ FILES = {
         ("q6", "Risk r5 has the biggest impact of all. Why isn't it at the top?\n  a) impact doesn't count   b) it's a mistake in the file   c) it's very unlikely", "c", "The idea, part 2: a risk needs both."),
         ("q7", "The office moves its backups to another city, because of the fire risk. The chance of a fire stays the same. What gets smaller?\n  a) the impact   b) the likelihood   c) nothing", "a", "What would a fire cost them now?"),
         ("q8", "A company buys insurance against theft. What did it do with the risk?\n  a) reduced it   b) transferred it   c) accepted it   d) avoided it", "b", "The idea, part 3: somebody else carries (part of) the cost."),
+    ],
+    "3o_who_attacks/answers.txt": [
+        ("q1", f"Read cases.txt. Who was it in case 1, most likely?\n  {WHO}", "criminals | criminal", "The idea, part 1: what did they want?"),
+        ("q2", f"And in case 2?\n  {WHO}", "activists | activist", "The idea, part 1: what did they want?"),
+        ("q3", f"And in case 3?\n  {WHO}", "state | states | a state", "The idea, part 1: look at the patience, and at what they did NOT do."),
+        ("q4", f"And in case 4?\n  {WHO}", "bored | bored person | bored people", "The idea, part 1: who made the tool, and why was it used?"),
+        ("q5", f"And in case 5?\n  {WHO}", "insider | insiders | an insider", "The idea, part 4: the first question. Did it use access that somebody had?"),
+        ("q6", "Case 6 was an insider too. On purpose or by mistake? (purpose or mistake)", "mistake | by mistake", "The idea, part 1: there are two rows for insiders."),
+        ("q7", "Why didn't the firewall stop case 5?\n  a) it was too old   b) Lena was already inside, with rights of her own   c) firewalls don't work at night", "b", "The idea, part 1: look at the picture. On which side is each of them?"),
+        ("q8", "A shop with four employees has money for one thing this year. What stops the most attacks?\n  a) equipment that finds spies of a foreign state   b) updates, a different password for each account, and a tested backup   c) taking the shop's name off the building", "b", "The idea, part 3: most attacks are on everybody, and look for something easy."),
+        ("q9", "After a break-in your boss wants to write: \"Country X attacked us.\" You only know the address that the login came from. What do you say?\n  a) fine, the address proves it   b) let's write what we saw, and that we don't know who it was   c) let's write nothing at all", "b", "The idea, part 4: what can be false or borrowed?"),
     ],
     "3c_controls/answers.txt": [
         ("q1", f"A lock on the door. Its main job:\n{JOB}", "a", "The idea, part 1: before, during or after?"),
@@ -241,6 +253,26 @@ def tries(user: str, address: str, *times: str) -> list[tuple[str, str]]:
 
 
 SHARED = {
+    "3o_who_attacks/cases.txt": NOTE + """Six cases. Who was it, most likely?
+
+case 1  On Saturday night, all files of a garage were locked. A text file says: "Pay within 5 days. Our helpdesk is happy to
+        answer your questions." The same text turned up at a bookshop and a dentist that week.
+
+case 2  The website of a company that wants to cut down a forest shows a photo of the forest, and the words "Leave it alone".
+        A group writes about it on social media the same morning, with its own name under it. Nothing was stolen.
+
+case 3  Somebody read the mail of four engineers at a company that builds parts for satellites. It had been going on for
+        sixteen months. Nothing was broken, and nobody ever asked for money. The tool had never been seen before.
+
+case 4  A school's website was very slow for an hour. In a chat about games, somebody writes: "lol that was me, found a program
+        for it in a video". He picked the school because it was the first one in the list.
+
+case 5  Lena works in sales, and starts at a competitor on Monday. On Thursday night she copies the list of all customers to a
+        USB stick, with her own account.
+
+case 6  Omar wants to send the list of salaries to his boss. His mail program fills in the address of a customer with the same
+        first name, and he presses Send.
+""",
     "3b_risk/risks.csv": "id,risk,likelihood,impact\nr1,Laptop stolen from a car,2,3\nr2,Someone falls for a phishing mail,5,3\nr3,Coffee spilled on a keyboard,4,1\n"
         "r4,Webshop hacked through an old plugin,4,5\nr5,Fire in the office,1,5\n",
     "3c_controls/office.txt": NOTE + """What runs in a small office, and who can reach it

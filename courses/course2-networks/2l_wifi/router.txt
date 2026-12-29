@@ -1,0 +1,12 @@
+(Practice settings, made up for this course. Your own computer shows other values.)
+
+Linden Dental: the settings page of the router
+
+s1  internet connection     connected, public address 203.0.113.61
+s2  Wi-Fi name              LindenDental
+s3  Wi-Fi security          WPA2/WPA3
+s4  Wi-Fi password          (hidden: 24 characters)
+s5  guest network           off
+s6  admin account           name admin, password admin (never changed)
+s7  router software         1.0.4 (2.3.1 is available, since 14 months)
+s8  settings page           opens only from the inside, not from the internet

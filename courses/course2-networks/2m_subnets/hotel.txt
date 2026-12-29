@@ -1,0 +1,20 @@
+(Practice data, made up for this course. Your own computer shows other values.)
+
+Hotel Seaview had one network, 10.20.5.0/24, and cut it into four pieces.
+Between the pieces is the router, with firewall rules.
+
+piece  network          used for
+-----  ---------------  -----------
+A      10.20.5.0/26     office
+B      10.20.5.64/26    guests
+C      10.20.5.128/26   cameras
+D      10.20.5.192/26   nothing yet
+
+device      address
+----------  -----------
+front-desk  10.20.5.20
+printer     10.20.5.61
+tablet-12   10.20.5.101
+cam-door    10.20.5.70
+cam-pool    10.20.5.140
+cam-garage  10.20.5.190

@@ -1,0 +1,14 @@
+(Practice data, made up for this course. Your own computer shows other values.)
+
+The sign on the counter of Cafe Harvest:
+
+    Our Wi-Fi: CafeHarvest     Password: ask us at the counter
+
+What your phone sees, the strongest signal first:
+
+    name                security     signal
+n1  CafeHarvest         open         ||||
+n2  CafeHarvest_Free    open         ||||
+n3  Harvest-Staff       WPA3         |||
+n4  CafeHarvest         WPA2/WPA3    |||
+n5  BusStop-WiFi        open         |
