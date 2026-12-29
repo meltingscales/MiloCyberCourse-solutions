@@ -1,0 +1,82 @@
+# L17: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L17
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A board is 6 squares wide. Its squares have the numbers 0, 1, 2, ... row by row, as in tic-tac-toe. In which column is square 15? (The first column is column 0.)
+#hint q1: L1: go through the numbers row by row. What's left when the full rows are gone?
+q1: 3 | three | column 3
+
+# q2. Undo: the list `history` has only the first state in it. You press undo twice, and then you make two moves. How many states are in the list now?
+#hint q2: L3: what happens to the first state when somebody presses undo?
+q2: 3 | three
+
+# q3. This is a map: a dot is free, and # is a wall. You start in the bottom left corner, and you can go left, right, up and down.
+#       .#..
+#       .##.
+#       ..#.
+#  How many free places can you get to? The place where you start counts, too.
+#hint q3: L4: not over a corner. Draw it, and put a cross on each place that you get to.
+q3: 4 | four
+
+# q4. You open an area with a to-do list, and two neighbors have put the same cell on the list. What should happen when it comes out the second time?
+#    a) skip it, because it was visited   b) visit it again, and put its neighbors on the list again   c) stop the loop
+#hint q4: L4: why does your function remember which cells it has visited?
+q4: a
+
+# q5. Falling blocks: the well has 20 rows. 2 full rows are taken out, and somebody forgets to add new ones. What does well[18] give now?
+#    a) an empty row   b) the lowest row   c) an IndexError
+#hint q5: L5: how long is the list now, and what's the number of its last row?
+q5: c
+
+# q6. You turn a piece to the right, again and again. After how many quarter turns does EVERY piece look as it did at the beginning?
+#hint q6: L5: how many quarters make a whole turn?
+q6: 4 | four
+
+# q7. A game shows 60 pictures per second, and a ball moves 5 pixels from each picture to the next. How many pixels per second is that?
+#hint q7: L6: speed is the way in ONE second. How many pictures are in it?
+q7: 300 | 300 pixels
+
+# q8. Two boxes are at the same height. The first one starts at x = 20 and is 40 pixels wide. The second one starts at x = 59 and is 10 wide. Do they overlap, with the rule of the lesson? (yes or no)
+#hint q8: L6: where does the first one end, and where does the second one start?
+q8: yes
+
+# q9. A board without an edge is 12 cells wide. You're in column 2, and you go 5 to the left. In which column are you now?
+#hint q9: L7: the remainder. 2 - 5 is -3, and then?
+q9: 9 | nine | column 9
+
+# q10. Life: three living cells stand in a row, side by side, and everything around them is empty. How many cells are alive in the next generation?
+#hint q10: L7: the two at the ends have one neighbor each. And which empty cells have three?
+q10: 3 | three
+
+# q11. A BMP picture with 24 bits per pixel is 7 pixels wide and 3 pixels high. How many bytes do its three rows take together, with the extra bytes?
+#hint q11: L8: first one row, 3 bytes per pixel. Then up to a number that can be divided by 4.
+q11: 72 | 72 bytes
+
+# q12. A texture is 8 pixels wide, and it's stretched over a wall that is 40 pixels wide. From which column of the texture does pixel 17 of the wall get its color?
+#hint q12: L9: how far is it from the left edge (u)? Then u times the width of the texture, and cut off the rest.
+q12: 3 | three | column 3
+
+# q13. A door is 40 pixels high on the screen, and it's 6 meters away. You go nearer, until it's 2 meters away. How many pixels high is it now?
+#hint q13: L10: a third as far means ... as high?
+q13: 120 | 120 pixels
+
+# q14. The corners of a triangle have the colors (200, 0, 0), (0, 200, 0) and (0, 0, 200). At one point, the weights are 0.5, 0 and 0.5. Which color is there? Write it like (1, 2, 3).
+#hint q14: L11: mix each of the three parts by itself: each corner's number times its weight.
+q14: (100, 0, 100) | (100,0,100) | 100, 0, 100 | 100,0,100 | 100 0 100
+
+# q15. A planet: at one place, the arrow that points straight up from the ground is (0, 0.8, 0.6). The arrow to the sun is (0, 0, 1). How bright is it there, from 0 to 1?
+#hint q15: L12: light is the dot product of the two arrows.
+q15: 0.6 | .6 | 0,6
+
+# q16. A ray starts at x = 8.5, and it goes to the LEFT: dx is -0.2. How far does it fly until the next x line?
+#hint q16: L13: which whole number comes next if x gets smaller? The way to it, divided by how much you do per 1 of flying.
+q16: 2.5 | 2,5 | 2 1/2
+
+# q17. You stand at (2, 3) on the map and look DOWN the map (+y). y grows down. A crystal is at (4, 7). Where is it, seen from you?
+#    a) 4 ahead and 2 to the right   b) 4 ahead and 2 to the left   c) 2 ahead and 4 to the left
+#hint q17: L14: draw the map, and turn the paper until you look up. On which side is the bigger x then?
+q17: b
+
+# q18. A tree of walls: A is at the top, B is in front of A, and C is behind A. You stand BEHIND A. In which order are the three painted? Write three letters.
+#hint q18: L15: what's far comes first. Which side of A is far away from you?
+q18: BAC | B A C | B, A, C | B,A,C
