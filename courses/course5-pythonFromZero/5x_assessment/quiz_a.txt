@@ -1,0 +1,115 @@
+# 5x: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5x
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      print("7" + "2")
+#hint q1: 5b: are these numbers, or texts?
+q1: 72
+
+# q2. What does this program print?
+#      name = "ada"
+#      tickets = 4
+#      print(f"{name}: {tickets + 1}")
+#hint q2: 5c: what stands in the { } gets calculated.
+q2: ada: 5
+
+# q3. What does this program print?
+#      print(17 // 5, 17 % 5)
+#hint q3: 5d: how often does it fit, and what's left over?
+q3: 3 2 | 3, 2
+
+# q4. input() gives you what somebody typed. What type is it, even if they typed 25? (text / number / list)
+#hint q4: 5e: what does input always give?
+q4: text
+
+# q5. What does this program print?
+#      print(int(" 12 ") * 2)
+#hint q5: 5f: int doesn't mind spaces around the number.
+q5: 24
+
+# q6. What does this program print?
+#      print(5 != 5)
+#hint q6: 5g: != asks whether they're different.
+q6: False
+
+# q7. What does this program print?
+#      failed = 10
+#      if failed > 10:
+#          print("lock")
+#      elif failed > 3:
+#          print("warn")
+#      else:
+#          print("fine")
+#hint q7: 5h: the first condition that's true decides.
+q7: warn
+
+# q8. What does this program print?
+#      names = ["kim", "ada", "ben"]
+#      names.append("zoe")
+#      print(names[1])
+#hint q8: 5i: which number does the first one have?
+q8: ada
+
+# q9. What does this program print?
+#      total = 0
+#      for n in range(4):
+#          total += n
+#      print(total)
+#hint q9: 5j: which number does range start with, and which one doesn't come?
+q9: 6
+
+# q10. What does this program print?
+#      n = 20
+#      while n > 3:
+#          n = n // 2
+#      print(n)
+#hint q10: 5k: write down n after each round.
+q10: 2
+
+# q11. A file has a function, but its lines never run. What is missing?
+#    a) a comment   b) a call   c) a second def
+#hint q11: 5l: def alone does nothing.
+q11: b
+
+# q12. What does this program print?
+#      def fee(days):
+#          if days < 3:
+#              return 0
+#          return days * 2
+#      print(fee(3))
+#hint q12: 5m: is the condition true for 3?
+q12: 6
+
+# q13. What does this program print?
+#      stock = {"mouse": 4}
+#      stock["mouse"] = stock.get("mouse", 0) + 1
+#      stock["cable"] = stock.get("cable", 0) + 1
+#      print(stock["mouse"] + stock["cable"])
+#hint q13: 5n: which key is there already, and which one isn't?
+q13: 6
+
+# q14. What does this program print?
+#      a = {"kim", "ada", "ben"}
+#      b = {"ben", "zoe"}
+#      print(len(a & b))
+#hint q14: 5o: & keeps what's in both.
+q14: 1
+
+# q15. Which exception does   int("ten")   raise?
+#hint q15: 5p: you catch it when a text is no number.
+q15: ValueError | value error
+
+# q16. You open a file with   "w"   , and it already exists. What happens to its old content?
+#    a) it stays, and new lines come behind it   b) it's gone   c) Python asks you
+#hint q16: 5r: the table with the modes.
+q16: b
+
+# q17. The debugger has stopped at a line. Has that line run already? (yes or no)
+#hint q17: 5t: what does the marked line mean?
+q17: no
+
+# q18. Two files have the same hash. What does that tell you?
+#    a) they have the same name   b) their content is the same   c) they're encrypted
+#hint q18: 3f: a hash is a fingerprint.
+q18: b

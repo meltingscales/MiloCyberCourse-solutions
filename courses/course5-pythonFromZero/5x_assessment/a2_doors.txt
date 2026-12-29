@@ -1,0 +1,9 @@
+08:01;kim;office;ok
+08:05;ben;server room;denied
+08:06;ben;server room;denied
+
+08:30;ada;server room;ok
+door 3 is offline
+12:10;zoe;archive;denied
+17:45;ben;archive;denied
+17:50;kim;garage;ok

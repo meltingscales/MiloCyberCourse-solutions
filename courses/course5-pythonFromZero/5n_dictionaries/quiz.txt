@@ -1,0 +1,39 @@
+# 5n: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5n
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      prices = {"tea": 3, "soup": 5}
+#      print(prices["soup"])
+#hint q1: The idea, part 1: which value belongs to this key?
+q1: 5
+
+# q2. What does this program print?
+#      seats = {"A1": "kim"}
+#      seats["A1"] = "ada"
+#      seats["B2"] = "ben"
+#      print(len(seats))
+#hint q2: The idea, part 1: which line adds a key, and which one only changes a value?
+q2: 2
+
+# q3. What does this program print?
+#      count = {}
+#      for color in ["red", "blue", "red", "red"]:
+#          count[color] = count.get(color, 0) + 1
+#      print(count["red"])
+#hint q3: The idea, part 3: go through the loop with the table.
+q3: 3
+
+# q4. rooms = {"lab": 12}   . What does   rooms["hall"]   do?
+#    a) it gives 0   b) it gives None   c) it stops with a KeyError
+#hint q4: The idea, part 2: a key that isn't there.
+q4: c
+
+# q5. And what does   rooms.get("hall", 0)   give?
+#hint q5: The idea, part 2: what's the second value in the brackets for?
+q5: 0 | zero
+
+# q6. for x in rooms:   What is x?
+#    a) a key   b) a value   c) a number that counts up from 0
+#hint q6: The idea, part 4: what does a loop over a dictionary go through?
+q6: a

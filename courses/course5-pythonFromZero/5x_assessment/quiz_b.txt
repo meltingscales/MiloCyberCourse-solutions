@@ -1,0 +1,121 @@
+# 5x: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5x
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      print("ab" * 3)
+#hint q1: 5b: what does * do with a text?
+q1: ababab
+
+# q2. What does this program print?
+#      count = 5
+#      count = count + 2
+#      print(count)
+#hint q2: 5c: the right side first, then the name gets the new value.
+q2: 7
+
+# q3. What does this program print?
+#      print(2 + 3 * 4)
+#hint q3: 5d: what's calculated first?
+q3: 14
+
+# q4. A program says   age = input("Age: ")   , and then   age + 1   stops with an error. Why?
+#    a) age is a text   b) age is empty   c) + needs brackets
+#hint q4: 5e: what does input always give?
+q4: a
+
+# q5. What does this program print?
+#      print(int("8") + float("0.5"))
+#hint q5: 5f: both texts become numbers first.
+q5: 8.5
+
+# q6. What does this program print?
+#      print("Admin" == "admin")
+#hint q6: 5g: do capital letters count?
+q6: False
+
+# q7. What does this program print?
+#      hour = 18
+#      weekend = False
+#      if hour >= 18 or weekend:
+#          print("closed")
+#      else:
+#          print("open")
+#hint q7: 5h: or needs only one of them. And what about exactly 18?
+q7: closed
+
+# q8. What does this program print?
+#      ports = [22, 80, 443]
+#      print(len(ports), 80 in ports)
+#hint q8: 5i: the number of values, and then a question with yes or no.
+q8: 3 True | 3, True
+
+# q9. What does this program print?
+#      word = "a;bb;ccc"
+#      longest = 0
+#      for part in word.split(";"):
+#          if len(part) > longest:
+#              longest = len(part)
+#      print(longest)
+#hint q9: 5s: split(";") cuts the text at each semicolon.
+q9: 3
+
+# q10. What does this program print?
+#      tries = 0
+#      while True:
+#          tries += 1
+#          if tries == 3:
+#              break
+#      print(tries)
+#hint q10: 5k: what does break do?
+q10: 3
+
+# q11. How many lines does this program print?
+#      def note():
+#          print("saved")
+#      note()
+#      print("bye")
+#      note()
+#hint q11: 5l: count the calls, and the other print.
+q11: 3
+
+# q12. A function prints its result, but has no return. The program runs   x = that_function()   . What is in x?
+#hint q12: 5m: print is for people, return is for the program.
+q12: None | nothing
+
+# q13. ages = {"kim": 31}   . Which one gives 0 for a name that isn't in there, and no error?
+#    a) ages["ada"]   b) ages.get("ada", 0)   c) ages.ada
+#hint q13: 5n: asking carefully.
+q13: b
+
+# q14. What does this program print?
+#      def limits(values):
+#          return min(values), max(values)
+#      low, high = limits([8, 3, 9])
+#      print(low)
+#hint q14: 5o: unpacking goes from left to right.
+q14: 3
+
+# q15. What does this program print?
+#      rooms = {"lab": 3}
+#      try:
+#          print(rooms["hall"])
+#      except KeyError:
+#          print("unknown")
+#hint q15: 5p: which line fails, and where does the program go on?
+q15: unknown
+
+# q16. Below   if __name__ == "__main__":   there are some lines. When do they run?
+#    a) always   b) only when the file is imported   c) only when you start this file itself
+#hint q16: 5q: the name of the program that you start.
+q16: c
+
+# q17. A program has one function of 80 lines that does everything. What makes it easier to test?
+#    a) more comments   b) several functions with one job each   c) shorter names
+#hint q17: 5s: something in, something out.
+q17: b
+
+# q18. A log shows 40 failed logins for the account kim in one minute, and then one that works. What is most likely?
+#    a) somebody guessed kim's password   b) kim logged out 40 times   c) the server made a backup
+#hint q18: 3j: one line says little, the pattern says a lot.
+q18: a

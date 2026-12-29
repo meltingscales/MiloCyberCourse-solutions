@@ -1,0 +1,46 @@
+# 5p: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 5p
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this program print?
+#      try:
+#          age = int("4O")
+#          print("a number")
+#      except ValueError:
+#          print("no number")
+#hint q1: The idea, part 2: look closely at the text in the quotes. Is it a zero?
+q1: no number
+
+# q2. What does this program print?
+#      try:
+#          n = int("7")
+#      except ValueError:
+#          n = 0
+#      print(n + 1)
+#hint q2: The idea, part 2: does the except part run here?
+q2: 8
+
+# q3. How many lines does this program print?
+#      print("start")
+#      try:
+#          print(10 / 0)
+#          print("done")
+#      except ZeroDivisionError:
+#          print("stopped")
+#      print("end")
+#hint q3: The idea, part 2: where does the program jump from the line that fails?
+q3: 3
+
+# q4. A program only has   except ValueError:   . Then a KeyError happens inside the try. What does the program do?
+#    a) it runs the except part anyway   b) it stops with a traceback   c) it ignores the error
+#hint q4: The idea, part 3: what does the name behind except do?
+q4: b
+
+# q5. Why don't you write   except:   without a name?
+#    a) Python doesn't allow it   b) it's slower   c) it also hides mistakes that you didn't expect, like a typo in a name
+#hint q5: The idea, part 3: what gets lost?
+q5: c
+
+# q6. text = "0"   . Does   if text:   run its block? (yes or no)
+#hint q6: The idea, part 4: is this text empty?
+q6: yes

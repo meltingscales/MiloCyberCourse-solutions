@@ -1,0 +1,10 @@
+mon,web-01,ok
+mon,mail-01,failed
+mon,files,ok
+
+tue,web-01,ok
+tue,mail-01,failed
+backup window changed
+wed,mail-01,failed
+wed,files,failed
+wed,web-01,ok

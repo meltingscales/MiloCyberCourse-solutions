@@ -1,0 +1,8 @@
+T-101;low;printer is out of paper;25
+T-102;high;nobody can log in;95
+T-103;high;strange login at night;140
+this line is broken
+
+T-104;medium;new screen;three
+T-105;low;mouse doesn't work;15
+T-106;medium;shared folder is full;60
