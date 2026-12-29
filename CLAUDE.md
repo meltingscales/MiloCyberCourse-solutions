@@ -32,6 +32,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `tools/gen_course4.py`, `tools/gen_course5a.py` (5a–5k), `tools/gen_course5b.py` (5l–5x) and `tools/gen_course9.py` do it for course4, course5 and course9. They run the programs and snippets to get the answers.
 * `tools/gen_course10.py` makes the capstone's two cases with their evidence, questions and model reports. The model reports exist only here.
 * `tools/gen_trackE_python.py` does it for trackE's Python part (E12–E21).
+* `tools/gen_trackD.py` does it for trackD-webSecurity: quizzes, the triage of D10 and the assessment. The apps are written by hand; `vulnerable.py` is the same in both repos.
 * `tools/gen_trackE.py` does it for trackE-crypto. It needs the course repo's path too: every answer is calculated with that track's `by_hand.py`.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's
   `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). It also holds the questions of the lessons and of the assessment (F9). The `.ps1` references here are written by hand.
