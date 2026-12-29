@@ -2,7 +2,7 @@
 
 
 class Week:
-    """Seven days, and a number for each: hours of work."""
+    """Five days, and a number for each: hours of work."""
 
     def __init__(self):
         self._hours = {"mon": 0, "tue": 0, "wed": 0, "thu": 0, "fri": 0}
