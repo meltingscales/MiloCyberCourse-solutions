@@ -1,0 +1,38 @@
+# 2l: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2l
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. At home you have WPA3. You open a page with plain   http://   . Where could somebody still read it?
+#    a) nowhere: WPA3 encrypts it   b) between the laptop and the router   c) anywhere after the router, on its way over the internet
+#hint q1: The idea, part 1: look at the picture, and at where the Wi-Fi's encryption stops.
+q1: c
+
+# q2. All your devices can do everything. Which setting do you choose for your Wi-Fi: open, WEP, WPA2 or WPA3?
+#hint q2: The idea, part 2: the table.
+q2: wpa3 | wpa 3 | wpa3-personal
+
+# q3. Open router.txt. Which line lets anybody who is on the Wi-Fi change every other setting? (Write its number, like s1.)
+#hint q3: The idea, part 3: who is the administrator of the router?
+q3: s6
+
+# q4. And which line should be switched on, because patients want Wi-Fi in the waiting room?
+#hint q4: The idea, part 3: visitors don't belong on the same network as the office.
+q4: s5
+
+# q5. And which line means that the router probably has holes that everybody can read about?
+#hint q5: The idea, part 3: what does an old router have?
+q5: s7
+
+# q6. Look at networks.txt. You're in Cafe Harvest, with its sign in front of you. Which network do you join? (Write its number, like n1.)
+#hint q6: The idea, part 4: compare the name AND the security with what the sign says. A strong signal proves nothing.
+q6: n4
+
+# q7. You're on a cafe's Wi-Fi, and your mailbox suddenly gives a certificate warning. What do you do?
+#    a) continue: cafes are always like that   b) stop, and use your phone's own connection   c) type the password quickly, and then leave
+#hint q7: The idea, part 4: the first of the four habits.
+q7: b
+
+# q8. A small office has one Wi-Fi password for everybody. A colleague leaves after an argument. What has to happen?
+#    a) nothing: the laptop was handed in   b) hide the network's name   c) change the Wi-Fi password, and enter it again on every device
+#hint q8: The idea, part 2: the last lines are about somebody who leaves.
+q8: c

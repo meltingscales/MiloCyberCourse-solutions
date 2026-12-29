@@ -1,0 +1,21 @@
+(Made up for this course: no real people, companies or messages.)
+
+Six cases. Who was it, most likely?
+
+case 1  On Saturday night, all files of a garage were locked. A text file says: "Pay within 5 days. Our helpdesk is happy to
+        answer your questions." The same text turned up at a bookshop and a dentist that week.
+
+case 2  The website of a company that wants to cut down a forest shows a photo of the forest, and the words "Leave it alone".
+        A group writes about it on social media the same morning, with its own name under it. Nothing was stolen.
+
+case 3  Somebody read the mail of four engineers at a company that builds parts for satellites. It had been going on for
+        sixteen months. Nothing was broken, and nobody ever asked for money. The tool had never been seen before.
+
+case 4  A school's website was very slow for an hour. In a chat about games, somebody writes: "lol that was me, found a program
+        for it in a video". He picked the school because it was the first one in the list.
+
+case 5  Lena works in sales, and starts at a competitor on Monday. On Thursday night she copies the list of all customers to a
+        USB stick, with her own account.
+
+case 6  Omar wants to send the list of salaries to his boss. His mail program fills in the address of a customer with the same
+        first name, and he presses Send.

@@ -7,12 +7,32 @@ documentation (192.0.2.x, 198.51.100.x, 203.0.113.x) and the names end in exampl
 Re-running it overwrites these files, so run it only on upstream, never on a learner's fork.
 """
 import sys
+from ipaddress import ip_address, ip_network
 from pathlib import Path
 
 from gen_course01 import SOL, answers_file, write
 
 COURSE = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else SOL.parent / "MiloCyberCourse"
 C = "courses/course2-networks"
+
+# 2m: a hotel cuts one /24 into four /26 pieces. The answers are calculated.
+HOTEL = "10.20.5.0/24"
+PIECES = dict(zip("ABCD", ip_network(HOTEL).subnets(new_prefix=26)))
+HOTEL_USE = {"A": "office", "B": "guests", "C": "cameras", "D": "nothing yet"}
+HOTEL_DEVICES = {"front-desk": "10.20.5.20", "printer": "10.20.5.61", "tablet-12": "10.20.5.101", "cam-door": "10.20.5.70",
+                 "cam-pool": "10.20.5.140", "cam-garage": "10.20.5.190"}
+
+
+def piece_of(device: str) -> str:
+    return next(p for p, net in PIECES.items() if ip_address(HOTEL_DEVICES[device]) in net)
+
+
+def together(a: str, b: str, prefix: int) -> str:
+    return "yes" if ip_address(HOTEL_DEVICES[b]) in ip_network(f"{HOTEL_DEVICES[a]}/{prefix}", strict=False) else "no"
+
+
+MISPLACED = [d for d in HOTEL_DEVICES if d.startswith("cam-") and HOTEL_USE[piece_of(d)] != "cameras"]
+assert len(MISPLACED) == 1 and together("printer", "cam-door", 24) == "yes"
 
 FILES = {
     "2a_what_is_a_network/answers.txt": [
@@ -92,6 +112,27 @@ FILES = {
         ("q6", "Somebody moves rule 4 to the top of the list. What happens?\n  a) nothing changes   b) everything is blocked   c) everything is allowed   d) only the web works", "b", "The idea, part 2: the first match wins."),
         ("q7", "A firewall allows port 443, and the website on it has a security hole. Does the firewall stop an attack on that hole?\n  a) yes   b) usually not: the attack comes in through the port that's allowed", "b", "The idea, part 3."),
         ("q8", "Windows asks whether a program you've never heard of may accept connections. What's the best answer?\n  a) allow it, so everything works   b) don't allow it, and first find out what it is", "b", "The idea, part 3: no harm in saying no first. You can allow it later."),
+    ],
+    "2l_wifi/answers.txt": [
+        ("q1", "At home you have WPA3. You open a page with plain   http://   . Where could somebody still read it?\n  a) nowhere: WPA3 encrypts it   b) between the laptop and the router   c) anywhere after the router, on its way over the internet", "c", "The idea, part 1: look at the picture, and at where the Wi-Fi's encryption stops."),
+        ("q2", "All your devices can do everything. Which setting do you choose for your Wi-Fi: open, WEP, WPA2 or WPA3?", "wpa3 | wpa 3 | wpa3-personal", "The idea, part 2: the table."),
+        ("q3", "Open router.txt. Which line lets anybody who is on the Wi-Fi change every other setting? (Write its number, like s1.)", "s6", "The idea, part 3: who is the administrator of the router?"),
+        ("q4", "And which line should be switched on, because patients want Wi-Fi in the waiting room?", "s5", "The idea, part 3: visitors don't belong on the same network as the office."),
+        ("q5", "And which line means that the router probably has holes that everybody can read about?", "s7", "The idea, part 3: what does an old router have?"),
+        ("q6", "Look at networks.txt. You're in Cafe Harvest, with its sign in front of you. Which network do you join? (Write its number, like n1.)", "n4", "The idea, part 4: compare the name AND the security with what the sign says. A strong signal proves nothing."),
+        ("q7", "You're on a cafe's Wi-Fi, and your mailbox suddenly gives a certificate warning. What do you do?\n  a) continue: cafes are always like that   b) stop, and use your phone's own connection   c) type the password quickly, and then leave", "b", "The idea, part 4: the first of the four habits."),
+        ("q8", "A small office has one Wi-Fi password for everybody. A colleague leaves after an argument. What has to happen?\n  a) nothing: the laptop was handed in   b) hide the network's name   c) change the Wi-Fi password, and enter it again on every device", "c", "The idea, part 2: the last lines are about somebody who leaves."),
+    ],
+    "2m_subnets/answers.txt": [
+        ("q1", "A /26 has 64 addresses. How many does a /27 have? (All of them, the first and the last too.)", str(ip_network("10.0.0.0/27").num_addresses), "The idea, part 1: what happens to the size with one more after the slash?"),
+        ("q2", "How many places does a /25 have for devices, the router included?", str(ip_network("10.0.0.0/25").num_addresses - 2), "The idea, part 3: two addresses of each piece aren't for devices."),
+        ("q3", "Open hotel.txt. In which piece is tablet-12: A, B, C or D?", piece_of("tablet-12"), "The idea, part 2: find the biggest starting number that isn't bigger than the last number of the address."),
+        ("q4", "In hotel.txt: are the printer and cam-door on the same network? (yes or no)", together("printer", "cam-door", 26), "The idea, part 2: find the piece of each one. Being close isn't enough."),
+        ("q5", "One camera has an address in the wrong piece. Which one? (its name)", MISPLACED[0], "The idea, part 2: which piece is for cameras, and where does it start and stop?"),
+        ("q6", "What is the LAST address of piece C, the broadcast address? (Write the whole address.)", str(PIECES["C"].broadcast_address), "The idea, part 3: it comes just before the start of the next piece."),
+        ("q7", "Suppose the hotel had used /25 instead. Would front-desk and tablet-12 be on the same network? (yes or no)", together("front-desk", "tablet-12", 25), "The idea, part 2: where do the two pieces of a /25 start?"),
+        ("q8", "The hotel expects 90 devices of guests at the same time. What is the smallest piece that fits them?\n  a) a /26   b) a /25   c) a /24", "b", "The idea, part 1: compare 90 with the sizes in the table."),
+        ("q9", "Somebody breaks into the camera with the wrong address. Which devices can they reach directly, without passing the router?\n  a) the ones in piece B, the guests   b) the ones in piece C, the cameras   c) none at all", "a", "The idea, part 4: is there a door between two devices in the same piece?"),
     ],
     "2i_open_a_website/answers.txt": [
         ("q1", "Put these in the right order, first to last. Write the letters without spaces, like abcd.\n  a) the server sends back the page   b) your PC asks DNS for the address   c) the browser sends an HTTP request   d) your PC connects to the server on port 443", "bdca", "The idea: the diagram, from top to bottom."),
@@ -205,6 +246,39 @@ HOME = adapter("192.168.1.23", "255.255.255.0", "192.168.1.1", "192.168.1.1", "1
 WEB = "203.0.113.80"
 
 SHARED = {
+    "2l_wifi/router.txt": MADE_UP.replace("output", "settings") + """Linden Dental: the settings page of the router
+
+s1  internet connection     connected, public address 203.0.113.61
+s2  Wi-Fi name              LindenDental
+s3  Wi-Fi security          WPA2/WPA3
+s4  Wi-Fi password          (hidden: 24 characters)
+s5  guest network           off
+s6  admin account           name admin, password admin (never changed)
+s7  router software         1.0.4 (2.3.1 is available, since 14 months)
+s8  settings page           opens only from the inside, not from the internet
+""",
+    "2l_wifi/networks.txt": MADE_UP.replace("output", "data") + """The sign on the counter of Cafe Harvest:
+
+    Our Wi-Fi: CafeHarvest     Password: ask us at the counter
+
+What your phone sees, the strongest signal first:
+
+    name                security     signal
+n1  CafeHarvest         open         ||||
+n2  CafeHarvest_Free    open         ||||
+n3  Harvest-Staff       WPA3         |||
+n4  CafeHarvest         WPA2/WPA3    |||
+n5  BusStop-WiFi        open         |
+""",
+    "2m_subnets/hotel.txt": MADE_UP.replace("output", "data") + f"""Hotel Seaview had one network, {HOTEL}, and cut it into four pieces.
+Between the pieces is the router, with firewall rules.
+
+piece  network          used for
+-----  ---------------  -----------
+""" + "".join(f"{p}      {str(net):<15}  {HOTEL_USE[p]}\n" for p, net in PIECES.items()) + """
+device      address
+----------  -----------
+""" + "".join(f"{d:<10}  {a}\n" for d, a in HOTEL_DEVICES.items()),
     "2b_ip_addresses/ipconfig.txt": MADE_UP + HOME,
     "2c_same_network/devices.txt": MADE_UP.replace("output", "data") + """Every device in this house uses the mask 255.255.255.0.
 

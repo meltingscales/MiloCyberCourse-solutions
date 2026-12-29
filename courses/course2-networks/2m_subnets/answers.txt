@@ -1,0 +1,41 @@
+# 2m: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 2m
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. A /26 has 64 addresses. How many does a /27 have? (All of them, the first and the last too.)
+#hint q1: The idea, part 1: what happens to the size with one more after the slash?
+q1: 32
+
+# q2. How many places does a /25 have for devices, the router included?
+#hint q2: The idea, part 3: two addresses of each piece aren't for devices.
+q2: 126
+
+# q3. Open hotel.txt. In which piece is tablet-12: A, B, C or D?
+#hint q3: The idea, part 2: find the biggest starting number that isn't bigger than the last number of the address.
+q3: B
+
+# q4. In hotel.txt: are the printer and cam-door on the same network? (yes or no)
+#hint q4: The idea, part 2: find the piece of each one. Being close isn't enough.
+q4: no
+
+# q5. One camera has an address in the wrong piece. Which one? (its name)
+#hint q5: The idea, part 2: which piece is for cameras, and where does it start and stop?
+q5: cam-door
+
+# q6. What is the LAST address of piece C, the broadcast address? (Write the whole address.)
+#hint q6: The idea, part 3: it comes just before the start of the next piece.
+q6: 10.20.5.191
+
+# q7. Suppose the hotel had used /25 instead. Would front-desk and tablet-12 be on the same network? (yes or no)
+#hint q7: The idea, part 2: where do the two pieces of a /25 start?
+q7: yes
+
+# q8. The hotel expects 90 devices of guests at the same time. What is the smallest piece that fits them?
+#    a) a /26   b) a /25   c) a /24
+#hint q8: The idea, part 1: compare 90 with the sizes in the table.
+q8: b
+
+# q9. Somebody breaks into the camera with the wrong address. Which devices can they reach directly, without passing the router?
+#    a) the ones in piece B, the guests   b) the ones in piece C, the cameras   c) none at all
+#hint q9: The idea, part 4: is there a door between two devices in the same piece?
+q9: a
