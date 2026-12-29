@@ -1,0 +1,29 @@
+# E19: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E19
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Somebody changes one byte in the encrypted block 2 (CBC). Which block of the text becomes garbage? (a number)
+#hint q1: The idea, part 1: which block goes through AES?
+q1: 2 | block 2 | two
+
+# q2. And in which block of the text does only that one letter change? (a number)
+#hint q2: The idea, part 1: which block is mixed with block 2?
+q2: 3 | block 3 | three
+
+# q3. Why does a change in the start value make no garbage at all?
+#    a) the start value isn't decrypted, only mixed in   b) the start value is secret   c) the start value is too short
+#hint q3: The idea, part 2: which step does it skip?
+q3: a
+
+# q4. A program puts a normal SHA-256 behind each message, without any key. Does that stop an attacker? (yes or no)
+#hint q4: The idea, part 3: who can calculate a normal hash?
+q4: no
+
+# q5. What do you do first with a message that comes in?
+#    a) decrypt it   b) take the padding away   c) check the seal
+#hint q5: The idea, part 3: the last sentences.
+q5: c
+
+# q6. Which mode of AES encrypts and seals in one step?
+#hint q6: The idea, part 4: three letters. E10 named it, too.
+q6: gcm | aes-gcm | galois/counter mode

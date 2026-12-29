@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t">
+  <title id="t">A sealed message has three parts</title>
+  <defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#33506b"/></marker><marker id="hot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b3400e"/></marker></defs>
+  <rect width="760" height="210" rx="8" fill="#ffffff"/>
+  <rect x="20" y="60" width="170" height="48" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="105.0" y="89.6" text-anchor="middle" fill="#16232f" font-size="16">start value</text>
+  <text x="105.0" y="132" text-anchor="middle" fill="#5b6b7a" font-size="13">16 bytes, not secret</text>
+  <rect x="194" y="60" width="330" height="48" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="359.0" y="89.6" text-anchor="middle" fill="#16232f" font-size="16">encrypted blocks</text>
+  <text x="359.0" y="132" text-anchor="middle" fill="#5b6b7a" font-size="13">only the key opens them</text>
+  <rect x="528" y="60" width="210" height="48" fill="#fde8dc" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="633.0" y="89.6" text-anchor="middle" fill="#b3400e" font-size="16" font-weight="bold">seal (HMAC)</text>
+  <text x="633.0" y="132" text-anchor="middle" fill="#5b6b7a" font-size="13">32 bytes</text>
+  <text x="272" y="36" text-anchor="middle" fill="#16232f" font-size="14" font-weight="bold">all of this goes into the seal</text>
+  <path d="M22 54 V46 H522 V54" fill="none" stroke="#33506b" stroke-width="2"/>
+  <text x="20" y="170" text-anchor="start" fill="#16232f" font-size="15">Change anything on the left, and the seal is wrong.</text>
+  <text x="20" y="192" text-anchor="start" fill="#16232f" font-size="15">To make a new seal, you need the seal key.</text>
+</svg>

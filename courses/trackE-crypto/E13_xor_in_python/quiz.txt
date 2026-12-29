@@ -1,0 +1,24 @@
+# E13: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E13
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does Python give for   200 ^ 200 ?
+#hint q1: The idea, part 1: in how many bits do they differ?
+q1: 0 | zero
+
+# q2. The key has 5 bytes. Which place of the key belongs to place 12 of the message? (Both start with place 0.)
+#hint q2: The idea, part 3: the remainder.
+q2: 2 | two
+
+# q3. You have a message, and the same message encrypted with XOR. What does   message XOR encrypted   give you?
+#hint q3: The idea, part 4: the third of three things.
+q3: the key | key
+
+# q4. Every byte of the key is 0. What does the encrypted message look like?
+#    a) like random signs   b) exactly like the message   c) only zeros
+#hint q4: The idea, part 1: 0 differs from a bit only when that bit is 1.
+q4: b
+
+# q5. Run your exercise. Behind what does the spare key hang now?
+#hint q5: Your turn: find_key gives you the key of letter.hex, and repeat_key opens it.
+q5: the blue calendar | blue calendar | a blue calendar | the calendar | calendar | a calendar

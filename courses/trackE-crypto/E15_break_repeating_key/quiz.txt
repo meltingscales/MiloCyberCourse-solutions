@@ -1,0 +1,28 @@
+# E15: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E15
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. The key has 6 letters. Place 2 of the message uses the same key letter as place ... (write the next one)
+#hint q1: The idea, part 2: how far is it to the next one?
+q1: 8 | eight
+
+# q2. Which letters does   b"abcdefgh"[1::3]   take?
+#hint q2: The idea, part 2: start at place 1, and jump 3 further each time.
+q2: beh | b"beh" | b'beh' | b e h | b, e, h
+
+# q3. Moved by 2: 3 percent are equal. By 3: 2 percent. By 4: 3 percent. By 5: 8 percent. By 6: 2 percent. How long is the key?
+#hint q3: The idea, part 1: which one stands out?
+q3: 5 | five
+
+# q4. The key has 4 letters. Which other number up to 10 gives many equal places, too?
+#hint q4: The idea, part 1: when does the key fit on itself again?
+q4: 8 | eight
+
+# q5. Which message can this attack NOT open?
+#    a) a long one with a short key   b) one with a random key that is as long as the message   c) one with the key "password"
+#hint q5: The idea, part 3: how long is a column then?
+q5: b
+
+# q6. Run your exercise. What is the code of the new alarm?
+#hint q6: Your turn: break_repeating_key opens secret.txt.
+q6: 7714

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t">
+  <title id="t">One changed byte in an encrypted block changes the same place in the next block of the text</title>
+  <defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#33506b"/></marker><marker id="hot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b3400e"/></marker></defs>
+  <rect width="760" height="320" rx="8" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" fill="#16232f" font-size="15" font-weight="bold">the encrypted message</text>
+  <rect x="20" y="42" width="170" height="44" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="105.0" y="69.25" text-anchor="middle" fill="#16232f" font-size="15">start value</text>
+  <rect x="205" y="42" width="170" height="44" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="290.0" y="69.25" text-anchor="middle" fill="#16232f" font-size="15">block 1</text>
+  <rect x="390" y="42" width="170" height="44" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="475.0" y="69.25" text-anchor="middle" fill="#16232f" font-size="15">block 2</text>
+  <rect x="575" y="42" width="170" height="44" fill="#eef4fa" stroke="#33506b" stroke-width="1.5"/>
+  <text x="660.0" y="69.25" text-anchor="middle" fill="#16232f" font-size="15">block 3</text>
+  <rect x="206" y="43" width="12" height="42" fill="#fde8dc" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="206" y="106" text-anchor="start" fill="#b3400e" font-size="13" font-weight="bold">one byte changed</text>
+  <line x1="290" y1="116" x2="290" y2="196" stroke="#33506b" stroke-width="2" marker-end="url(#head)"/>
+  <line x1="330" y1="90" x2="402" y2="196" stroke="#b3400e" stroke-width="2" marker-end="url(#hot)"/>
+  <text x="385" y="140" text-anchor="start" fill="#b3400e" font-size="14" font-weight="bold">XOR</text>
+  <text x="20" y="146" text-anchor="start" fill="#5b6b7a" font-size="14">decrypt, then XOR</text>
+  <text x="20" y="164" text-anchor="start" fill="#5b6b7a" font-size="14">with the encrypted</text>
+  <text x="20" y="182" text-anchor="start" fill="#5b6b7a" font-size="14">block before it</text>
+  <text x="20" y="232" text-anchor="start" fill="#16232f" font-size="15" font-weight="bold">the text</text>
+  <rect x="205" y="205" width="170" height="44" fill="#fde8dc" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="213.5" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">?</text>
+  <text x="223.7" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">2</text>
+  <text x="233.9" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">#</text>
+  <text x="244.1" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">^</text>
+  <text x="254.3" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">%</text>
+  <text x="264.5" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">8</text>
+  <text x="274.7" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">f</text>
+  <text x="284.9" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">~</text>
+  <text x="295.1" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">&amp;</text>
+  <text x="305.3" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">=</text>
+  <text x="315.5" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">x</text>
+  <text x="325.7" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">@</text>
+  <text x="335.9" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">b</text>
+  <text x="346.1" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">z</text>
+  <text x="356.29999999999995" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">!</text>
+  <text x="366.5" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-family="Consolas, Menlo, monospace">k</text>
+  <text x="290" y="272" text-anchor="middle" fill="#5b6b7a" font-size="14">garbage</text>
+  <rect x="390" y="205" width="170" height="44" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <rect x="392" y="209" width="13" height="36" fill="#fde8dc" stroke="#b3400e" stroke-width="1.5"/>
+  <text x="398.5" y="232" text-anchor="middle" fill="#b3400e" font-size="14" font-weight="bold" font-family="Consolas, Menlo, monospace">9</text>
+  <text x="408.7" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">0</text>
+  <text x="418.9" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace"> </text>
+  <text x="429.1" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">c</text>
+  <text x="439.3" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">h</text>
+  <text x="449.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">a</text>
+  <text x="459.7" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">i</text>
+  <text x="469.9" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">r</text>
+  <text x="480.1" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">s</text>
+  <text x="490.3" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">,</text>
+  <text x="500.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace"> </text>
+  <text x="510.7" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">p</text>
+  <text x="520.9" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">l</text>
+  <text x="531.1" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">e</text>
+  <text x="541.3" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">a</text>
+  <text x="551.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">s</text>
+  <text x="475" y="272" text-anchor="middle" fill="#5b6b7a" font-size="14">only one letter is new</text>
+  <rect x="575" y="205" width="170" height="44" fill="#ffffff" stroke="#33506b" stroke-width="1.5"/>
+  <text x="583.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">t</text>
+  <text x="593.7" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">o</text>
+  <text x="603.9" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace"> </text>
+  <text x="614.1" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">r</text>
+  <text x="624.3" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">o</text>
+  <text x="634.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">o</text>
+  <text x="644.7" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">m</text>
+  <text x="654.9" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace"> </text>
+  <text x="665.1" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">4</text>
+  <text x="675.3" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace"> </text>
+  <text x="685.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">t</text>
+  <text x="695.7" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">o</text>
+  <text x="705.9" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">d</text>
+  <text x="716.1" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">a</text>
+  <text x="726.3" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">y</text>
+  <text x="736.5" y="232" text-anchor="middle" fill="#16232f" font-size="14" font-family="Consolas, Menlo, monospace">.</text>
+  <text x="660" y="272" text-anchor="middle" fill="#5b6b7a" font-size="14">unchanged</text>
+  <text x="20" y="304" text-anchor="start" fill="#16232f" font-size="15" font-weight="bold">20 chairs became 90 chairs, without the key.</text>
+</svg>

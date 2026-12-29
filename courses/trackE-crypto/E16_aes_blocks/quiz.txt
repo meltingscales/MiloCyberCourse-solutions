@@ -1,0 +1,27 @@
+# E16: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E16
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. How many bytes does one block of AES have?
+#hint q1: The idea, part 1: the box in the picture.
+q1: 16 | sixteen
+
+# q2. A message has 80 bytes. How many blocks is that?
+#hint q2: The idea, part 2: cut it into pieces.
+q2: 5 | five
+
+# q3. The encrypted blocks are   P Q P P R   . What does count_repeats give?
+#hint q3: The idea, part 3: how many were there before?
+q3: 2 | two
+
+# q4. ECB shows the pattern. Does a longer key help? (yes or no)
+#hint q4: The idea, part 2: same block, same key, whatever the key is.
+q4: no
+
+# q5. An encrypted message has no equal blocks. Do you know for sure that it isn't ECB? (yes or no)
+#hint q5: The idea, part 3: what if the text itself has no equal blocks?
+q5: no
+
+# q6. Run your exercise. Which message in messages.txt uses ECB? (a number)
+#hint q6: Your turn: find_ecb counts from 1.
+q6: 14 | message 14 | fourteen

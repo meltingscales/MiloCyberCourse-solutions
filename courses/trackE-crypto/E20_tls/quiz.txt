@@ -1,0 +1,31 @@
+# E20: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py E20
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does the website show in the handshake, to prove who it is?
+#hint q1: The idea, part 1: step 2 in the picture.
+q1: a certificate | certificate | its certificate | the certificate
+
+# q2. How do both sides get the same secret key?
+#    a) the website sends it in the certificate   b) they make it together, as in E4   c) the browser reads it from a list
+#hint q2: The idea, part 1: step 1 in the picture.
+q2: b
+
+# q3. What can somebody on the way still see?
+#    a) your password   b) the text of the page   c) the name of the website
+#hint q3: The idea, part 3: the demo looks for it.
+q3: c
+
+# q4. You visit   mail.example   , and the certificate is for   shop.example   . Which text does your program give back?
+#hint q4: The idea, part 2: one of the four reasons.
+q4: wrong name
+
+# q5. A colleague switches the check of the certificate off, "because it's encrypted anyway". What's the problem?
+#    a) none   b) it gets slower   c) you may be talking to anybody
+#hint q5: The idea, part 4: encrypted for whom?
+q5: c
+
+# q6. Which part of TLS stops the attack from E19?
+#    a) every piece of data has a seal   b) the certificate   c) the longer key
+#hint q6: The idea, part 3: the table.
+q6: a
