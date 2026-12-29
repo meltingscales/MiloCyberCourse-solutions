@@ -12,13 +12,13 @@ JOBS = ["kim 12", "ada 3", "kim 30", "ben 7", "ada 5"]
 
 
 # Step 1: "kim 12" becomes ("kim", 12), and 12 has to be a number.
-def parse_job(line):
+def parse_job(line: str) -> tuple[str, int]:
     name, pages = line.split()
     return name, int(pages)
 
 
 # Step 2: this function uses the one above. Give it the line.
-def pages_per_person(lines):
+def pages_per_person(lines: list[str]) -> dict[str, int]:
     totals = {}
     for line in lines:
         name, pages = parse_job(line)
@@ -27,7 +27,7 @@ def pages_per_person(lines):
 
 
 # Step 3: one text for each person, for example   kim: 42 pages
-def report_lines(totals):
+def report_lines(totals: dict[str, int]) -> list[str]:
     rows = []
     for name in sorted(totals):
         rows.append(f"{name}: {totals[name]} pages")
@@ -35,15 +35,17 @@ def report_lines(totals):
 
 
 # Step 4: put it together. What does report_lines need?
-def make_report(lines):
+def make_report(lines: list[str]) -> list[str]:
     return report_lines(pages_per_person(lines))
 
 
 # ---------- Don't change anything below this line: it checks your steps ----------
+from collections.abc import Callable
+
 results = []
 
 
-def attempt(function, *values):
+def attempt(function: Callable, *values: object) -> object:
     """What the function gives back, or its error as text."""
     try:
         return function(*values)
@@ -51,7 +53,7 @@ def attempt(function, *values):
         return f"{type(error).__name__}: {error}"
 
 
-def check(step, task, got, wanted, hint):
+def check(step: int, task: str, got: object, wanted: object, hint: str) -> None:
     results.append(got == wanted)
     if got == wanted:
         print(f"[ok]      step {step}: {task}")

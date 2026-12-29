@@ -1,7 +1,7 @@
 """5n: reference solution."""
 
 
-def count_failed(names):
+def count_failed(names: list[str]) -> dict[str, int]:
     counts = {}
     for name in names:
         name = name.lower()
@@ -9,7 +9,7 @@ def count_failed(names):
     return counts
 
 
-def over_limit(counts, limit):
+def over_limit(counts: dict[str, int], limit: int) -> list[str]:
     names = []
     for name in sorted(counts):
         if counts[name] > limit:
@@ -17,7 +17,7 @@ def over_limit(counts, limit):
     return names
 
 
-def top_account(counts):
+def top_account(counts: dict[str, int]) -> str | None:
     best_name = None
     best_number = 0
     for name, number in counts.items():

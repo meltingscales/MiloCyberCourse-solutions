@@ -1,7 +1,7 @@
 """5s: reference solution."""
 
 
-def parse_ticket(line):
+def parse_ticket(line: str) -> dict | None:
     parts = line.strip().split(";")
     if len(parts) != 4:
         return None
@@ -13,7 +13,7 @@ def parse_ticket(line):
     return {"id": ticket, "priority": priority, "subject": subject, "minutes": minutes}
 
 
-def read_tickets(path):
+def read_tickets(path: str) -> list[dict]:
     tickets = []
     with open(path, encoding="utf-8") as file:
         for line in file:
@@ -23,7 +23,7 @@ def read_tickets(path):
     return tickets
 
 
-def count_priorities(tickets):
+def count_priorities(tickets: list[dict]) -> dict[str, int]:
     counts = {}
     for ticket in tickets:
         priority = ticket["priority"]
@@ -31,7 +31,7 @@ def count_priorities(tickets):
     return counts
 
 
-def slowest(tickets):
+def slowest(tickets: list[dict]) -> str | None:
     found = None
     most = -1
     for ticket in tickets:
@@ -41,7 +41,7 @@ def slowest(tickets):
     return found
 
 
-def make_report(tickets):
+def make_report(tickets: list[dict]) -> list[str]:
     rows = [f"tickets: {len(tickets)}"]
     counts = count_priorities(tickets)
     for priority in sorted(counts):
@@ -50,7 +50,7 @@ def make_report(tickets):
     return rows
 
 
-def main():
+def main() -> None:
     print("one line: ", parse_ticket("T-102;high;nobody can log in;95"))
     tickets = read_tickets("tickets.txt")
     print("good lines:", len(tickets))

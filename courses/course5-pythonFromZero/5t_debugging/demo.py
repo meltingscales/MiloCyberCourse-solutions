@@ -1,7 +1,7 @@
 """Demo for 5t: walk through this program with the debugger. Don't change it: guided.py asks what you see."""
 
 
-def points(minutes):
+def points(minutes: int) -> int:
     if minutes > 60:
         return 3
     if minutes > 15:
@@ -9,7 +9,7 @@ def points(minutes):
     return 0
 
 
-def score(waits):
+def score(waits: list[int]) -> int:
     total = 0
     for minutes in waits:
         total += points(minutes)

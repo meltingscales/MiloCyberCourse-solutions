@@ -1,7 +1,7 @@
 """5p: reference solution."""
 
 
-def read_port(text):
+def read_port(text: str) -> int | None:
     try:
         port = int(text)
     except ValueError:
@@ -11,14 +11,14 @@ def read_port(text):
     return port
 
 
-def percent(part, total):
+def percent(part: int, total: int) -> float:
     try:
         return part / total * 100
     except ZeroDivisionError:
         return 0.0
 
 
-def add_up(texts):
+def add_up(texts: list[str]) -> tuple[int, int]:
     total = 0
     bad = 0
     for text in texts:

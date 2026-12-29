@@ -11,7 +11,7 @@ Repair the functions, and don't write new ones: a small change is enough for eac
 """
 
 
-def logins_per_person(names):
+def logins_per_person(names: list[str]) -> dict[str, int]:
     """A dictionary: how often is each name in the list?"""
     counts = {}
     for name in names:
@@ -19,7 +19,7 @@ def logins_per_person(names):
     return counts
 
 
-def count_slow(seconds):
+def count_slow(seconds: list[str]) -> int:
     """seconds is a list of texts, like ["9", "12"]. How many of them are MORE than 10 seconds?"""
     slow = 0
     for text in seconds:
@@ -28,7 +28,7 @@ def count_slow(seconds):
     return slow
 
 
-def first_name(names):
+def first_name(names: list[str]) -> str | None:
     """The name that comes first in the alphabet, None for an empty list."""
     first = None
     for name in names:

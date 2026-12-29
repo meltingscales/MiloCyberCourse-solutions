@@ -1,7 +1,7 @@
 """5x, version A, part 2: reference solution."""
 
 
-def read_events(path):
+def read_events(path: str) -> list[dict[str, str]]:
     events = []
     with open(path, encoding="utf-8") as file:
         for line in file:
@@ -12,14 +12,14 @@ def read_events(path):
     return events
 
 
-def count_doors(events):
+def count_doors(events: list[dict[str, str]]) -> int:
     doors = set()
     for event in events:
         doors.add(event["door"])
     return len(doors)
 
 
-def denied_per_person(events):
+def denied_per_person(events: list[dict[str, str]]) -> dict[str, int]:
     counts = {}
     for event in events:
         if event["result"] == "denied":
@@ -27,7 +27,7 @@ def denied_per_person(events):
     return counts
 
 
-def to_check(counts, limit):
+def to_check(counts: dict[str, int], limit: int) -> list[str]:
     names = []
     for name in sorted(counts):
         if counts[name] >= limit:
@@ -35,7 +35,7 @@ def to_check(counts, limit):
     return names
 
 
-def main():
+def main() -> None:
     events = read_events("a2_doors.txt")
     denied = denied_per_person(events)
     print("entries:", len(events))

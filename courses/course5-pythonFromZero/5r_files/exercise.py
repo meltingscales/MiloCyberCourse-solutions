@@ -1,7 +1,7 @@
 """5r: reference solution."""
 
 
-def count_failed(path):
+def count_failed(path: str) -> dict[str, int]:
     counts = {}
     with open(path, encoding="utf-8") as file:
         for line in file:
@@ -14,7 +14,7 @@ def count_failed(path):
     return counts
 
 
-def write_report(path, counts):
+def write_report(path: str, counts: dict[str, int]) -> None:
     total = 0
     with open(path, "w", encoding="utf-8") as file:
         for name in sorted(counts):

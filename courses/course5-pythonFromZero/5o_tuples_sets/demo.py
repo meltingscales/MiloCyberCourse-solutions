@@ -5,7 +5,7 @@ name, port = server
 print(name, "listens on port", port)
 
 
-def shortest_and_longest(minutes):
+def shortest_and_longest(minutes: list[int]) -> tuple[int, int]:
     return min(minutes), max(minutes)
 
 

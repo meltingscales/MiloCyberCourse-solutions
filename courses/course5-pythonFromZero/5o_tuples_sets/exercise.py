@@ -1,15 +1,15 @@
 """5o: reference solution."""
 
 
-def count_visitors(addresses):
+def count_visitors(addresses: list[str]) -> int:
     return len(set(addresses))
 
 
-def blocked_visitors(addresses, blocklist):
+def blocked_visitors(addresses: list[str], blocklist: list[str]) -> list[str]:
     return sorted(set(addresses) & set(blocklist))
 
 
-def split_ports(services):
+def split_ports(services: list[tuple[str, bool]]) -> tuple[list[str], list[str]]:
     open_names = []
     closed_names = []
     for name, is_open in services:

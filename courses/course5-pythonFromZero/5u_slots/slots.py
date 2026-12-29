@@ -12,7 +12,7 @@ SYMBOLS = ["CHERRY", "LEMON", "BELL", "STAR", "SEVEN"]
 STARTING_BALANCE = 100
 
 
-def spin(rng: random.Random) -> list:
+def spin(rng: random.Random) -> list[str]:
     """Return a list of 3 symbols, each picked with rng.choice(SYMBOLS).
 
     Use the rng you were given (not the random module directly) so the grader can repeat your spins.
@@ -20,7 +20,7 @@ def spin(rng: random.Random) -> list:
     return [rng.choice(SYMBOLS) for _ in range(3)]
 
 
-def payout(reels: list, bet: int) -> int:
+def payout(reels: list[str], bet: int) -> int:
     """How much the player WINS (0 if they lose). The bet was already taken from their balance.
 
     three SEVENs        -> bet * 50
@@ -36,7 +36,7 @@ def payout(reels: list, bet: int) -> int:
     return 0
 
 
-def parse_bet(text: str, balance: int):
+def parse_bet(text: str, balance: int) -> int | None:
     """Turn what the user typed into a bet. Return an int, or None if the bet is invalid.
 
     Valid bets are whole numbers from 1 up to the current balance. Ignore surrounding spaces.
@@ -50,7 +50,7 @@ def parse_bet(text: str, balance: int):
     return bet if 1 <= bet <= balance else None
 
 
-def main():
+def main() -> None:
     seed = os.environ.get("SLOTS_SEED")
     rng = random.Random(int(seed)) if seed else random.Random()
     balance = STARTING_BALANCE

@@ -8,18 +8,18 @@ extensions = {"kim": 4711, "ada": 4720}
 
 
 # Step 2: look up a person. The dictionary and the name come in as parameters.
-def extension_of(book, name):
+def extension_of(book: dict[str, int], name: str) -> int:
     return book[name]
 
 
 # Step 3: write a new person into the dictionary, or a new number for somebody who's already in it.
-def save_person(book, name, number):
+def save_person(book: dict[str, int], name: str, number: int) -> dict[str, int]:
     book[name] = number
     return book
 
 
 # Step 4: how often was each room booked? Start at 0 when the room isn't in the dictionary yet.
-def count_rooms(bookings):
+def count_rooms(bookings: list[str]) -> dict[str, int]:
     counts = {}
     for room in bookings:
         counts[room] = counts.get(room, 0) + 1
@@ -27,10 +27,12 @@ def count_rooms(bookings):
 
 
 # ---------- Don't change anything below this line: it checks your steps ----------
+from collections.abc import Callable
+
 results = []
 
 
-def attempt(function, *values):
+def attempt(function: Callable, *values: object) -> object:
     """What the function gives back, or its error as text."""
     try:
         return function(*values)
@@ -38,7 +40,7 @@ def attempt(function, *values):
         return f"{type(error).__name__}: {error}"
 
 
-def check(step, task, got, wanted, hint):
+def check(step: int, task: str, got: object, wanted: object, hint: str) -> None:
     results.append(got == wanted)
     if got == wanted:
         print(f"[ok]      step {step}: {task}")

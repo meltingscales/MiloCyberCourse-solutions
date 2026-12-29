@@ -1,7 +1,7 @@
 """5x, version B, part 2: reference solution."""
 
 
-def read_backups(path):
+def read_backups(path: str) -> list[dict[str, str]]:
     backups = []
     with open(path, encoding="utf-8") as file:
         for line in file:
@@ -12,14 +12,14 @@ def read_backups(path):
     return backups
 
 
-def count_days(backups):
+def count_days(backups: list[dict[str, str]]) -> int:
     days = set()
     for backup in backups:
         days.add(backup["day"])
     return len(days)
 
 
-def failed_per_computer(backups):
+def failed_per_computer(backups: list[dict[str, str]]) -> dict[str, int]:
     counts = {}
     for backup in backups:
         if backup["result"] == "failed":
@@ -27,7 +27,7 @@ def failed_per_computer(backups):
     return counts
 
 
-def worst(counts):
+def worst(counts: dict[str, int]) -> str | None:
     found = None
     most = 0
     for computer, number in counts.items():
@@ -37,7 +37,7 @@ def worst(counts):
     return found
 
 
-def main():
+def main() -> None:
     backups = read_backups("b2_backups.txt")
     failed = failed_per_computer(backups)
     print("entries:", len(backups))

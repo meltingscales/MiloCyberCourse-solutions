@@ -5,33 +5,33 @@ Everything you need is on the lesson's page: "The idea", part 4, and the section
 """
 
 
-def type_name(value) -> str:
+def type_name(value: object) -> str:
     return type(value).__name__
 
 
-def to_number(text: str):
+def to_number(text: str) -> int | float:
     try:
         return int(text)
     except ValueError:
         return float(text)
 
 
-def word_counts(sentence: str) -> dict:
+def word_counts(sentence: str) -> dict[str, int]:
     counts = {}
     for word in sentence.lower().split():
         counts[word] = counts.get(word, 0) + 1
     return counts
 
 
-def evens(numbers: list) -> list:
+def evens(numbers: list[int]) -> list[int]:
     return [n for n in numbers if n % 2 == 0]
 
 
-def swap(pair: tuple) -> tuple:
+def swap(pair: tuple[object, object]) -> tuple[object, object]:
     return (pair[1], pair[0])
 
 
-def is_truthy(value) -> bool:
+def is_truthy(value: object) -> bool:
     return bool(value)
 
 

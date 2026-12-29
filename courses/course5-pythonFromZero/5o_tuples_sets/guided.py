@@ -4,31 +4,33 @@ The solved version.
 """
 
 # Step 1: give back two values: the first name in the list, and how many names there are.
-def first_and_count(names):
+def first_and_count(names: list[str]) -> tuple[str, int]:
     return names[0], len(names)
 
 
 # Step 2: unpack the tuple, for example ("mail", 25), into the two variables.
-def describe(service):
+def describe(service: tuple[str, int]) -> str:
     name, port = service
     return f"{name} on port {port}"
 
 
 # Step 3: how many different ports are in the list? Turn it into a set first.
-def how_many_different(ports):
+def how_many_different(ports: list[int]) -> int:
     return len(set(ports))
 
 
 # Step 4: both are sets. Who was invited, but isn't here?
-def missing(invited, here):
+def missing(invited: set[str], here: set[str]) -> list[str]:
     return sorted(invited - here)
 
 
 # ---------- Don't change anything below this line: it checks your steps ----------
+from collections.abc import Callable
+
 results = []
 
 
-def attempt(function, *values):
+def attempt(function: Callable, *values: object) -> object:
     """What the function gives back, or its error as text."""
     try:
         return function(*values)
@@ -36,7 +38,7 @@ def attempt(function, *values):
         return f"{type(error).__name__}: {error}"
 
 
-def check(step, task, got, wanted, hint):
+def check(step: int, task: str, got: object, wanted: object, hint: str) -> None:
     results.append(got == wanted)
     if got == wanted:
         print(f"[ok]      step {step}: {task}")

@@ -17,13 +17,13 @@ DOOR_LOG = [
 ]
 
 
-def parse_line(line):
+def parse_line(line: str) -> tuple[str, str]:
     """Step 1: "08:02 kim in" becomes ("kim", "in")."""
     time, name, direction = line.split()
     return name, direction
 
 
-def last_directions(lines):
+def last_directions(lines: list[str]) -> dict[str, str]:
     """Step 2: a dictionary with the last direction of each person."""
     last = {}
     for line in lines:
@@ -32,7 +32,7 @@ def last_directions(lines):
     return last
 
 
-def still_inside(last):
+def still_inside(last: dict[str, str]) -> list[str]:
     """Step 3: the names whose last direction is "in", in alphabetical order."""
     names = []
     for name in sorted(last):
@@ -41,7 +41,7 @@ def still_inside(last):
     return names
 
 
-def main():
+def main() -> None:
     """Step 4: the steps, in order."""
     last = last_directions(DOOR_LOG)
     print("step 2:", last)

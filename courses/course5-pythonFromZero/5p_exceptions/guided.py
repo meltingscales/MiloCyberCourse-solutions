@@ -4,7 +4,7 @@ The solved version.
 """
 
 # Step 1: which exception does int("ten") raise? Write its name, without quotes. Then: the answer for such a text is 0.
-def to_minutes(text):
+def to_minutes(text: str) -> int:
     try:
         return int(text)
     except ValueError:
@@ -12,7 +12,7 @@ def to_minutes(text):
 
 
 # Step 2: nobody came? Then the average is 0.0, and not a crash.
-def average_wait(total, visitors):
+def average_wait(total: int, visitors: int) -> float:
     try:
         return total / visitors
     except ZeroDivisionError:
@@ -20,7 +20,7 @@ def average_wait(total, visitors):
 
 
 # Step 3: which line can fail here? Look up the room in the dictionary.
-def phone_of(book, room):
+def phone_of(book: dict[str, int], room: str) -> int | str:
     try:
         return book[room]
     except KeyError:
@@ -28,10 +28,12 @@ def phone_of(book, room):
 
 
 # ---------- Don't change anything below this line: it checks your steps ----------
+from collections.abc import Callable
+
 results = []
 
 
-def attempt(function, *values):
+def attempt(function: Callable, *values: object) -> object:
     """What the function gives back, or its error as text."""
     try:
         return function(*values)
@@ -39,7 +41,7 @@ def attempt(function, *values):
         return f"{type(error).__name__}: {error}"
 
 
-def check(step, task, got, wanted, hint):
+def check(step: int, task: str, got: object, wanted: object, hint: str) -> None:
     results.append(got == wanted)
     if got == wanted:
         print(f"[ok]      step {step}: {task}")

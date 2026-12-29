@@ -10,7 +10,7 @@ import tkinter as tk
 
 
 class YesNoApp:
-    def __init__(self, root: tk.Tk):
+    def __init__(self, root: tk.Tk) -> None:
         self.root = root
         root.title("Yes or No?")
         self.label = tk.Label(root, text="Do you like cyber security?", font=("Arial", 14))
@@ -21,10 +21,10 @@ class YesNoApp:
         self.no_button = tk.Button(root, text="No", width=8, command=self.on_no)
         self.no_button.pack(side="right", padx=20, pady=10)
 
-    def on_yes(self):
+    def on_yes(self) -> None:
         self.label.config(text="Awesome!")
 
-    def on_no(self):
+    def on_no(self) -> None:
         self.root.destroy()
 
 

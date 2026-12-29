@@ -43,7 +43,7 @@ def calculate(a: float, op: str, b: float) -> float:
 class CalculatorApp:
     KEYS = ["7", "8", "9", "/", "4", "5", "6", "*", "1", "2", "3", "-", "0", ".", "=", "+"]
 
-    def __init__(self, root: tk.Tk):
+    def __init__(self, root: tk.Tk) -> None:
         self.root = root
         root.title("Calculator")
         self.display = tk.StringVar(value="0")
@@ -58,7 +58,7 @@ class CalculatorApp:
         self.stored = None   # the number stored before an operator, as a float (or None)
         self.op = None       # the pending operator: "+", "-", "*", "/" (or None)
 
-    def press(self, key: str):
+    def press(self, key: str) -> None:
         if key == "C":
             self._clear()
         elif key.isdigit() or key == ".":
@@ -90,11 +90,11 @@ class CalculatorApp:
             self.current = format_number(result)
             self.display.set(self.current)
 
-    def _clear(self):
+    def _clear(self) -> None:
         self.current, self.stored, self.op = "", None, None
         self.display.set("0")
 
-    def _error(self):
+    def _error(self) -> None:
         self._clear()
         self.display.set("Error")
 

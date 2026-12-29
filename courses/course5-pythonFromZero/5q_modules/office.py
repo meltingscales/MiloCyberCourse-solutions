@@ -3,7 +3,7 @@
 COMPANY = "Example Office"
 
 
-def badge_text(name):
+def badge_text(name: str) -> str:
     return f"VISITOR {name}"
 
 

@@ -12,7 +12,7 @@ Repair the functions, and don't write new ones: a small change is enough for eac
 """
 
 
-def count_short(passwords):
+def count_short(passwords: list[str]) -> int:
     """How many passwords have fewer than 12 characters?"""
     count = 0
     for password in passwords:
@@ -21,7 +21,7 @@ def count_short(passwords):
     return count
 
 
-def longest(passwords):
+def longest(passwords: list[str]) -> int:
     """The length of the longest password, 0 for an empty list."""
     most = 0
     for i in range(len(passwords)):
@@ -30,7 +30,7 @@ def longest(passwords):
     return most
 
 
-def percent(part, total):
+def percent(part: int, total: int) -> float:
     """How many percent of total is part? If total is 0, the answer is 0.0."""
     if total == 0:
         return 0.0

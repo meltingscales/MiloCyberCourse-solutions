@@ -1,7 +1,7 @@
 """Demo for 5p: a program that survives bad input."""
 
 
-def to_seats(text):
+def to_seats(text: str) -> int:
     try:
         seats = int(text)
         print("   int() worked")

@@ -5,18 +5,18 @@ from datetime import date
 import blocklist
 
 
-def password_age(changed, today):
+def password_age(changed: str, today: str) -> int:
     return (date.fromisoformat(today) - date.fromisoformat(changed)).days
 
 
-def spot_check(rng, names, count):
+def spot_check(rng: random.Random, names: list[str], count: int) -> list[str]:
     picked = []
     for _ in range(count):
         picked.append(rng.choice(names))
     return picked
 
 
-def gate(address):
+def gate(address: str) -> str:
     if address in blocklist.BLOCKED:
         return "blocked"
     return "allowed"

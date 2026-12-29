@@ -25,10 +25,12 @@ free = seats_left(30, 12)
 
 
 # ---------- Don't change anything below this line: it checks your steps ----------
+from collections.abc import Callable
+
 results = []
 
 
-def attempt(function, *values):
+def attempt(function: Callable, *values: object) -> object:
     """What the function gives back, or its error as text."""
     try:
         return function(*values)
@@ -36,7 +38,7 @@ def attempt(function, *values):
         return f"{type(error).__name__}: {error}"
 
 
-def check(step, task, got, wanted, hint):
+def check(step: int, task: str, got: object, wanted: object, hint: str) -> None:
     results.append(got == wanted)
     if got == wanted:
         print(f"[ok]      step {step}: {task}")

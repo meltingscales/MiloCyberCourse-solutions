@@ -9,32 +9,34 @@ import office
 
 
 # Step 1: how many days are there between two dates? .days turns the answer into a number.
-def days_between(first, last):
+def days_between(first: date, last: date) -> int:
     return (last - first).days
 
 
 # Step 2: pick one of the doors by chance. rng is a random generator, like in the demo.
-def pick_door(rng, doors):
+def pick_door(rng: random.Random, doors: list[str]) -> str:
     return rng.choice(doors)
 
 
 # Step 3: two generators that should give the same numbers. What does the second one need?
-def same_numbers(seed):
+def same_numbers(seed: int) -> bool:
     one = random.Random(seed)
     two = random.Random(seed)
     return one.randint(1, 1000000) == two.randint(1, 1000000)
 
 
 # Step 4: office.py is in this folder. Call its function badge_text with the name.
-def badge_for(name):
+def badge_for(name: str) -> str:
     return office.badge_text(name)
 
 
 # ---------- Don't change anything below this line: it checks your steps ----------
+from collections.abc import Callable
+
 results = []
 
 
-def attempt(function, *values):
+def attempt(function: Callable, *values: object) -> object:
     """What the function gives back, or its error as text."""
     try:
         return function(*values)
@@ -42,7 +44,7 @@ def attempt(function, *values):
         return f"{type(error).__name__}: {error}"
 
 
-def check(step, task, got, wanted, hint):
+def check(step: int, task: str, got: object, wanted: object, hint: str) -> None:
     results.append(got == wanted)
     if got == wanted:
         print(f"[ok]      step {step}: {task}")
