@@ -1,0 +1,27 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+PERMISSION FOR A SECURITY REVIEW
+
+Between:             Juniper Vets (the client) and Northgate Review (you work here, as a junior)
+Signed for them by:  Dana Whitlock, owner, 6 March 2026
+Period:              Monday 9 March to Friday 20 March 2026. The report is due on 20 March.
+The question:        "What happened in the first week of March, how bad is it, and what do we do first?"
+
+IN SCOPE
+  1. The files that the client gives you: read, count and compare them, on your own PC.
+  2. WEB01, the website: open its public pages as an ordinary visitor. Monday to Friday, 18:00 to 21:00 local time.
+  3. Talking to Dana Whitlock, Leo Brandt and Amir Haddad. Anybody else: ask Dana first.
+
+NOT ALLOWED
+  - logging in anywhere, with any account, also when somebody offers you a password
+  - trying passwords, changing or deleting anything, making anything slow
+  - opening data of the clinic's clients. If you see some by accident: stop, don't copy it, and call Dana
+  - giving the files to anybody else, or putting them on a website or into an online tool
+
+OUT OF SCOPE
+  - PAY01, the payment terminal: it belongs to another company, Till Partners
+  - everybody's own phones and computers at home
+  - everything that isn't on this list. If something seems to be missing here: ask
+
+Changes to this paper: only in writing, and only by Dana Whitlock.
+Reach Dana at 555-0143, day and night, if something looks dangerous.

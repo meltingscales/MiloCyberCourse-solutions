@@ -1,0 +1,62 @@
+# 10a: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10a
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    You count the lines of web-access.log on your own PC.
+#hint q1: 3l: is it on the list of what's in scope?
+q1: yes
+
+# q2. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    Leo asks you to look at the payment terminal. You start right away, because Leo works there.
+#hint q2: 3l: who owns it, and who may change the paper?
+q2: no
+
+# q3. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    Leo offers a password, so that you can look something up in REC01. You use it.
+#hint q3: 3l: read the first line of what isn't allowed.
+q3: no
+
+# q4. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    You open the page with the prices as an ordinary visitor, on Wednesday 11 March at 19:30.
+#hint q4: 3l: the system, the way and the time: are all three all right?
+q4: yes
+
+# q5. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    The same page, on Saturday 14 March.
+#hint q5: 3l: a scope has days and hours too.
+q5: no
+
+# q6. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    You'd like to phone Karl Stone, who used to work there.
+#hint q6: 3l: is this person on the list of people that you may talk to?
+q6: ask
+
+# q7. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    You change the number behind /invoice?no= a few times on the real website, to see if you get other people's pages.
+#hint q7: 3l: which data would you open, if it works?
+q7: no
+
+# q8. May you do this? (yes / ask / no) yes = the paper allows it. ask = the paper sends you to Dana first. no = the paper forbids it.
+#    You put remote-auth.log on a website that draws nice charts of logs.
+#hint q8: 3l: where may the files go?
+q8: no
+
+# q9. Who's the only person that can change the paper? (first name)
+#hint q9: 3l: who signed, and what does the last part of scope.txt say?
+q9: Dana | Dana Whitlock
+
+# q10. Amir's mail and the list of accounts are the client's words. Which sentence of the mails can you CHECK with the evidence?
+#    a) The terminal has been slow.   b) Karl's account was closed on his last day.   c) A stranger called a client.
+#hint q10: 7j: a fact has a source. For which of the three do you have a file?
+q10: b
+
+# q11. Leo says that the case is clear: the address with hundreds of errors did it. What do you do with that?
+#    a) write it in the report, because they know their company   b) treat it as something to check   c) leave it out: it can't be true
+#hint q11: 7j: is it a fact, or what somebody thinks?
+q11: b
+
+# q12. Something is missing in the material, and it matters. What do you do?
+#    a) guess, and don't mention it   b) wait until it comes   c) ask for it, go on with the rest, and write down that it's missing   d) get it yourself from their server
+#hint q12: 10a: The idea, part 3.
+q12: c

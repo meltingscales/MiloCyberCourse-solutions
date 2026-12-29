@@ -1,0 +1,27 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+THE FIXES, AND HOW THEY WERE CHECKED, Tuesday 17 March 2026         (Amir Haddad)
+
+T1  "The invoice page is repaired: you can't open other people's invoices any more."
+    Checked from outside, without the link from a mail:
+      /invoice?no=20417         403
+      /invoice/print?no=20417   200
+
+T2  "kstone can't log in any more."
+    The list of accounts of today:  kstone,Karl Stone,REMOTE01 and REC01,off
+    I tried it on both computers, with a new password that I had set for this test, and then removed again:
+      REMOTE01  Permission denied      REC01  this account is off
+
+T3  "REMOTE01 doesn't take passwords any more."
+    Changed in sshd_config on 16 March at 10:00:  PasswordAuthentication no
+    From the log of 17 March:  Accepted password for leo from 203.0.113.25
+
+T4  "If the disk of REC01 breaks, we can put everything back."
+    From the log of this night:  copyjob, copy finished, 1204 files
+
+T5  "The old file with invoices is gone from the website."
+    /old-invoices.zip            404
+    In the new list of the website's files, it isn't there any more.
+
+T6  "PageForge is up to date."
+    The new version is 2.10. The hole is in all versions before 2.9. The website works.

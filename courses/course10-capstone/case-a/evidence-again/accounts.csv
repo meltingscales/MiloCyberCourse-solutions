@@ -1,0 +1,8 @@
+account,person,can use,status,password changed,remark
+dana,Dana Whitlock,REMOTE01 and REC01,on,2025-11-03,owner
+leo,Leo Brandt,REMOTE01 and REC01,on,2025-10-20,office manager
+ines,Ines Duarte,REMOTE01 and REC01,on,2025-12-01,vet
+marta,Marta Lund,REC01,on,2025-09-14,front desk
+kstone,Karl Stone,REMOTE01 and REC01,on,2024-06-02,"vet, temporary, until 2026-01-31"
+amir,Amir Haddad,REMOTE01,on,2026-01-12,Copperline IT
+copyjob,(program),REC01,on,2026-03-01,nightly copy

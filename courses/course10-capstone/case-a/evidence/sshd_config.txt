@@ -1,0 +1,6 @@
+# /etc/ssh/sshd_config on REMOTE01
+Port 22
+PermitRootLogin no
+#PasswordAuthentication no
+PasswordAuthentication yes
+PubkeyAuthentication yes

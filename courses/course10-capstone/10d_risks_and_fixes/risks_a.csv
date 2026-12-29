@@ -1,0 +1,9 @@
+id,likelihood,impact,score,place,finding
+R1,5,5,25,1,The website shows any invoice to anybody who changes the number in the address. (Evidence: web-access.log)
+R2,5,5,25,2,"The account of somebody who left still works. With it, the whole list of clients can be exported. (Evidence: accounts, records-app.csv)"
+R3,4,4,16,4,"REMOTE01 takes passwords, so strangers can guess them all day. A right guess gives control of a server. (Evidence: remote-auth.log. Is there a login that was guessed?)"
+R4,2,5,10,7,"The nightly copy fails. If the disk of REC01 breaks, the records of all clients are lost. (Evidence: records-app.csv)"
+R5,3,4,12,5,"The script of the nightly copy has a password in it, and every account on REMOTE01 can read it. It gives control of the copies. (Evidence: server-checks.txt)"
+R6,4,5,20,3,"old-invoices.zip, with invoices of 300 clients, is in the public folder of the website. (Evidence: web-access.log. Did somebody download it?)"
+R7,4,3,12,6,PageForge 2.8.4 has the hole EX-2026-32: a visitor can see what ONE other client typed in. (Evidence: warnings.csv)
+R8,2,2,4,8,"The PC at the front desk doesn't lock by itself, so a visitor could type in it. Only the calendar is open there, and nobody has done it so far. (Evidence: Leo, by phone)"

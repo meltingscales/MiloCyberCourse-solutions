@@ -1,0 +1,6 @@
+# /etc/ssh/sshd_config on REMOTE01
+Port 22
+PermitRootLogin no
+# people have keys. The scanner by the door can't use one
+PasswordAuthentication yes
+PubkeyAuthentication yes

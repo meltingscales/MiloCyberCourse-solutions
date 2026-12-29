@@ -1,0 +1,14 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+REPORT OF AN EARLIER CHECK, September 2025                  (Brightside IT Checks)
+
+"We visited Juniper Vets for one afternoon. Our findings:"
+
+S1  REMOTE01 accepts only SSH keys, no passwords.
+S2  Nobody can log in on REMOTE01 as root.
+S3  The accounts of people who have left are switched off.
+S4  ScribeDesk 4.10 on REC01 is older than 4.9, so it still has the hole EX-2026-31. Update this first.
+S5  The disk with the nightly copies is taken to another building every Friday.
+S6  WEB01 has only one port open for visitors: 443.
+
+"All in all, your security is in good shape."

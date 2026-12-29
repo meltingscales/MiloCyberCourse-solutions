@@ -1,0 +1,58 @@
+# 10c: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py 10c
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. Which address got the most answers with status 404 on the website?
+#hint q1: 9c: count the 404 lines for each address.
+q1: 203.0.113.66
+
+# q2. How many of that address's requests were answered with status 200?
+#hint q2: 9c: the same address, another status.
+q2: 2
+
+# q3. How often was the file old-invoices.zip really given to somebody (status 200)?
+#hint q3: 9c: look for its name in web-access.log, and look at the status.
+q3: 0
+
+# q4. How many failed logins are there in remote-auth.log, all together?
+#hint q4: 9d: count the lines with "Failed password".
+q4: 237
+
+# q5. One login on REMOTE01 worked in another way than all the others. Which account was it?
+#hint q5: 8k: first the lines with "Accepted". What comes after that word?
+q5: kstone
+
+# q6. From which address?
+#hint q6: 8k: the same line.
+q6: 192.0.2.214
+
+# q7. How many failed logins did that account have before it?
+#hint q7: 7g: count the failed lines of this one account.
+q7: 0
+
+# q8. So how did they get in, most likely?
+#    a) they guessed fast: hundreds of tries in minutes   b) they guessed slowly: one try every half hour or so   c) they already knew the password
+#hint q8: 7g: how many tries, and how far apart?
+q8: c
+
+# q9. How many clients or customers were in the file that this account exported from REC01? (one row each)
+#hint q9: 8k: what did the account do afterwards? Look in records-app.csv.
+q9: 1912 | 1,912
+
+# q10. How many DIFFERENT invoices did that address really get from the website? (status 200, every number once)
+#hint q10: 10c: The idea, part 3.
+q10: 55
+
+# q11. What's the lowest number of those invoices?
+#hint q11: 9c: put the numbers in order. Only the ones with status 200.
+q11: 20409 | 20,409
+
+# q12. The account copyjob is in records-app.csv every night. What do you make of it?
+#    a) an attack on REC01   b) a program with a wrong password: there's no copy   c) everything is fine   d) the job runs, but copies nothing
+#hint q12: 7g: a program always does the same. But what does it say?
+q12: b
+
+# q13. Which sentence is a FACT?
+#    a) Karl Stone stole the list of clients.   b) The account kstone exported a list of clients.   c) Karl Stone gave his password to somebody.
+#hint q13: 7j: what does the log know, and what doesn't it know?
+q13: b

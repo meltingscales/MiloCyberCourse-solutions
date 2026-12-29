@@ -1,0 +1,6 @@
+warning,program,versions with the hole,what the hole does,score,attackers use it now
+EX-2026-71,FrameShop,before 3.10,a visitor without an account can take over the server,9.0,yes
+EX-2026-72,LabelPrint,before 2.2,somebody with an account can become administrator,7.8,yes
+EX-2026-73,Thumbs,before 1.0.10,a prepared picture lets somebody run a program,8.8,no
+EX-2026-74,GateLine VPN,before 3.2,anybody can get in without a password,9.8,yes
+EX-2026-75,DeskSync,before 6.1,somebody with an account can read files of others,6.5,yes

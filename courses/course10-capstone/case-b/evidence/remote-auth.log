@@ -1,0 +1,159 @@
+2026-11-10T08:36:00+00:00 REMOTE01 sshd[2142]: Failed password for root from 198.51.100.170 port 54790 ssh2
+2026-11-10T08:55:17+00:00 REMOTE01 sshd[2149]: Failed password for invalid user oracle from 198.51.100.170 port 51397 ssh2
+2026-11-10T09:18:31+00:00 REMOTE01 sshd[2156]: Failed password for root from 198.51.100.170 port 31212 ssh2
+2026-11-10T09:47:10+00:00 REMOTE01 sshd[2163]: Failed password for invalid user ubuntu from 198.51.100.170 port 45779 ssh2
+2026-11-10T09:59:55+00:00 REMOTE01 sshd[2170]: Failed password for invalid user oracle from 198.51.100.170 port 52496 ssh2
+2026-11-10T10:27:27+00:00 REMOTE01 sshd[2177]: Failed password for invalid user oracle from 198.51.100.170 port 56084 ssh2
+2026-11-10T10:53:33+00:00 REMOTE01 sshd[2184]: Failed password for invalid user admin from 198.51.100.170 port 56885 ssh2
+2026-11-10T11:03:29+00:00 REMOTE01 sshd[2191]: Failed password for invalid user support from 198.51.100.170 port 48755 ssh2
+2026-11-10T11:34:07+00:00 REMOTE01 sshd[2198]: Failed password for invalid user ubuntu from 198.51.100.170 port 54885 ssh2
+2026-11-10T11:44:58+00:00 REMOTE01 sshd[2205]: Failed password for invalid user test from 198.51.100.170 port 35422 ssh2
+2026-11-10T12:04:01+00:00 REMOTE01 sshd[2212]: Failed password for invalid user admin from 198.51.100.170 port 46409 ssh2
+2026-11-10T12:20:47+00:00 REMOTE01 sshd[2219]: Failed password for invalid user oracle from 198.51.100.170 port 37464 ssh2
+2026-11-10T12:31:41+00:00 REMOTE01 sshd[2226]: Failed password for invalid user support from 198.51.100.170 port 59646 ssh2
+2026-11-10T12:57:08+00:00 REMOTE01 sshd[2233]: Failed password for root from 198.51.100.170 port 40455 ssh2
+2026-11-10T13:25:41+00:00 REMOTE01 sshd[2240]: Failed password for invalid user admin from 198.51.100.170 port 42267 ssh2
+2026-11-10T13:56:33+00:00 REMOTE01 sshd[2247]: Failed password for invalid user oracle from 198.51.100.170 port 57332 ssh2
+2026-11-10T14:08:33+00:00 REMOTE01 sshd[2254]: Failed password for invalid user test from 198.51.100.170 port 55453 ssh2
+2026-11-10T14:28:56+00:00 REMOTE01 sshd[2261]: Failed password for invalid user admin from 198.51.100.170 port 37711 ssh2
+2026-11-10T14:38:36+00:00 REMOTE01 sshd[2968]: Failed password for scan from 203.0.113.181 port 36057 ssh2
+2026-11-10T14:47:33+00:00 REMOTE01 sshd[2107]: Accepted publickey for ben from 198.51.100.72 port 31831 ssh2
+2026-11-10T14:47:34+00:00 REMOTE01 sshd[2107]: pam_unix(sshd:session): session opened for user ben
+2026-11-10T14:51:25+00:00 REMOTE01 sshd[2268]: Failed password for invalid user ubuntu from 198.51.100.170 port 31162 ssh2
+2026-11-10T15:02:50+00:00 REMOTE01 sshd[2275]: Failed password for invalid user admin from 198.51.100.170 port 38020 ssh2
+2026-11-10T15:15:39+00:00 REMOTE01 sshd[2975]: Failed password for scan from 203.0.113.181 port 55536 ssh2
+2026-11-10T15:19:33+00:00 REMOTE01 sshd[2282]: Failed password for invalid user ubuntu from 198.51.100.170 port 31317 ssh2
+2026-11-10T15:34:44+00:00 REMOTE01 sshd[2114]: Accepted publickey for femi from 203.0.113.90 port 31195 ssh2
+2026-11-10T15:34:45+00:00 REMOTE01 sshd[2114]: pam_unix(sshd:session): session opened for user femi
+2026-11-10T15:39:13+00:00 REMOTE01 sshd[2289]: Failed password for invalid user ubuntu from 198.51.100.170 port 59334 ssh2
+2026-11-10T15:52:34+00:00 REMOTE01 sshd[2982]: Failed password for scan from 203.0.113.181 port 58946 ssh2
+2026-11-10T15:55:52+00:00 REMOTE01 sshd[2107]: pam_unix(sshd:session): session closed for user ben
+2026-11-10T15:59:03+00:00 REMOTE01 sshd[2296]: Failed password for root from 198.51.100.170 port 47991 ssh2
+2026-11-10T16:13:32+00:00 REMOTE01 sshd[2303]: Failed password for invalid user admin from 198.51.100.170 port 34155 ssh2
+2026-11-10T16:29:31+00:00 REMOTE01 sshd[2989]: Failed password for scan from 203.0.113.181 port 49756 ssh2
+2026-11-10T16:43:01+00:00 REMOTE01 sshd[2310]: Failed password for invalid user test from 198.51.100.170 port 41257 ssh2
+2026-11-10T16:45:07+00:00 REMOTE01 sshd[2114]: pam_unix(sshd:session): session closed for user femi
+2026-11-10T16:58:15+00:00 REMOTE01 sshd[2317]: Failed password for invalid user test from 198.51.100.170 port 46523 ssh2
+2026-11-10T17:06:28+00:00 REMOTE01 sshd[2996]: Failed password for scan from 203.0.113.181 port 39165 ssh2
+2026-11-10T17:10:55+00:00 REMOTE01 sshd[2324]: Failed password for invalid user admin from 198.51.100.170 port 59440 ssh2
+2026-11-10T17:22:28+00:00 REMOTE01 sshd[2331]: Failed password for root from 198.51.100.170 port 34975 ssh2
+2026-11-10T17:43:31+00:00 REMOTE01 sshd[3003]: Failed password for scan from 203.0.113.181 port 36268 ssh2
+2026-11-10T17:51:56+00:00 REMOTE01 sshd[2338]: Failed password for invalid user ubuntu from 198.51.100.170 port 41238 ssh2
+2026-11-10T18:01:38+00:00 REMOTE01 sshd[2345]: Failed password for invalid user test from 198.51.100.170 port 37809 ssh2
+2026-11-10T18:12:48+00:00 REMOTE01 sshd[2352]: Failed password for invalid user admin from 198.51.100.170 port 51528 ssh2
+2026-11-10T18:20:28+00:00 REMOTE01 sshd[3010]: Failed password for scan from 203.0.113.181 port 42196 ssh2
+2026-11-10T18:29:08+00:00 REMOTE01 sshd[2359]: Failed password for invalid user test from 198.51.100.170 port 38952 ssh2
+2026-11-10T18:45:55+00:00 REMOTE01 sshd[2366]: Failed password for invalid user admin from 198.51.100.170 port 48564 ssh2
+2026-11-10T18:57:27+00:00 REMOTE01 sshd[2373]: Failed password for invalid user support from 198.51.100.170 port 51840 ssh2
+2026-11-10T18:57:27+00:00 REMOTE01 sshd[3017]: Failed password for scan from 203.0.113.181 port 30373 ssh2
+2026-11-10T19:24:35+00:00 REMOTE01 sshd[2380]: Failed password for invalid user oracle from 198.51.100.170 port 40979 ssh2
+2026-11-10T19:34:41+00:00 REMOTE01 sshd[3024]: Failed password for scan from 203.0.113.181 port 45650 ssh2
+2026-11-10T19:41:31+00:00 REMOTE01 sshd[2387]: Failed password for invalid user admin from 198.51.100.170 port 57173 ssh2
+2026-11-10T19:56:42+00:00 REMOTE01 sshd[2394]: Failed password for invalid user oracle from 198.51.100.170 port 58593 ssh2
+2026-11-10T20:11:39+00:00 REMOTE01 sshd[3031]: Failed password for scan from 203.0.113.181 port 59230 ssh2
+2026-11-10T20:13:56+00:00 REMOTE01 sshd[2100]: Accepted publickey for nora from 198.51.100.61 port 47610 ssh2
+2026-11-10T20:13:57+00:00 REMOTE01 sshd[2100]: pam_unix(sshd:session): session opened for user nora
+2026-11-10T20:20:49+00:00 REMOTE01 sshd[2401]: Failed password for invalid user oracle from 198.51.100.170 port 43681 ssh2
+2026-11-10T20:46:43+00:00 REMOTE01 sshd[2408]: Failed password for invalid user test from 198.51.100.170 port 35721 ssh2
+2026-11-10T20:48:19+00:00 REMOTE01 sshd[2100]: pam_unix(sshd:session): session closed for user nora
+2026-11-10T20:48:41+00:00 REMOTE01 sshd[3038]: Failed password for scan from 203.0.113.181 port 57847 ssh2
+2026-11-10T20:57:42+00:00 REMOTE01 sshd[2415]: Failed password for invalid user test from 198.51.100.170 port 32514 ssh2
+2026-11-10T21:25:34+00:00 REMOTE01 sshd[3045]: Failed password for scan from 203.0.113.181 port 30388 ssh2
+2026-11-10T21:26:15+00:00 REMOTE01 sshd[2422]: Failed password for invalid user support from 198.51.100.170 port 47765 ssh2
+2026-11-10T21:58:51+00:00 REMOTE01 sshd[2429]: Failed password for invalid user support from 198.51.100.170 port 36379 ssh2
+2026-11-10T22:02:28+00:00 REMOTE01 sshd[3052]: Failed password for scan from 203.0.113.181 port 39506 ssh2
+2026-11-10T22:27:59+00:00 REMOTE01 sshd[2436]: Failed password for invalid user ubuntu from 198.51.100.170 port 32155 ssh2
+2026-11-10T22:39:26+00:00 REMOTE01 sshd[3059]: Failed password for scan from 203.0.113.181 port 34310 ssh2
+2026-11-10T22:53:06+00:00 REMOTE01 sshd[2443]: Failed password for invalid user oracle from 198.51.100.170 port 33886 ssh2
+2026-11-10T23:12:23+00:00 REMOTE01 sshd[2450]: Failed password for invalid user ubuntu from 198.51.100.170 port 33409 ssh2
+2026-11-10T23:16:36+00:00 REMOTE01 sshd[3066]: Failed password for scan from 203.0.113.181 port 35782 ssh2
+2026-11-10T23:34:53+00:00 REMOTE01 sshd[2457]: Failed password for invalid user admin from 198.51.100.170 port 47578 ssh2
+2026-11-10T23:53:38+00:00 REMOTE01 sshd[3073]: Failed password for scan from 203.0.113.181 port 31236 ssh2
+2026-11-10T23:56:43+00:00 REMOTE01 sshd[2464]: Failed password for root from 198.51.100.170 port 46242 ssh2
+2026-11-11T00:20:15+00:00 REMOTE01 sshd[2471]: Failed password for invalid user test from 198.51.100.170 port 42719 ssh2
+2026-11-11T00:30:31+00:00 REMOTE01 sshd[3080]: Failed password for scan from 203.0.113.181 port 46191 ssh2
+2026-11-11T00:39:22+00:00 REMOTE01 sshd[2478]: Failed password for invalid user admin from 198.51.100.170 port 33305 ssh2
+2026-11-11T01:07:34+00:00 REMOTE01 sshd[3087]: Failed password for scan from 203.0.113.181 port 43332 ssh2
+2026-11-11T01:10:35+00:00 REMOTE01 sshd[2485]: Failed password for invalid user oracle from 198.51.100.170 port 55073 ssh2
+2026-11-11T01:26:51+00:00 REMOTE01 sshd[2492]: Failed password for invalid user oracle from 198.51.100.170 port 54226 ssh2
+2026-11-11T01:44:31+00:00 REMOTE01 sshd[3094]: Failed password for scan from 203.0.113.181 port 41375 ssh2
+2026-11-11T01:47:14+00:00 REMOTE01 sshd[2499]: Failed password for invalid user test from 198.51.100.170 port 41651 ssh2
+2026-11-11T02:04:03+00:00 REMOTE01 sshd[2506]: Failed password for root from 198.51.100.170 port 56244 ssh2
+2026-11-11T02:21:30+00:00 REMOTE01 sshd[3101]: Failed password for scan from 203.0.113.181 port 56041 ssh2
+2026-11-11T02:25:32+00:00 REMOTE01 sshd[2513]: Failed password for invalid user oracle from 198.51.100.170 port 45560 ssh2
+2026-11-11T02:45:59+00:00 REMOTE01 sshd[2520]: Failed password for invalid user oracle from 198.51.100.170 port 54904 ssh2
+2026-11-11T02:57:27+00:00 REMOTE01 sshd[2527]: Failed password for invalid user test from 198.51.100.170 port 46245 ssh2
+2026-11-11T02:58:44+00:00 REMOTE01 sshd[3108]: Accepted password for scan from 203.0.113.181 port 31951 ssh2
+2026-11-11T02:58:45+00:00 REMOTE01 sshd[3108]: pam_unix(sshd:session): session opened for user scan
+2026-11-11T03:22:46+00:00 REMOTE01 sshd[2534]: Failed password for invalid user oracle from 198.51.100.170 port 40277 ssh2
+2026-11-11T03:35:05+00:00 REMOTE01 sshd[3108]: pam_unix(sshd:session): session closed for user scan
+2026-11-11T03:48:31+00:00 REMOTE01 sshd[2541]: Failed password for invalid user ubuntu from 198.51.100.170 port 36479 ssh2
+2026-11-11T04:05:01+00:00 REMOTE01 sshd[2548]: Failed password for invalid user ubuntu from 198.51.100.170 port 39513 ssh2
+2026-11-11T04:31:49+00:00 REMOTE01 sshd[2555]: Failed password for root from 198.51.100.170 port 33899 ssh2
+2026-11-11T04:57:47+00:00 REMOTE01 sshd[2562]: Failed password for invalid user oracle from 198.51.100.170 port 48895 ssh2
+2026-11-11T05:26:25+00:00 REMOTE01 sshd[2569]: Failed password for invalid user oracle from 198.51.100.170 port 51269 ssh2
+2026-11-11T05:55:53+00:00 REMOTE01 sshd[2576]: Failed password for invalid user ubuntu from 198.51.100.170 port 48814 ssh2
+2026-11-11T06:25:31+00:00 REMOTE01 sshd[2583]: Failed password for invalid user oracle from 198.51.100.170 port 36697 ssh2
+2026-11-11T06:55:57+00:00 REMOTE01 sshd[2590]: Failed password for invalid user support from 198.51.100.170 port 50993 ssh2
+2026-11-11T07:26:51+00:00 REMOTE01 sshd[2597]: Failed password for invalid user test from 198.51.100.170 port 57948 ssh2
+2026-11-11T07:36:43+00:00 REMOTE01 sshd[2604]: Failed password for invalid user ubuntu from 198.51.100.170 port 34922 ssh2
+2026-11-11T08:03:20+00:00 REMOTE01 sshd[2611]: Failed password for invalid user admin from 198.51.100.170 port 55029 ssh2
+2026-11-11T08:31:18+00:00 REMOTE01 sshd[2618]: Failed password for root from 198.51.100.170 port 56764 ssh2
+2026-11-11T08:46:14+00:00 REMOTE01 sshd[2625]: Failed password for invalid user oracle from 198.51.100.170 port 41488 ssh2
+2026-11-11T08:56:50+00:00 REMOTE01 sshd[2632]: Failed password for invalid user support from 198.51.100.170 port 45272 ssh2
+2026-11-11T09:10:20+00:00 REMOTE01 sshd[2639]: Failed password for invalid user oracle from 198.51.100.170 port 44105 ssh2
+2026-11-11T09:19:18+00:00 REMOTE01 sshd[2646]: Failed password for invalid user oracle from 198.51.100.170 port 42753 ssh2
+2026-11-11T09:44:44+00:00 REMOTE01 sshd[2653]: Failed password for invalid user admin from 198.51.100.170 port 55463 ssh2
+2026-11-11T09:57:58+00:00 REMOTE01 sshd[2660]: Failed password for invalid user oracle from 198.51.100.170 port 53392 ssh2
+2026-11-11T10:17:45+00:00 REMOTE01 sshd[2667]: Failed password for invalid user test from 198.51.100.170 port 37003 ssh2
+2026-11-11T10:40:56+00:00 REMOTE01 sshd[2674]: Failed password for invalid user admin from 198.51.100.170 port 32142 ssh2
+2026-11-11T11:11:51+00:00 REMOTE01 sshd[2681]: Failed password for invalid user oracle from 198.51.100.170 port 40155 ssh2
+2026-11-11T11:41:08+00:00 REMOTE01 sshd[2688]: Failed password for invalid user test from 198.51.100.170 port 46188 ssh2
+2026-11-11T12:00:37+00:00 REMOTE01 sshd[2695]: Failed password for invalid user admin from 198.51.100.170 port 34542 ssh2
+2026-11-11T12:15:52+00:00 REMOTE01 sshd[2702]: Failed password for invalid user admin from 198.51.100.170 port 45610 ssh2
+2026-11-11T12:48:19+00:00 REMOTE01 sshd[2709]: Failed password for root from 198.51.100.170 port 44188 ssh2
+2026-11-11T13:11:46+00:00 REMOTE01 sshd[2716]: Failed password for invalid user admin from 198.51.100.170 port 47790 ssh2
+2026-11-11T13:37:53+00:00 REMOTE01 sshd[2723]: Failed password for invalid user test from 198.51.100.170 port 49657 ssh2
+2026-11-11T14:03:11+00:00 REMOTE01 sshd[2730]: Failed password for invalid user admin from 198.51.100.170 port 35626 ssh2
+2026-11-11T14:31:41+00:00 REMOTE01 sshd[2737]: Failed password for invalid user oracle from 198.51.100.170 port 58577 ssh2
+2026-11-11T14:51:36+00:00 REMOTE01 sshd[2744]: Failed password for invalid user oracle from 198.51.100.170 port 47766 ssh2
+2026-11-11T15:03:39+00:00 REMOTE01 sshd[2751]: Failed password for invalid user admin from 198.51.100.170 port 39217 ssh2
+2026-11-11T15:29:11+00:00 REMOTE01 sshd[2758]: Failed password for root from 198.51.100.170 port 49624 ssh2
+2026-11-11T15:40:59+00:00 REMOTE01 sshd[2765]: Failed password for invalid user admin from 198.51.100.170 port 34212 ssh2
+2026-11-11T15:59:39+00:00 REMOTE01 sshd[2772]: Failed password for root from 198.51.100.170 port 46213 ssh2
+2026-11-11T16:19:06+00:00 REMOTE01 sshd[2779]: Failed password for invalid user admin from 198.51.100.170 port 43280 ssh2
+2026-11-11T16:33:28+00:00 REMOTE01 sshd[2786]: Failed password for invalid user support from 198.51.100.170 port 32868 ssh2
+2026-11-11T17:02:41+00:00 REMOTE01 sshd[2793]: Failed password for invalid user support from 198.51.100.170 port 50289 ssh2
+2026-11-11T17:07:59+00:00 REMOTE01 sshd[2135]: Accepted publickey for femi from 203.0.113.90 port 48687 ssh2
+2026-11-11T17:08:00+00:00 REMOTE01 sshd[2135]: pam_unix(sshd:session): session opened for user femi
+2026-11-11T17:27:18+00:00 REMOTE01 sshd[2800]: Failed password for invalid user support from 198.51.100.170 port 37156 ssh2
+2026-11-11T17:33:53+00:00 REMOTE01 sshd[2135]: pam_unix(sshd:session): session closed for user femi
+2026-11-11T17:47:37+00:00 REMOTE01 sshd[2807]: Failed password for invalid user test from 198.51.100.170 port 55025 ssh2
+2026-11-11T18:11:56+00:00 REMOTE01 sshd[2814]: Failed password for invalid user test from 198.51.100.170 port 43442 ssh2
+2026-11-11T18:22:13+00:00 REMOTE01 sshd[2821]: Failed password for invalid user support from 198.51.100.170 port 38710 ssh2
+2026-11-11T18:52:35+00:00 REMOTE01 sshd[2828]: Failed password for invalid user oracle from 198.51.100.170 port 41667 ssh2
+2026-11-11T19:22:20+00:00 REMOTE01 sshd[2835]: Failed password for invalid user admin from 198.51.100.170 port 44898 ssh2
+2026-11-11T19:33:01+00:00 REMOTE01 sshd[2842]: Failed password for invalid user oracle from 198.51.100.170 port 52966 ssh2
+2026-11-11T19:38:01+00:00 REMOTE01 sshd[2121]: Accepted publickey for nora from 198.51.100.61 port 39839 ssh2
+2026-11-11T19:38:02+00:00 REMOTE01 sshd[2121]: pam_unix(sshd:session): session opened for user nora
+2026-11-11T19:56:10+00:00 REMOTE01 sshd[2128]: Accepted publickey for ben from 198.51.100.72 port 37403 ssh2
+2026-11-11T19:56:11+00:00 REMOTE01 sshd[2128]: pam_unix(sshd:session): session opened for user ben
+2026-11-11T19:58:26+00:00 REMOTE01 sshd[2849]: Failed password for root from 198.51.100.170 port 33842 ssh2
+2026-11-11T20:17:19+00:00 REMOTE01 sshd[2856]: Failed password for invalid user ubuntu from 198.51.100.170 port 44467 ssh2
+2026-11-11T20:46:28+00:00 REMOTE01 sshd[2863]: Failed password for root from 198.51.100.170 port 42083 ssh2
+2026-11-11T20:46:52+00:00 REMOTE01 sshd[2121]: pam_unix(sshd:session): session closed for user nora
+2026-11-11T20:55:17+00:00 REMOTE01 sshd[2870]: Failed password for invalid user admin from 198.51.100.170 port 57826 ssh2
+2026-11-11T21:12:09+00:00 REMOTE01 sshd[2128]: pam_unix(sshd:session): session closed for user ben
+2026-11-11T21:23:54+00:00 REMOTE01 sshd[2877]: Failed password for invalid user admin from 198.51.100.170 port 43606 ssh2
+2026-11-11T21:34:40+00:00 REMOTE01 sshd[2884]: Failed password for invalid user admin from 198.51.100.170 port 58600 ssh2
+2026-11-11T21:59:07+00:00 REMOTE01 sshd[2891]: Failed password for invalid user ubuntu from 198.51.100.170 port 31606 ssh2
+2026-11-11T22:17:06+00:00 REMOTE01 sshd[2898]: Failed password for invalid user admin from 198.51.100.170 port 47628 ssh2
+2026-11-11T22:27:35+00:00 REMOTE01 sshd[2905]: Failed password for invalid user test from 198.51.100.170 port 59201 ssh2
+2026-11-11T22:51:13+00:00 REMOTE01 sshd[2912]: Failed password for invalid user admin from 198.51.100.170 port 33946 ssh2
+2026-11-11T23:22:04+00:00 REMOTE01 sshd[2919]: Failed password for root from 198.51.100.170 port 43203 ssh2
+2026-11-11T23:47:05+00:00 REMOTE01 sshd[2926]: Failed password for invalid user ubuntu from 198.51.100.170 port 59727 ssh2
+2026-11-12T00:15:41+00:00 REMOTE01 sshd[2933]: Failed password for root from 198.51.100.170 port 50959 ssh2
+2026-11-12T00:26:56+00:00 REMOTE01 sshd[2940]: Failed password for invalid user ubuntu from 198.51.100.170 port 56112 ssh2
+2026-11-12T00:59:24+00:00 REMOTE01 sshd[2947]: Failed password for invalid user support from 198.51.100.170 port 38531 ssh2
+2026-11-12T01:31:36+00:00 REMOTE01 sshd[2954]: Failed password for invalid user ubuntu from 198.51.100.170 port 33915 ssh2
+2026-11-12T02:01:38+00:00 REMOTE01 sshd[2961]: Failed password for invalid user oracle from 198.51.100.170 port 54936 ssh2

@@ -1,0 +1,8 @@
+id,likelihood,impact,score,place,finding
+R1,5,5,25,1,The website shows any order to anybody who changes the number in the address. (Evidence: web-access.log)
+R2,5,5,25,2,"The account of a scanner that is long gone still works. With it, the whole list of customers can be exported. (Evidence: accounts, records-app.csv)"
+R3,5,3,15,4,"orders-2025.zip, a test file with the order of ONE customer, is in the public folder of the website. (Evidence: web-access.log. Did somebody download it?)"
+R4,3,4,12,5,"The script of the nightly copy has a password in it, and every account on REMOTE01 can read it. It gives control of the copies. (Evidence: server-checks.txt)"
+R5,4,4,16,3,FrameShop 3.9 has the hole EX-2026-71: control of the server. No sign that it was used here. (Evidence: warnings.csv)
+R6,2,5,10,6,"The nightly copy says ""finished"", but copies nothing. If the disk of REC01 breaks, everything about all customers is lost. (Evidence: records-app.csv)"
+R7,2,2,4,7,"The printer in the hall lets every visitor print the last job again. It's only price labels, and nobody has done it so far. (Evidence: Ben, by phone)"

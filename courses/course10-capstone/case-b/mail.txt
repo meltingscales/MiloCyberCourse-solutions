@@ -1,0 +1,29 @@
+(Made up for this course: no real people, companies, addresses or messages.)
+
+From: Ben Okoro (office)
+To: you
+Date: Monday 16 November 2026, 08:50
+
+Good morning! The files are in "evidence". What I know:
+
+* On Thursday 12 November at 09:10 a customer phoned. Somebody had sent him a false bill, with the right number of his order.
+* Femi says that a program tried hundreds of strange pages on our website on Tuesday, and that it got nothing at all.
+* All our accounts belong to people who work here, or to Femi. I took a line out of the list that made no sense.
+* The nightly copy works: it says "finished" every morning.
+* Can you also check the cameras by the door? I'd give you the password.
+* Ivo in the workshop saw something strange on his screen last week. You could give him a call.
+
+Ben
+
+-------------------------------------------------------------------------------
+From: Femi Ade (Low Tide IT, looks after our computers)
+To: you
+Date: Monday 16 November 2026, 13:05
+
+Hi, I made manifest.csv, the list with the hashes, when I took the files from the servers. Ben sent them on to you.
+The log of the router isn't there yet. I still have to ask the internet provider for it.
+WEB01 was off for a while on 11 November, because of a new power cable. I should have written down when.
+On 6 November I changed the opening hours on the website, for the holidays. That was the only change.
+The servers don't agree about the time. I compared them for you: server-checks.txt.
+
+Femi
