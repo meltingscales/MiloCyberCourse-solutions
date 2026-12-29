@@ -8,6 +8,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * `courses/` mirrors the course repo path for path, fully solved. **No `FILLMEIN` may appear here.**
   Course READMEs live only in the course repo.
 * The course repo's CI checks this repo out to `.solutions/` and compares learner results with these.
+  Every function has type hints, the same as in the skeleton (rules: "Type hints everywhere" in the course repo's `CLAUDE.md`).
   Learner-visible output formats are defined by these files, so changing output here changes what learners must print.
 * `.github/workflows/verify.yml` checks out the course repo and asserts that (1) every test passes here with
   `MILO_STRICT=1`, (2) untouched skeletons grade as TODO and never FAIL, and (3) the missing-file hints work.
