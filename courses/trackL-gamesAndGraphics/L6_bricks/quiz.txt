@@ -1,0 +1,33 @@
+# L6: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L6
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       vx = -80
+#       for picture in range(3):
+#           vx = abs(vx)
+#       print(vx)
+#hint q1: The idea, part 2: what does abs do with a number that's positive already?
+q1: 80
+
+# q2. x = 50, and vx = -120 (pixels per second). Where's the ball after 0.25 seconds? (one number)
+#hint q2: The idea, part 1: speed times time, and what does the minus mean?
+q2: 20 | 20.0
+
+# q3. "Two pixels per picture": what goes wrong?
+#    a) it only works to the right   b) on a faster computer, the ball is faster   c) nothing
+#hint q3: The idea, part 1: do all computers show equally many pictures?
+q3: b
+
+# q4. A box goes from left = 20 to right = 50, another one from left = 40 to right = 90. How wide is the piece that they share?
+#hint q4: The idea, part 4: from the bigger left side to the smaller right side.
+q4: 10
+
+# q5. The shared piece of ball and brick is 2 wide and 9 high. What turns around?
+#    a) vx   b) vy   c) both
+#hint q5: The idea, part 4: narrow and high. Where did the ball come from?
+q5: a
+
+# q6. An arrow with the length 1 points straight up, so its angle is 0. How much of it goes to the side: what's the sine of 0?
+#hint q6: The idea, part 5: the list under the picture.
+q6: 0 | 0.0

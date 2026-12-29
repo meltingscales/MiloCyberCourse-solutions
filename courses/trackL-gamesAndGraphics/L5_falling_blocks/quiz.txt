@@ -1,0 +1,32 @@
+# L5: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L5
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       well = [["", "red", ""], ["blue", "", "green"]]
+#       print(well[1][2])
+#hint q1: The idea, part 1: first the row, then the place in the row. Both count from 0.
+q1: green
+
+# q2. The cell (1, 2) is in a box of size 3. The box makes a quarter turn to the right. Where is the cell now? (like   (2, 2)   )
+#hint q2: The idea, part 5: the new x is size - 1 - y, and the new y is the old x.
+q2: (0, 1) | 0, 1
+
+# q3. And (1, 2) in a box of size 4?
+#hint q3: The idea, part 5: the same rule, but with another size.
+q3: (1, 1) | 1, 1
+
+# q4. well = [[""] * 10] * 20      Then you color one cell. What do you see?
+#    a) one colored cell   b) a colored cell in all 20 rows   c) an error
+#hint q4: The idea, part 4: how many rows did this really make?
+q4: b
+
+# q5. How does the game know that a block has landed?
+#    a) it's at y = 19   b) it wouldn't fit one row further down   c) after 20 steps
+#hint q5: The idea, part 3: the last paragraph.
+q5: b
+
+# q6. A cell of a block is above the well, at y = -1. Why must   fits   not look into   well[y][x]   ?
+#    a) that's an IndexError   b) it would look at the bottom row   c) it would be too slow
+#hint q6: The idea, part 3: what's the index -1 for a list?
+q6: b

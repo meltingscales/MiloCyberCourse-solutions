@@ -1,0 +1,41 @@
+# L4: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L4
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       goes_to = {"a": ["b", "c"], "b": [], "c": ["b", "d"], "d": [], "e": ["a"]}
+#       seen = {"a"}
+#       todo = ["a"]
+#       while todo:
+#           here = todo.pop()
+#           for other in goes_to[here]:
+#               if other not in seen:
+#                   seen.add(other)
+#                   todo.append(other)
+#       print(len(seen))
+#hint q1: The idea, part 4: play it on paper, with the list todo. Is there a way to e?
+q1: 4
+
+# q2. A board is 9 wide and 9 high. How many neighbors has the cell (8, 3)?
+#hint q2: The idea, part 2: is column 8 in the middle, or at an edge?
+q2: 5
+
+# q3. The board is 9 wide. Which question is right for   x   ?
+#    a) 0 < x and x < 9   b) 0 <= x and x <= 9   c) 0 <= x and x < 9
+#hint q3: The idea, part 2: what's the first column, and what's the last?
+q3: c
+
+# q4. In   open_cells   , you forget to ask if a neighbor is open already. What happens?
+#    a) too few cells open   b) the loop never ends   c) an IndexError
+#hint q4: The idea, part 4: what would two neighbors with a zero do?
+q4: b
+
+# q5. You need 15 DIFFERENT cells by chance. What do you use?
+#    a) 15 times rng.choice(cells)   b) rng.sample(cells, 15)   c) cells[0:15]
+#hint q5: The idea, part 5: which one can take the same cell twice?
+q5: b
+
+# q6. A cell has the number 2, and exactly two closed cells next to it. All its other neighbors are open. What do you know?
+#    a) one of the two is a mine   b) both are mines   c) nothing
+#hint q6: The idea, part 3: what does the number count?
+q6: b

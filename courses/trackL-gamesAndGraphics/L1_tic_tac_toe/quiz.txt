@@ -1,0 +1,33 @@
+# L1: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L1
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       def find(row):
+#           for a, b in [(0, 1), (1, 2), (2, 3)]:
+#               if row[a] == row[b]:
+#                   return a
+#           return None
+#       
+#       print(find(["X", " ", " ", "O"]))
+#hint q1: The idea, part 3: when are two entries "the same", although nobody has played there?
+q1: 1
+
+# q2. The squares have the numbers 0 to 8, from the top left. Which number has the square in row 2 and column 0? (Rows and columns count from 0.)
+#hint q2: The idea, part 1: how far do the numbers go up from one row to the next?
+q2: 6
+
+# q3. Why should   is_legal   check the number of the square BEFORE it looks into the list?
+#    a) it's faster   b) with a wrong number, the list gives an error, or another square   c) the order doesn't matter
+#hint q3: The idea, part 2: what happens with board[9], and what with board[-1]?
+q3: b
+
+# q4. The ninth mark fills the last free square, and it makes three in a line. What is it?
+#    a) a draw   b) a win   c) both
+#hint q4: The idea, part 4: a draw has two conditions.
+q4: b
+
+# q5. Two people play over the internet. Where must the program check if a move is allowed?
+#    a) on the player's computer is enough   b) on the server   c) nowhere, the players know the rules
+#hint q5: The idea, part 2: who can change the copy on a player's computer?
+q5: b

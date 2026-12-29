@@ -1,0 +1,36 @@
+# L2: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L2
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       def f(n):
+#           if n == 0:
+#               return 0
+#           return n + f(n - 1)
+#       
+#       print(f(4))
+#hint q1: The idea, part 2: write down what each call gives back, and start with f(0).
+q1: 10
+
+# q2. It's MY turn. My three moves lead to boards that are worth -1, 0 and -1 for me. What's this board worth?
+#hint q2: The idea, part 3: whose turn is it, and what will that player choose?
+q2: 0
+
+# q3. It's the OTHER one's turn. Their moves lead to boards that are worth 1, 0 and 1 for me. What's this board worth for me?
+#hint q3: The idea, part 3: whose turn is it, and what will that player choose?
+q3: 0
+
+# q4. A function calls itself, but has no case where it stops. What happens?
+#    a) Python gives a RecursionError   b) it gives back None   c) Python doesn't allow you to write it
+#hint q4: Look at the first row of "Common mistakes", and at The idea, part 2.
+q4: a
+
+# q5. You try a move on the board, to look what happens. What must you do before you give back the answer?
+#    a) nothing   b) take the mark away again   c) change the player
+#hint q5: The idea, part 1: there's only one board.
+q5: b
+
+# q6. Why doesn't a chess program do the same, until the end of the game?
+#    a) chess has no winner   b) there are far too many possible games   c) chess programs don't use recursion
+#hint q6: The idea, part 5: how did the number of boards grow here?
+q6: b

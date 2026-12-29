@@ -1,0 +1,30 @@
+# L3: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L3
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print? (two numbers)
+#       a = {1, 2}
+#       b = a
+#       c = set(a)
+#       a.add(3)
+#       print(len(b), len(c))
+#hint q1: The idea, part 4: which line makes a copy, and which only a second name?
+q1: 3 2 | 3, 2 | 3 and 2
+
+# q2. The player stands at (5, 2) and goes up. What's the new place? (like   (1, 1)   )
+#hint q2: The idea, part 1: in which direction does y grow?
+q2: (5, 1) | 5, 1
+
+# q3. The player at (1, 4) goes right. There's a crate at (2, 4). Which other place must be free?
+#hint q3: The idea, part 2: the place behind the crate.
+q3: (3, 4) | 3, 4
+
+# q4. Undo brings the player back, but the crates stay where they are. What's the reason?
+#    a) the history is empty   b) all states share one set of crates   c) the crate stood on a goal
+#hint q4: The idea, part 4: look at the upper half of the picture.
+q4: b
+
+# q5. Which of these belongs into   state   , and not into   level   ?
+#    a) the walls   b) the goals   c) the place of the player
+#hint q5: The idea, part 3: what changes from step to step?
+q5: c
