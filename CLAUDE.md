@@ -37,6 +37,7 @@ Read that repo's `CLAUDE.md` first: it explains the grader, the `FILLMEIN` conve
 * trackL-gamesAndGraphics: `tools/gen_trackL_games.py` (L1–L7) and `tools/gen_trackL_graphics.py` (L8–L15) make the quizzes, `tools/gen_trackL_pictures.py` and `tools/gen_trackL_textures.py` the pictures and textures.
   `tools/prove_trackL_games.py <course repo>` and `tools/prove_trackL_graphics.py <course repo>` run 79 and 109 wrong solutions through the grader, and each has to be caught.
   L16 (MiloCraft): `tools/gen_trackL_milocraft.py` and `tools/prove_trackL_milocraft.py` (114). L17 (assessment): `tools/gen_trackL_assessment.py` and `tools/prove_trackL_assessment.py` (83).
+  L18, L21, L22: `tools/gen_trackL_bridge_a.py` and `tools/prove_trackL_bridge_a.py` (82). L19, L20: `tools/gen_trackL_bridge_b.py` and `tools/prove_trackL_bridge_b.py` (64).
 * `tools/gen_trackE.py` does it for trackE-crypto. It needs the course repo's path too: every answer is calculated with that track's `by_hand.py`.
 * `tools/gen_trackF.py` writes trackF-powershell's practice files (CSV, log, `.docx`) into both repos from the course repo's
   `grader/trackf_data.py` (`python tools/gen_trackF.py ../MiloCyberCourse`). It also holds the questions of the lessons and of the assessment (F9). The `.ps1` references here are written by hand.
