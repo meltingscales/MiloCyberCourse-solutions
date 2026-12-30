@@ -1,0 +1,32 @@
+# L22: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L22
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print? (two numbers, with a space between them)
+#       import math
+#       down = math.radians(-90)
+#       left = math.radians(180)
+#       print(round(math.sin(down)), round(math.cos(left)))
+#hint q1: The idea, part 2: where does the arrow point at -90 degrees, and where at 180?
+q1: -1 -1
+
+# q2. A world is 10 blocks high, from y = 0 to y = 9, and y grows up. The screen counts its rows from the top, and the first one is 0. In which row of the screen are the blocks with y = 0?
+#hint q2: The idea, part 1: where's the ground in the picture?
+q2: 9 | nine
+
+# q3. A ray flies in the direction (-0.6, 0.8), and meets the block (4, 7) through the side "x". Which is the free place in front of it? Write it like (1, 2).
+#hint q3: The idea, part 4: only x changes. dx is below 0, so where did the ray come from?
+q3: (5, 7) | (5,7) | 5, 7 | 5,7 | 5 7
+
+# q4. You take the line with `far` out of look. Then you look into the empty sky. What happens?
+#    a) None comes back   b) the loop never ends   c) an error at once
+#hint q4: The idea, part 3: what stops a ray that never meets a block?
+q4: b
+
+# q5. In space: the next x line is 2.4 away, the next z line 1.9, and next_y is math.inf. Which line comes first? (x, y or z)
+#hint q5: The idea, part 5: which of the three numbers is the smallest?
+q5: z
+
+# q6. A beam is 10 meters long and points straight up (lift = 90). How many meters are left for the ground?
+#hint q6: The idea, part 6: the cosine of 90 degrees.
+q6: 0 | 0.0 | zero | none

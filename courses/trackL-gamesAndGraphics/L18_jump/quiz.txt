@@ -1,0 +1,32 @@
+# L18: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L18
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       speed = 0
+#       for picture in range(4):
+#           speed = min(speed + 4, 10)
+#       print(speed)
+#hint q1: The idea, part 1: which of the two numbers does min take in the third round, and in the fourth?
+q1: 10
+
+# q2. You jump: your speed is -5 now (y grows down, so you go up). GRAVITY is 30. What's your speed 0.1 seconds later?
+#hint q2: The idea, part 1: gravity adds 30 in a whole second. How much is that in a tenth?
+q2: -2 | -2.0
+
+# q3. A box begins at x = 6.8 and is 0.7 wide. Which columns does it touch? Write them like  1, 2
+#hint q3: The idea, part 2: where does the box end? Then math.floor of both ends.
+q3: 6, 7 | 6,7 | 6 and 7 | 6 7 | [6, 7] | [6,7]
+
+# q4. How many numbers are in   range(math.floor(2.5), math.floor(5.5) + 1)   ?
+#hint q4: The idea, part 2: the first one is 2. What's the last one, if the end of a range isn't included?
+q4: 4 | four
+
+# q5. You fall along a wall, and hold the key that runs INTO the wall. What happens with a step in two parts?
+#    a) you hang in the air   b) you go on falling   c) you fly through the wall
+#hint q5: The idea, part 3: which of the two parts has room?
+q5: b
+
+# q6. Something falls with 12 cells per second. The game makes 5 pictures per second, and only one step for each. How many cells long is one step?
+#hint q6: The idea, part 4: speed times time. One picture takes a fifth of a second.
+q6: 2.4
