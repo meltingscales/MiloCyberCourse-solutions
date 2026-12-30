@@ -1,0 +1,23 @@
+# B3h: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3h
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. An int has the value 0x1234. Write its four bytes in memory order, in hex, with spaces.
+#hint q1: The idea, part 3: the smallest byte comes first.
+q1: 34 12 00 00
+
+# q2. Which byte of the int 0x11223344 is stored first in memory? (two hex digits)
+#hint q2: The idea, part 3: which end comes first?
+q2: 44 | 0x44
+
+# q3. How many bytes does one int take in C?
+#hint q3: The idea, part 2: how big is a whole number in C?
+q3: 4 | four
+
+# q4. Two hex digits stand for how many bytes?
+#hint q4: The idea, part 1: one hex digit is four bits.
+q4: 1 | one | 1 byte | one byte
+
+# q5. The number 7 is stored as an int. Write its four bytes in memory order, in hex, with spaces.
+#hint q5: The idea, part 3: a small number has zero bytes after it.
+q5: 07 00 00 00

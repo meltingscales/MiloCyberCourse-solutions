@@ -72,6 +72,29 @@ QUIZ = {
         ("q4", "A struct has two ints and a char[8]. How many bytes does it need?", "16 | sixteen", "The idea, part 1: add up the picture."),
         ("q5", "Why do functions often get a pointer to a struct, even when they only read it?\n  a) otherwise everything would be copied   b) structs can't be given to functions   c) pointers are safer", "a", "The idea, part 3: what does a big struct cost?"),
     ],
+    "3h_hex_and_bytes": [
+        ("q1", "An int has the value 0x1234. Write its four bytes in memory order, in hex, with spaces.", "34 12 00 00", "The idea, part 3: the smallest byte comes first."),
+        ("q2", "Which byte of the int 0x11223344 is stored first in memory? (two hex digits)", "44 | 0x44", "The idea, part 3: which end comes first?"),
+        ("q3", "How many bytes does one int take in C?", "4 | four", "The idea, part 2: how big is a whole number in C?"),
+        ("q4", "Two hex digits stand for how many bytes?", "1 | one | 1 byte | one byte", "The idea, part 1: one hex digit is four bits."),
+        ("q5", "The number 7 is stored as an int. Write its four bytes in memory order, in hex, with spaces.", "07 00 00 00", "The idea, part 3: a small number has zero bytes after it."),
+    ],
+    "3i_the_stack": [
+        ("q1", "main calls greet. While greet is running, which frame is on top? (main or greet)", "greet | greet's | greet's frame", "The idea, part 1: the newest call is on top."),
+        ("q2", "A function returns. What happens to its stack frame?\n  a) it stays for later   b) it pops off and is gone   c) it moves into main", "b", "The idea, part 1: like a stack of plates."),
+        ("q3", "What does the CPU save so it knows where to carry on after a called function returns? (two words)", "return address | the return address | a return address", "The idea, part 2: it rides along on the stack."),
+        ("q4", "The saved return address sits right next to a function's what?\n  a) its local variables   b) the heap   c) the keyboard", "a", "The idea, part 2: where is it kept?"),
+        ("q5", "Which bug can overwrite the saved return address?\n  a) a slow program   b) a buffer overflow in a local array   c) a missing printf", "b", "The idea, part 3: what runs off the end of a buffer?"),
+        ("q6", "From B3e: the ticket overflow overwrote what?\n  a) a far-away file   b) the neighbouring byte in memory   c) nothing at all", "b", "The idea, part 3: the stack bug reaches further than B3e's neighbour."),
+    ],
+    "3j_protections": [
+        ("q1", "What does a stack canary do when an overflow changes it?\n  a) it quietly fixes the bug   b) the program aborts   c) it makes the program faster", "b", "The idea, part 1: the trip-wire."),
+        ("q2", "B3e compiled the vulnerable program with -fno-stack-protector. What did that switch off?\n  a) the stack canary   b) the network   c) printf", "a", "The idea, part 1: what does -fstack-protector add?"),
+        ("q3", "What does ASLR change between runs?\n  a) the program's output   b) the addresses of the stack and libraries   c) the source code", "b", "The idea, part 2: why did gdb's addresses differ?"),
+        ("q4", "NX / DEP stops memory that holds data from being used as what?", "code | instructions | runnable code | executable code", "The idea, part 3: data is not ___."),
+        ("q5", "Do the canary, ASLR and NX together FIX the buffer overflow bug? (yes or no)", "no", "The idea, part 5: the honest part."),
+        ("q6", "What is the real fix for the overflow?\n  a) a stronger password   b) checking the length before copying   c) a faster CPU", "b", "The idea, part 5: the fix from B3e."),
+    ],
 }
 
 ASSESSMENT = {
