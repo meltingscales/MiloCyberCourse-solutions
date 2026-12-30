@@ -37,6 +37,14 @@ QUIZ = {
         ("q4", "pairs of a name and a number, sorted with   key=lambda p: (-p[1], p[0])   . Which one comes first?\n  a) (\"Ada\", 7)   b) (\"Zoe\", 9)   c) (\"Ben\", 9)", "c", "The idea, part 4: first the number, and then?"),
         ("q5", "Is   lambda n: n + 1   a function? (yes or no)", "yes", "The idea, part 3: what is missing compared with def?"),
     ],
+    "9p_patterns_and_times": [
+        ("q1", "What does this print?   datetime.strptime(\"07 Aug 2026 14:30\", \"%d %b %Y %H:%M\").strftime(\"%Y-%m\")", "2026-08 | \"2026-08\"", "The idea, part 2: strptime reads it in, strftime writes the year and the month back out."),
+        ("q2", "Two taps come at 09:58 and 09:59. After   when.strftime(\"%H\")   what text do BOTH of them become?", "09 | 9 | \"09\"", "The idea, part 3: the hour, with the minutes left out."),
+        ("q3", "DOOR_PATTERN.match(line) gave you something that isn't None. How do you read the member piece, as text?\n  a) m.member   b) m[\"member\"]   c) m(member)", "b", "The idea, part 1: it works like a key in a dictionary."),
+        ("q4", "Which sign stands for the month as a WORD, like Mar?\n  a) %m   b) %b   c) %M", "b", "The idea, part 2: the table. b for a month written as a word."),
+        ("q5", "You have a datetime, and you want the text   \"08:00\"   . Which one?\n  a) strptime   b) strftime", "b", "The idea, part 2: p like parse, f like format."),
+        ("q6", "PATTERN.match(line) gave None. What does that mean?\n  a) the line is empty   b) the line doesn't look like the pattern   c) the pattern is broken", "b", "The idea, part 1: the if that you should never forget."),
+    ],
     "9c_access_log": [
         ("q1", "A line doesn't fit the pattern. What does   PATTERN.match(line)   give you?", "None", "The idea, part 1: the if that you should never forget."),
         ("q2", "Which sign stands for the minutes in strptime and strftime?\n  a) %m   b) %M   c) %b", "b", "The idea, part 2: the table. A capital letter or a small one?"),
