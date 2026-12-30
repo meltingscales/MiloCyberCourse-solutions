@@ -1,0 +1,31 @@
+# B3i: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py B3i
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. main calls greet. While greet is running, which frame is on top? (main or greet)
+#hint q1: The idea, part 1: the newest call is on top.
+q1: greet | greet's | greet's frame
+
+# q2. A function returns. What happens to its stack frame?
+#    a) it stays for later   b) it pops off and is gone   c) it moves into main
+#hint q2: The idea, part 1: like a stack of plates.
+q2: b
+
+# q3. What does the CPU save so it knows where to carry on after a called function returns? (two words)
+#hint q3: The idea, part 2: it rides along on the stack.
+q3: return address | the return address | a return address
+
+# q4. The saved return address sits right next to a function's what?
+#    a) its local variables   b) the heap   c) the keyboard
+#hint q4: The idea, part 2: where is it kept?
+q4: a
+
+# q5. Which bug can overwrite the saved return address?
+#    a) a slow program   b) a buffer overflow in a local array   c) a missing printf
+#hint q5: The idea, part 3: what runs off the end of a buffer?
+q5: b
+
+# q6. From B3e: the ticket overflow overwrote what?
+#    a) a far-away file   b) the neighbouring byte in memory   c) nothing at all
+#hint q6: The idea, part 3: the stack bug reaches further than B3e's neighbour.
+q6: b
