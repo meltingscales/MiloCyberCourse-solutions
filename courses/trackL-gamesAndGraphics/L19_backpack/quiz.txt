@@ -1,0 +1,39 @@
+# L19: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L19
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print?
+#       box = [["tea", 2], None]
+#       other = box.copy()
+#       other[0][1] = 7
+#       other[1] = ["milk", 1]
+#       print(box[0][1], box[1])
+#hint q1: The idea, part 4: copy() makes a new outer list. Which of the two changes is inside of a slot?
+q1: 7 None
+
+# q2. What does this print? (find_slot has just found slot number 0.)
+#       number = 0
+#       if number:
+#           print("there's room")
+#       else:
+#           print("full")
+#hint q2: The idea, part 1: is 0 true or false behind an if? That's why you ask for None.
+q2: full
+
+# q3. A slot has room for 5.   pack = [["rope", 5], None, ["rope", 3], ["bread", 1]]   One more rope comes. Which number does its slot have?
+#hint q3: The idea, part 1: first look for a slot with rope that still has room. The first slot is number 0.
+q3: 2
+
+# q4. pack = [["wood", 5], ["rope", 1], ["wood", 4]]   You take away 7 wood, from the front. How much wood is left in the last slot?
+#hint q4: The idea, part 2: how much does the first slot give, and how much do you still need then?
+q4: 2 | two
+
+# q5. how_many wants to call your function is_food itself. What do you write?
+#    a) how_many(pack, is_food())   b) how_many(pack, is_food)   c) how_many(pack, "is_food")
+#hint q5: The idea, part 3: with the brackets, it would run right here, and not in how_many.
+q5: b
+
+# q6. A trade gives you 3 wood. Two of them fit in, and then the backpack is full. What does trade give back?
+#    a) the copy with 2 wood   b) the old pack with 2 wood in it   c) None, and the old pack is as it was
+#hint q6: The idea, part 5: all or nothing.
+q6: c

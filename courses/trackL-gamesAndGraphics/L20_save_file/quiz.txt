@@ -1,0 +1,40 @@
+# L20: write your answer after each colon, in place of the placeholder, then save (Ctrl+S).
+# Check your answers from the main course folder:  py check.py L20
+# Multiple choice: write just the letter, like  q1: b
+
+# q1. What does this print? (All in one line, with spaces.)
+#       def half(text):
+#           if text == "":
+#               raise ValueError("nothing there")
+#           return int(text) // 2
+#       
+#       for text in ["8", "", "6"]:
+#           try:
+#               print(half(text), end=" ")
+#           except ValueError:
+#               print("no", end=" ")
+#hint q1: The idea, part 1: raise ends the function at once. And after the except block, the loop goes on.
+q1: 4 no 3
+
+# q2. What does this print?
+#       word, *rest = "paint door dark green".split(" ")
+#       print(len(rest), rest[1])
+#hint q2: The idea, part 3: the star collects everything that's left in a list. Its first place is 0.
+q2: 3 dark
+
+# q3. low is 1 and high is 20. How many of these texts are refused?   1   20   21   0   7   x7
+#hint q3: The idea, part 2: low and high themselves are allowed.
+q3: 3 | three
+
+# q4. Somebody opens the file, and writes   coins 9000   into it. Does your read_line refuse that? (yes or no)
+#hint q4: The idea, part 6: does this line follow the rules?
+q4: no
+
+# q5. Line 5 of a file is broken, so from_text raises an error. What happens to the garden that you were playing in?
+#    a) it stays as it was   b) it has the beds from the lines before line 5   c) it's empty
+#hint q5: The idea, part 6: from_text makes a new garden. When does it take the place of the old one?
+q5: a
+
+# q6. before = {"A1": 3, "B1": 5, "C1": 2}   after = {"A1": 3, "B1": 6, "D1": 2}   Which key is "gone"?
+#hint q6: The idea, part 5: what's only in before?
+q6: C1
